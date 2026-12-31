@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dose–volume dashboard | Logan Tucker</title><link rel="stylesheet" href="site.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="index.html" class="brand"><span>LT</span> Logan Tucker</a><nav aria-label="Primary"><a href="index.html#work">Projects</a><a href="index.html#practice">Workflow</a><a href="https://github.com/sudo-thoth">GitHub</a></nav></header>
+<main id="main"><article class="detail" style="--accent:#bba2ff"><a class="back" href="index.html#work">All projects</a>
+<p class="overline">Scientific software · Synthetic demo</p><h1>Dose–volume dashboard</h1><p class="intro">A synthetic demonstration of a dose–volume histogram, with dose in Gy and relative structure volume in percent.</p><div class="preview"><div class="preview-label">Illustrative workflow</div><div class="flow"><span>Region A</span><span>Region B</span><span>Volume</span></div><div class="track"></div></div>
+<section class="panel"><h2>Engineering focus</h2><p>The demo varies dose on a fixed axis and compares two invented regions. All values are generated for this portfolio.</p></section><section class="panel"><h2>Explore a synthetic dose–volume histogram</h2>
+<label for="dose">Dose threshold <output id="threshold">35 Gy</output></label><input id="dose" type="range" min="0" max="70" value="35">
+<div class="plot"><canvas id="plot" width="660" height="315" role="img" aria-label="Synthetic cumulative dose-volume curves for Region A and Region B"></canvas></div>
+<p id="values" aria-live="polite"></p><script src="dose.js" defer></script></section></article></main><footer>Logan Tucker · Engineering portfolio</footer></body></html>
