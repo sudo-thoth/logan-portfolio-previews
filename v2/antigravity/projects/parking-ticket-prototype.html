@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parking-Ticket Prototype — Logan Tucker Portfolio</title>
+  <meta name="description" content="Case study for the public GitHub Classroom parking-ticket prototype (ugly-build-with-bootstrap-group-14) covering mobile navigation, end-to-end flow auditing, anchor-link fixes, Bootstrap standardization, and AI-assisted debugging and validation.">
+  <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/viewer.css"></head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Parking-Ticket Prototype</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <span class="badge badge-violet">GitHub Classroom · Public Repo</span>
+            <h1>Parking-Ticket Prototype</h1>
+            <p class="hero-lead" style="margin-bottom:1.1rem;">
+              A public GitHub Classroom web prototype built with Bootstrap. Logan helped define mobile navigation and audited the login, dashboard, ticket search, details, and payment flow—fixing anchor links and standardizing Bootstrap components, with AI assistance to debug and validate the flow.
+            </p>
+            <div class="fact-strip">
+              <span class="tag">Mobile navigation</span>
+              <span class="tag">5-stage flow audit</span>
+              <span class="tag">Anchor link fixes</span>
+              <span class="tag">Bootstrap standardization</span>
+            </div>
+            <div class="repo-link-row">
+              <a class="btn btn-primary btn-sm" href="https://github.com/sudo-thoth/ugly-build-with-bootstrap-group-14" target="_blank" rel="noopener noreferrer">
+                View Public Repository
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="preview-stage preview-stage-lg">
+            <span class="preview-label">Synthetic preview</span>
+            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic preview depicting the 5-stage parking-ticket flow: Login, Dashboard, Ticket Search, Details, and Payment">
+              <defs>
+                <linearGradient id="pk-bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0f1029"/>
+                  <stop offset="100%" stop-color="#070d1c"/>
+                </linearGradient>
+              </defs>
+              <rect width="480" height="258" fill="url(#pk-bg)"/>
+              <!-- Top mobile nav frame -->
+              <rect x="28" y="34" width="424" height="32" rx="10" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.45)"/>
+              <rect x="44" y="46" width="52" height="8" rx="4" fill="#c7d2fe"/>
+              <rect x="332" y="45" width="26" height="10" rx="5" fill="#818cf8"/>
+              <rect x="366" y="45" width="26" height="10" rx="5" fill="rgba(148,163,184,0.35)"/>
+              <rect x="400" y="45" width="36" height="10" rx="5" fill="rgba(52,211,153,0.4)"/>
+              <!-- Dashed flow connector -->
+              <line x1="72" y1="138" x2="408" y2="138" stroke="#818cf8" stroke-width="2.4" stroke-dasharray="6 6" class="anim-dash"/>
+              <!-- 5 Flow Nodes -->
+              <g font-family="ui-monospace, monospace" font-weight="700" font-size="9" text-anchor="middle">
+                <rect x="34" y="112" width="76" height="52" rx="12" fill="#0d1729" stroke="#22d3ee" stroke-width="2"/>
+                <text x="72" y="136" fill="#a5f3fc">LOGIN</text>
+                <text x="72" y="150" fill="#8fa2c9" font-size="8">01</text>
+
+                <rect x="120" y="112" width="76" height="52" rx="12" fill="#0d1729" stroke="#a855f7" stroke-width="2"/>
+                <text x="158" y="136" fill="#e9d5ff">DASH</text>
+                <text x="158" y="150" fill="#8fa2c9" font-size="8">02</text>
+
+                <rect x="206" y="112" width="76" height="52" rx="12" fill="#0d1729" stroke="#fbbf24" stroke-width="2"/>
+                <text x="244" y="136" fill="#fde68a">SEARCH</text>
+                <text x="244" y="150" fill="#8fa2c9" font-size="8">03</text>
+
+                <rect x="292" y="112" width="76" height="52" rx="12" fill="#0d1729" stroke="#60a5fa" stroke-width="2"/>
+                <text x="330" y="136" fill="#bfdbfe">DETAILS</text>
+                <text x="330" y="150" fill="#8fa2c9" font-size="8">04</text>
+
+                <rect x="378" y="112" width="72" height="52" rx="12" fill="#0d1729" stroke="#34d399" stroke-width="2"/>
+                <text x="414" y="136" fill="#a7f3d0">PAY</text>
+                <text x="414" y="150" fill="#8fa2c9" font-size="8">05</text>
+              </g>
+              <circle cx="244" cy="138" r="18" fill="none" stroke="#818cf8" stroke-width="1.6" class="anim-pulse-ring"/>
+              <!-- Bottom validation bar -->
+              <rect x="64" y="192" width="352" height="30" rx="10" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.38)"/>
+              <text x="240" y="211" fill="#a7f3d0" font-size="10" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">ANCHOR LINKS FIXED · BOOTSTRAP STANDARDIZED</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;" aria-labelledby="pk-demo-heading">
+      <div class="container">
+        <div class="lab-shell" data-parking-demo>
+          <div class="lab-toolbar">
+            <div>
+              <h2 id="pk-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Interactive Flow-Audit Walkthrough</h2>
+              <p class="roi-sub" style="margin:0;">Select any stage of the audited parking-ticket user flow to review what was standardized and checked.</p>
+            </div>
+            <div style="display:flex;gap:0.55rem;align-items:center;flex-wrap:wrap;">
+              <button type="button" class="btn-reset" data-pk-reset>Reset audit state</button>
+              <span class="badge badge-cyan" data-pk-badge aria-live="polite">Auth Entry Audited</span>
+            </div>
+          </div>
+
+          <div class="stepper-row stepper-row-5" role="group" aria-label="Select parking-ticket prototype flow stage">
+            <button type="button" class="step-btn" data-pk-step="0" aria-pressed="true"><span>STEP 01</span><strong>Login</strong></button>
+            <button type="button" class="step-btn" data-pk-step="1" aria-pressed="false"><span>STEP 02</span><strong>Dashboard</strong></button>
+            <button type="button" class="step-btn" data-pk-step="2" aria-pressed="false"><span>STEP 03</span><strong>Ticket Search</strong></button>
+            <button type="button" class="step-btn" data-pk-step="3" aria-pressed="false"><span>STEP 04</span><strong>Details</strong></button>
+            <button type="button" class="step-btn" data-pk-step="4" aria-pressed="false"><span>STEP 05</span><strong>Payment</strong></button>
+          </div>
+
+          <div class="sim-stage">
+            <h3 style="margin:0 0 0.8rem;" data-pk-title aria-live="polite">Stage 1: Login</h3>
+            <ul class="check-list" data-pk-list aria-live="polite"></ul>
+            <div style="margin-top:0.9rem;">
+              <label class="field-label" for="pk-note-in">Local Audit Note</label>
+              <textarea id="pk-note-in" class="field-textarea" placeholder="Add a local review note for this prototype flow..." data-pk-note></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;">
+      <div class="container">
+        <div class="info-grid">
+          <div class="panel-card">
+            <h3>Verified Contribution</h3>
+            <ul>
+              <li>Helped define mobile navigation across the Bootstrap prototype.</li>
+              <li>Audited the full flow: login, dashboard, ticket search, details, and payment.</li>
+              <li>Fixed anchor links and standardized Bootstrap components for consistency.</li>
+            </ul>
+          </div>
+          <div class="panel-card">
+            <h3>AI-Assisted Engineering Fit</h3>
+            <ul>
+              <li>Used AI assistance to help debug broken flow transitions and validate the end-to-end path.</li>
+              <li>Reviewed generated changes directly against actual navigation links and component classes.</li>
+              <li>Public source repository: <a href="https://github.com/sudo-thoth/ugly-build-with-bootstrap-group-14" target="_blank" rel="noopener noreferrer">ugly-build-with-bootstrap-group-14</a>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="project-nav-footer" aria-label="Project navigation">
+          <a class="btn btn-secondary btn-sm" href="dvh-dashboard.html">← Synthetic DVH Explorer</a>
+          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
+          <a class="btn btn-primary btn-sm" href="patriot-gutter-solutions.html">Patriot Gutter Solutions →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">Static portfolio · Synthetic preview diagram; public GitHub Classroom source linked above.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Overview</a></li>
+        <li><a href="locklab.html">LockLab</a></li>
+        <li><a href="thoth-ios.html">THOTH iOS</a></li>
+        <li><a href="paqmap.html">PaqMap</a></li>
+        <li><a href="bugbite.html">BugBite</a></li>
+        <li><a href="wokbeta.html">WokBeta</a></li>
+        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/project-demos.js"></script>
+<script src="../assets/viewer.js"></script></body>
+</html>

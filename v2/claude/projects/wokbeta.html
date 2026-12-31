@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WokBeta — Logan Tucker Portfolio</title>
+  <meta name="description" content="WokBeta is a Discord workflow for sports picks with intake and tracking, where forecast and settlement are distinct.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../assets/viewer.css"></head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">WokBeta</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <span class="badge badge-sky">Discord Workflow · Tracking</span>
+            <h1>WokBeta</h1>
+            <p class="hero-lead" style="margin-bottom:1.1rem;">
+              WokBeta is a Discord workflow for sports picks with structured intake and tracking—designed so forecast and settlement remain strictly distinct stages.
+            </p>
+            <div class="fact-strip">
+              <span class="tag">Discord workflow</span>
+              <span class="tag">Pick intake</span>
+              <span class="tag">Tracking</span>
+              <span class="tag">Forecast ≠ Settlement</span>
+            </div>
+            <div class="repo-link-row">
+              <a class="btn btn-primary btn-sm" href="https://github.com/sudo-thoth/WokBeta" target="_blank" rel="noopener noreferrer">
+                View Public Repository
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="preview-stage preview-stage-lg">
+            <span class="preview-label">Synthetic preview</span>
+            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic three-lane workflow diagram showing distinct Intake, Forecast, and Settlement records">
+              <rect width="480" height="258" fill="#071226"/>
+              <!-- Lane 1 -->
+              <rect x="24" y="48" width="128" height="162" rx="14" fill="rgba(96,165,250,0.12)" stroke="rgba(96,165,250,0.45)"/>
+              <text x="88" y="72" fill="#bfdbfe" font-size="11" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">1. INTAKE</text>
+              <rect x="40" y="90" width="96" height="34" rx="8" fill="#172554" class="anim-token"/>
+              <rect x="52" y="102" width="56" height="8" rx="4" fill="#93c5fd"/>
+              <rect x="40" y="138" width="96" height="34" rx="8" fill="#172554" opacity="0.72"/>
+              <rect x="52" y="150" width="46" height="8" rx="4" fill="#60a5fa"/>
+              <!-- Lane 2 -->
+              <rect x="176" y="48" width="128" height="162" rx="14" fill="rgba(168,85,247,0.13)" stroke="rgba(168,85,247,0.45)"/>
+              <text x="240" y="72" fill="#e9d5ff" font-size="11" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">2. FORECAST</text>
+              <rect x="192" y="90" width="96" height="34" rx="8" fill="#3b0764" class="anim-token-delay"/>
+              <rect x="204" y="102" width="60" height="8" rx="4" fill="#d8b4fe"/>
+              <rect x="192" y="138" width="96" height="34" rx="8" fill="#3b0764" opacity="0.72"/>
+              <rect x="204" y="150" width="48" height="8" rx="4" fill="#a855f7"/>
+              <!-- Hard boundary -->
+              <line x1="316" y1="38" x2="316" y2="220" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 5"/>
+              <!-- Lane 3 -->
+              <rect x="328" y="48" width="128" height="162" rx="14" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.45)"/>
+              <text x="392" y="72" fill="#a7f3d0" font-size="11" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">3. SETTLEMENT</text>
+              <rect x="344" y="90" width="96" height="34" rx="8" fill="#064e3b"/>
+              <rect x="356" y="102" width="58" height="8" rx="4" fill="#6ee7b7"/>
+              <rect x="344" y="138" width="96" height="34" rx="8" fill="#064e3b" opacity="0.72"/>
+              <rect x="356" y="150" width="44" height="8" rx="4" fill="#34d399"/>
+              <text x="240" y="236" fill="#fde68a" font-size="10.5" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">BOUNDARY: FORECAST AND SETTLEMENT ARE DISTINCT</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;" aria-labelledby="wb-demo-heading">
+      <div class="container">
+        <div class="lab-shell" data-wokbeta-demo>
+          <div class="lab-toolbar">
+            <div>
+              <h2 id="wb-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Interactive Stage Separation Explorer</h2>
+              <p class="roi-sub" style="margin:0;">Walk through a synthetic example showing why intake, forecast, and settlement live in separate lanes.</p>
+            </div>
+            <div style="display:flex;align-items:center;gap:0.6rem;flex-wrap:wrap;">
+              <span class="badge badge-synthetic">Synthetic Workflow Model</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-wb-reset>Reset</button>
+            </div>
+          </div>
+
+          <div class="stepper-row stepper-row-3" role="group" aria-label="Select workflow stage">
+            <button type="button" class="step-btn" data-wb-stage="intake" aria-pressed="true"><span>STAGE 01</span><strong>Intake</strong></button>
+            <button type="button" class="step-btn" data-wb-stage="forecast" aria-pressed="false"><span>STAGE 02</span><strong>Forecast</strong></button>
+            <button type="button" class="step-btn" data-wb-stage="settlement" aria-pressed="false"><span>STAGE 03</span><strong>Settlement</strong></button>
+          </div>
+
+          <div class="state-grid-3">
+            <div class="lane-card" data-wb-lane="intake">
+              <h4 style="color:#bfdbfe;">Intake <span class="badge badge-sky">Sample</span></h4>
+              <p class="mono" style="margin:0;font-size:0.82rem;color:var(--text-secondary);">
+                entry_id: SYN-104<br>
+                event: Match A (Synthetic)<br>
+                status: Parsed &amp; queued
+              </p>
+            </div>
+            <div class="lane-card" data-wb-lane="forecast">
+              <h4 style="color:#e9d5ff;">Forecast <span class="badge badge-violet">Immutable</span></h4>
+              <p class="mono" style="margin:0;font-size:0.82rem;color:var(--text-secondary);">
+                entry_id: SYN-104<br>
+                stage: Pre-event projection<br>
+                lock: Frozen before outcome
+              </p>
+            </div>
+            <div class="lane-card" data-wb-lane="settlement">
+              <h4 style="color:#a7f3d0;">Settlement <span class="badge badge-emerald">Separate</span></h4>
+              <p class="mono" style="margin:0;font-size:0.82rem;color:var(--text-secondary);">
+                entry_id: SYN-104<br>
+                stage: Post-event record<br>
+                rule: Never overwrites forecast
+              </p>
+            </div>
+          </div>
+
+          <div class="sim-stage" style="margin-top:1rem;">
+            <p style="margin:0;color:var(--text-secondary);" data-wb-summary aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;">
+      <div class="container">
+        <div class="info-grid">
+          <div class="panel-card">
+            <h3>Public Scope</h3>
+            <ul>
+              <li>Discord-based workflow for sports pick intake and structured tracking.</li>
+              <li>Forecast records and settlement records are intentionally kept distinct.</li>
+              <li>No private channel logs, user identifiers, or performance metrics are reproduced.</li>
+            </ul>
+          </div>
+          <div class="panel-card">
+            <h3>AI-Assisted Engineering Fit</h3>
+            <ul>
+              <li>Explicit record boundaries keep automated edits from conflating workflow stages.</li>
+              <li>Diff review verifies that settlement updates cannot overwrite prior forecasts.</li>
+              <li>Deterministic synthetic checks make state separation easy to validate.</li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="project-nav-footer" aria-label="Project navigation">
+          <a class="btn btn-secondary btn-sm" href="bugbite.html">← BugBite</a>
+          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
+          <a class="btn btn-primary btn-sm" href="dvh-dashboard.html">Synthetic DVH Explorer →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">Static portfolio · All previews and workflow examples are original and wholly synthetic.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Overview</a></li>
+        <li><a href="locklab.html">LockLab</a></li>
+        <li><a href="thoth-ios.html">THOTH iOS</a></li>
+        <li><a href="paqmap.html">PaqMap</a></li>
+        <li><a href="bugbite.html">BugBite</a></li>
+        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/project-demos.js"></script>
+<script src="../assets/viewer.js"></script></body>
+</html>

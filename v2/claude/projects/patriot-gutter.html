@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patriot Gutter Solutions — Logan Tucker Portfolio</title>
+  <meta name="description" content="Case study for Patriot Gutter Solutions, a Virginia Beach gutter contractor website with a services overview and an interactive home exterior color visualizer.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../assets/viewer.css"></head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Patriot Gutter Solutions</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <span class="badge badge-teal">Local Business Website · Virginia Beach, VA</span>
+            <h1>Patriot Gutter Solutions</h1>
+            <p class="hero-lead" style="margin-bottom:1.1rem;">
+              A services website for Patriot Gutter Solutions LLC, a gutter contractor based in Virginia Beach, Virginia, built around a clear services overview and an interactive home exterior color visualizer so a homeowner can preview siding, trim, and gutter colors before committing to a job.
+            </p>
+            <div class="fact-strip">
+              <span class="tag">Services overview</span>
+              <span class="tag">Color visualizer</span>
+              <span class="tag">Virginia Beach, VA</span>
+            </div>
+            <div class="repo-link-row">
+              <a class="btn btn-primary btn-sm" href="https://patriotguttersolutions.com/" target="_blank" rel="noopener noreferrer">
+                Visit Live Site
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="preview-stage preview-stage-lg">
+            <span class="preview-label">Synthetic preview</span>
+            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic preview of a house roofline with a gutter line and cycling exterior color swatches">
+              <defs>
+                <linearGradient id="pgh-bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#063430"/>
+                  <stop offset="100%" stop-color="#0b1020"/>
+                </linearGradient>
+              </defs>
+              <rect width="480" height="258" fill="url(#pgh-bg)"/>
+              <path d="M70 160 L240 70 L410 160" fill="none" stroke="#99f6e4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M66 160h348" stroke="#2dd4bf" stroke-width="6" stroke-linecap="round" class="anim-dash"/>
+              <circle cx="400" cy="160" r="6" fill="#99f6e4" class="anim-glow"/>
+              <rect x="112" y="186" width="256" height="48" rx="8" fill="rgba(13,25,38,0.92)" stroke="rgba(45,212,191,0.4)"/>
+              <rect x="132" y="200" width="28" height="22" rx="5" fill="#2dd4bf" class="anim-token"/>
+              <rect x="226" y="200" width="28" height="22" rx="5" fill="#5eead4" class="anim-token-delay"/>
+              <rect x="320" y="200" width="28" height="22" rx="5" fill="#134e4a"/>
+              <text x="240" y="250" fill="#99f6e4" font-size="11" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">HOME EXTERIOR COLOR VISUALIZER</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;" aria-labelledby="pg-demo-heading">
+      <div class="container">
+        <div class="lab-shell" data-patriot-demo>
+          <div class="lab-toolbar">
+            <div>
+              <h2 id="pg-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Interactive Home Exterior Color Visualizer</h2>
+              <p class="roi-sub" style="margin:0;">Pick siding, trim, and gutter colors, then switch between K-style and half-round gutter profiles.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-pg-reset>Reset to default palette</button>
+          </div>
+
+          <div class="dvh-layout">
+            <div class="house-stage" data-pg-house></div>
+
+            <aside class="dvh-sidebar" aria-label="Color and gutter style controls">
+              <div class="swatch-group">
+                <span class="swatch-group-label">Siding color</span>
+                <div class="swatch-row" data-pg-swatch-row="siding" role="group" aria-label="Choose siding color"></div>
+              </div>
+              <div class="swatch-group">
+                <span class="swatch-group-label">Trim color</span>
+                <div class="swatch-row" data-pg-swatch-row="trim" role="group" aria-label="Choose trim color"></div>
+              </div>
+              <div class="swatch-group">
+                <span class="swatch-group-label">Gutter color</span>
+                <div class="swatch-row" data-pg-swatch-row="gutter" role="group" aria-label="Choose gutter color"></div>
+              </div>
+              <div class="swatch-group" style="margin-bottom:0;">
+                <span class="swatch-group-label">Gutter style</span>
+                <div class="segmented" role="group" aria-label="Choose gutter style">
+                  <button type="button" data-pg-style="kstyle" aria-pressed="true">K-style</button>
+                  <button type="button" data-pg-style="halfround" aria-pressed="false">Half-round</button>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <p class="mono" style="margin:1rem 0 0;color:var(--text-secondary);font-size:0.86rem;" data-pg-readout aria-live="polite"></p>
+
+          <div class="disclaimer-bar">
+            <strong>Sample visualization notice:</strong> The house illustration, color names, and swatches above are an original synthetic illustration built for this portfolio to demonstrate the color-visualizer interaction. They are not photographs of a real property and do not represent a specific quote or product catalog.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;">
+      <div class="container">
+        <div class="info-grid">
+          <div class="panel-card">
+            <h3>Public Scope</h3>
+            <ul>
+              <li>Services website for a Virginia Beach, VA gutter contractor.</li>
+              <li>Home exterior color visualizer lets a homeowner compare siding, trim, and gutter colors together.</li>
+              <li>Gutter style switch (K-style vs. half-round) keeps the visualizer grounded in real contractor terminology.</li>
+            </ul>
+          </div>
+          <div class="panel-card">
+            <h3>AI-Assisted Engineering Fit</h3>
+            <ul>
+              <li>Scoped the visualizer to color and style state only, so layout and services copy stayed untouched.</li>
+              <li>Reviewed generated SVG markup by hand to keep the illustration lightweight and dependency-free.</li>
+              <li>Clear "sample illustration" labeling keeps the preview honest about what it is and is not.</li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="project-nav-footer" aria-label="Project navigation">
+          <a class="btn btn-secondary btn-sm" href="parking-ticket-prototype.html">← Parking-Ticket Prototype</a>
+          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
+          <a class="btn btn-primary btn-sm" href="seedful.html">Seedful →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">Static portfolio · House illustration and swatch names are original and synthetic.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Overview</a></li>
+        <li><a href="seedful.html">Seedful</a></li>
+        <li><a href="pax-construction.html">PAX Construction</a></li>
+        <li><a href="locklab.html">LockLab</a></li>
+        <li><a href="thoth-ios.html">THOTH iOS</a></li>
+        <li><a href="paqmap.html">PaqMap</a></li>
+        <li><a href="bugbite.html">BugBite</a></li>
+        <li><a href="wokbeta.html">WokBeta</a></li>
+        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+        <li><a href="parking-ticket-prototype.html">Parking-Ticket Prototype</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/project-demos.js"></script>
+<script src="../assets/viewer.js"></script></body>
+</html>

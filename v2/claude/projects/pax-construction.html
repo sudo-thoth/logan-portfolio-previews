@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PAX Construction — Logan Tucker Portfolio</title>
+  <meta name="description" content="PAX Construction is a contractor website concept built with Bootstrap, HTML, CSS, and JS, shown here with an interactive project and service chooser.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../assets/viewer.css"></head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">PAX Construction</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <span class="badge badge-orange">Website Concept · Bootstrap, HTML, CSS, JS</span>
+            <h1>PAX Construction</h1>
+            <p class="hero-lead" style="margin-bottom:1.1rem;">
+              PAX Construction is a contractor website concept built with Bootstrap, HTML, CSS, and JavaScript, featuring local job-site imagery and a project-and-service chooser that matches a service type to a typical project scale.
+            </p>
+            <div class="fact-strip">
+              <span class="tag">Service chooser</span>
+              <span class="tag">Project scale picker</span>
+              <span class="tag">Bootstrap layout</span>
+              <span class="tag">Local job imagery (concept)</span>
+            </div>
+          </div>
+
+          <div class="preview-stage preview-stage-lg">
+            <span class="preview-label">Synthetic preview</span>
+            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic preview of a blueprint grid with a building outline and an active project indicator">
+              <defs>
+                <linearGradient id="paxh-bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#241405"/>
+                  <stop offset="100%" stop-color="#0b1020"/>
+                </linearGradient>
+              </defs>
+              <rect width="480" height="258" fill="url(#paxh-bg)"/>
+              <path d="M0 196 L480 196 M0 130 L480 130 M120 0 L120 258 M360 0 L360 258" stroke="rgba(251,146,60,0.12)" stroke-width="1.6"/>
+              <rect x="150" y="108" width="180" height="116" fill="none" stroke="#fb923c" stroke-width="3"/>
+              <path d="M150 108 L240 58 L330 108" fill="none" stroke="#fdba74" stroke-width="3" stroke-linejoin="round"/>
+              <rect x="178" y="146" width="36" height="36" fill="rgba(251,146,60,0.18)" stroke="#fb923c" stroke-width="2.4"/>
+              <rect x="264" y="146" width="36" height="36" fill="rgba(251,146,60,0.18)" stroke="#fb923c" stroke-width="2.4"/>
+              <line x1="60" y1="232" x2="420" y2="232" stroke="#fdba74" stroke-width="2.4" stroke-dasharray="7 7" class="anim-dash"/>
+              <circle cx="240" cy="78" r="16" fill="none" stroke="#fb923c" stroke-width="2" class="anim-pulse-ring"/>
+              <text x="240" y="248" fill="#fed7aa" font-size="11" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">PROJECT &amp; SERVICE CHOOSER</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;" aria-labelledby="pax-demo-heading">
+      <div class="container">
+        <div class="lab-shell" data-pax-demo>
+          <div class="lab-toolbar">
+            <div>
+              <h2 id="pax-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Interactive Project &amp; Service Chooser</h2>
+              <p class="roi-sub" style="margin:0;">Pick a service and a project scale to see a sample scope checklist and an illustrative timeline range.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-pax-reset>Reset chooser</button>
+          </div>
+
+          <div class="chooser-grid">
+            <div class="stepper-row-3" style="display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:0.7rem;" role="group" aria-label="Choose a service">
+              <button type="button" class="step-btn" data-pax-service="remodeling" aria-pressed="true"><span>SERVICE</span><strong>Remodeling</strong></button>
+              <button type="button" class="step-btn" data-pax-service="additions" aria-pressed="false"><span>SERVICE</span><strong>Additions</strong></button>
+              <button type="button" class="step-btn" data-pax-service="roofing" aria-pressed="false"><span>SERVICE</span><strong>Roofing</strong></button>
+              <button type="button" class="step-btn" data-pax-service="decks" aria-pressed="false"><span>SERVICE</span><strong>Decks &amp; Patios</strong></button>
+            </div>
+
+            <div class="segmented" role="group" aria-label="Choose a project scale">
+              <button type="button" data-pax-scale="small" aria-pressed="false">Small</button>
+              <button type="button" data-pax-scale="medium" aria-pressed="true">Medium</button>
+              <button type="button" data-pax-scale="large" aria-pressed="false">Large</button>
+            </div>
+
+            <div class="dvh-layout">
+              <div class="chooser-summary" data-pax-summary></div>
+              <aside class="illustration-frame" data-pax-icon aria-label="Illustrative synthetic icon for the selected service"></aside>
+            </div>
+          </div>
+
+          <div class="disclaimer-bar">
+            <strong>Illustrative sample notice:</strong> Scope checklists, icons, and timeline ranges above are wholly invented sample content for demonstrating the chooser interaction — not a real quote, catalog, or set of job photographs. The production concept uses Bootstrap, HTML, CSS, and JS; this portfolio recreates the chooser interaction using the portfolio's own zero-dependency styling.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;">
+      <div class="container">
+        <div class="info-grid">
+          <div class="panel-card">
+            <h3>Public Scope</h3>
+            <ul>
+              <li>Contractor website concept built with Bootstrap, HTML, CSS, and JS.</li>
+              <li>Local job-site imagery sits alongside a service overview and project gallery.</li>
+              <li>Interactive chooser helps a visitor match a service to a typical project scale.</li>
+            </ul>
+          </div>
+          <div class="panel-card">
+            <h3>AI-Assisted Engineering Fit</h3>
+            <ul>
+              <li>Service and scale state stay isolated from layout markup, keeping generated diffs small.</li>
+              <li>Every scope list and timeline range is labeled as an illustrative sample, not a quote.</li>
+              <li>Chooser logic is pure data lookup — easy to regression-check after any edit.</li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="project-nav-footer" aria-label="Project navigation">
+          <a class="btn btn-secondary btn-sm" href="seedful.html">← Seedful</a>
+          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
+          <a class="btn btn-primary btn-sm" href="locklab.html">LockLab →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">Static portfolio · Icons, scope lists, and timeline ranges are original and wholly synthetic.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Overview</a></li>
+        <li><a href="patriot-gutter.html">Patriot Gutter Solutions</a></li>
+        <li><a href="seedful.html">Seedful</a></li>
+        <li><a href="locklab.html">LockLab</a></li>
+        <li><a href="thoth-ios.html">THOTH iOS</a></li>
+        <li><a href="paqmap.html">PaqMap</a></li>
+        <li><a href="bugbite.html">BugBite</a></li>
+        <li><a href="wokbeta.html">WokBeta</a></li>
+        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+        <li><a href="parking-ticket-prototype.html">Parking-Ticket Prototype</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/project-demos.js"></script>
+<script src="../assets/viewer.js"></script></body>
+</html>

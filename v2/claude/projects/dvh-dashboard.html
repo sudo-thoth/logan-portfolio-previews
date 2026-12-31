@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Synthetic DVH Explorer — Logan Tucker Portfolio</title>
+  <meta name="description" content="A wholly synthetic scientific dashboard case study featuring an interactive cumulative dose-volume histogram (DVH) with labeled Gy units and region comparison.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../assets/viewer.css"></head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="#interactive-dvh">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Synthetic DVH Explorer</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <span class="badge badge-violet">Scientific Dashboard Case Study</span>
+            <h1>Synthetic DVH Explorer</h1>
+            <p class="hero-lead" style="margin-bottom:1.1rem;">
+              A wholly synthetic dose-volume histogram dashboard built to explore cumulative dose-volume curves, scrub exact dose levels in <strong>Gy</strong>, and compare regions side by side with zero third-party libraries.
+            </p>
+            <div class="fact-strip">
+              <span class="tag">Cumulative DVH</span>
+              <span class="tag">Labeled dose units (Gy)</span>
+              <span class="tag">Region comparison</span>
+              <span class="tag">Wholly synthetic</span>
+            </div>
+          </div>
+
+          <div class="preview-stage preview-stage-lg">
+            <span class="preview-label">Synthetic preview</span>
+            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic preview of cumulative dose-volume histogram curves with sweeping Gy cursor">
+              <defs>
+                <clipPath id="dvh-hero-clip">
+                  <rect x="50" y="42" width="388" height="168"/>
+                </clipPath>
+              </defs>
+              <rect width="480" height="258" fill="#120826"/>
+              <rect x="50" y="42" width="388" height="168" fill="#070c1a" stroke="rgba(148,163,184,0.24)"/>
+              <path d="M50 84h388M50 126h388M50 168h388M147 42v168M244 42v168M341 42v168" stroke="rgba(148,163,184,0.12)" stroke-dasharray="4 5"/>
+              <g clip-path="url(#dvh-hero-clip)">
+                <path d="M50 50 L292 53 Q328 56 344 128 T378 206 L438 206" fill="none" stroke="#22d3ee" stroke-width="3.2"/>
+                <path d="M50 50 Q158 58 208 124 T336 200 L438 206" fill="none" stroke="#a855f7" stroke-width="3"/>
+                <path d="M50 50 Q112 64 148 144 T258 204 L438 206" fill="none" stroke="#34d399" stroke-width="2.8"/>
+                <path d="M50 50 Q94 74 124 158 T222 205 L438 206" fill="none" stroke="#fbbf24" stroke-width="2.4"/>
+              </g>
+              <g class="anim-dvh-cursor">
+                <line x1="120" y1="42" x2="120" y2="210" stroke="#f4f7ff" stroke-width="1.6" opacity="0.85"/>
+                <circle cx="120" cy="51" r="4.5" fill="#22d3ee"/>
+                <circle cx="120" cy="63" r="4.5" fill="#a855f7"/>
+                <circle cx="120" cy="87" r="4.5" fill="#34d399"/>
+              </g>
+              <text x="244" y="232" fill="#c0cde6" font-size="11" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">DOSE (Gy) VS CUMULATIVE VOLUME (%)</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="interactive-dvh" style="padding-top:1rem;" aria-labelledby="dvh-page-heading">
+      <div class="container">
+        <div class="section-header" style="margin-bottom:1.3rem;">
+          <div>
+            <h2 class="section-title" id="dvh-page-heading" style="margin-top:0;">Interactive Cumulative DVH Workbench</h2>
+            <p class="section-subtitle">
+              All values in the chart, region comparator, and dosimetric table (<code>D95</code>, <code>D50</code>, <code>D5</code>, <code>Dmax</code>, <code>V20Gy</code>, <code>V40Gy</code>, <code>V60Gy</code>) are computed live from the plotted synthetic arrays.
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-shell" data-dvh-app="page"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;">
+      <div class="container">
+        <div class="info-grid">
+          <div class="panel-card">
+            <h3>Interaction Design Choices</h3>
+            <ul>
+              <li>Explicit unit labeling on every axis, badge, and computed metric (<code>Gy</code> and <code>%</code> volume).</li>
+              <li>Dual control path: direct pointer scrubbing on the SVG plot plus a keyboard-accessible range slider.</li>
+              <li>Live monotonic curve interpolation ensures the tooltip, comparator, and table always agree.</li>
+            </ul>
+          </div>
+          <div class="panel-card">
+            <h3>Synthetic Data Discipline</h3>
+            <ul>
+              <li>Curves are generated via clean analytical sigmoid functions in JavaScript.</li>
+              <li>Generic region names (<code>Target PTV</code>, <code>Region A</code>, <code>Region B</code>, <code>Region C</code>) prevent confusion with clinical datasets.</li>
+              <li>Zero external charting libraries, stylesheets, or remote assets are used.</li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="project-nav-footer" aria-label="Project navigation">
+          <a class="btn btn-secondary btn-sm" href="wokbeta.html">← WokBeta</a>
+          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
+          <a class="btn btn-primary btn-sm" href="parking-ticket-prototype.html">Parking-Ticket Prototype →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">Static portfolio · Wholly synthetic DVH case study — not clinical or patient data.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Overview</a></li>
+        <li><a href="locklab.html">LockLab</a></li>
+        <li><a href="thoth-ios.html">THOTH iOS</a></li>
+        <li><a href="paqmap.html">PaqMap</a></li>
+        <li><a href="bugbite.html">BugBite</a></li>
+        <li><a href="wokbeta.html">WokBeta</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/dvh-demo.js"></script>
+<script src="../assets/viewer.js"></script></body>
+</html>

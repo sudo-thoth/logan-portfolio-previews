@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PaqMap — Logan Tucker Portfolio</title>
+  <meta name="description" content="PaqMap is a separate phone navigation project with CarPlay work.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../assets/viewer.css"></head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">PaqMap</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <span class="badge badge-amber">Navigation · CarPlay Work</span>
+            <h1>PaqMap</h1>
+            <p class="hero-lead" style="margin-bottom:1.1rem;">
+              PaqMap is a separate phone navigation project with CarPlay work, exploring clear route guidance across handheld and in-vehicle display concepts.
+            </p>
+            <div class="fact-strip">
+              <span class="tag">Separate project</span>
+              <span class="tag">Phone navigation</span>
+              <span class="tag">CarPlay work</span>
+              <span class="tag">No availability claim</span>
+            </div>
+          </div>
+
+          <div class="preview-stage preview-stage-lg">
+            <span class="preview-label">Synthetic preview</span>
+            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic concept map preview showing a glowing amber navigation path and CarPlay HUD">
+              <rect width="480" height="258" fill="#140f06"/>
+              <path d="M0 185 L480 112 M0 110 L480 44 M110 0 L175 258 M290 0 L345 258" stroke="rgba(148,163,184,0.16)" stroke-width="2"/>
+              <path d="M 42 152 Q 86 122 118 96 T 206 58 T 274 36" transform="scale(1.5 1.25) translate(10 18)" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="10" stroke-linecap="round"/>
+              <path d="M 42 152 Q 86 122 118 96 T 206 58 T 274 36" transform="scale(1.5 1.25) translate(10 18)" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" class="anim-route"/>
+              <circle cx="426" cy="67" r="9" fill="#34d399" stroke="#060912" stroke-width="2.5"/>
+              <g transform="scale(1.5 1.25) translate(10 18)">
+                <circle r="6.5" fill="#fef08a" stroke="#fbbf24" stroke-width="2.5" class="anim-puck"/>
+              </g>
+              <rect x="28" y="182" width="232" height="48" rx="12" fill="rgba(10,14,26,0.92)" stroke="rgba(251,191,36,0.48)"/>
+              <path d="M50 212v-12h14m0 0-5-5m5 5-5 5" stroke="#fbbf24" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="78" y="203" fill="#fef3c7" font-size="11" font-family="ui-monospace, monospace" font-weight="700">CARPLAY CONCEPT HUD</text>
+              <text x="78" y="219" fill="#93a6c9" font-size="9.5" font-family="ui-monospace, monospace">Wholly synthetic vector corridor</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;" aria-labelledby="pm-demo-heading">
+      <div class="container">
+        <div class="lab-shell" data-paqmap-demo>
+          <div class="lab-toolbar">
+            <div>
+              <h2 id="pm-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Surface Concept Switcher (Phone vs. CarPlay)</h2>
+              <p class="roi-sub" style="margin:0;">Compare how guidance hierarchy adapts between a handheld surface and a dashboard surface using synthetic cues.</p>
+            </div>
+            <div style="display:flex;align-items:center;gap:0.6rem;flex-wrap:wrap;">
+              <span class="badge badge-amber" data-pm-tag>Phone View</span>
+              <button type="button" class="btn btn-secondary btn-sm" data-pm-reset>Reset</button>
+            </div>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Switch synthetic surface concept" style="margin-bottom:1.1rem;">
+            <button type="button" data-pm-mode="phone" aria-pressed="true">Phone Surface Concept</button>
+            <button type="button" data-pm-mode="carplay" aria-pressed="false">CarPlay Surface Concept</button>
+          </div>
+
+          <div class="sim-stage">
+            <h3 style="margin:0 0 0.5rem;" data-pm-title aria-live="polite"></h3>
+            <p class="mono" style="margin:0 0 0.6rem;color:var(--amber);" data-pm-cue aria-live="polite"></p>
+            <p style="margin:0;color:var(--text-secondary);" data-pm-layout aria-live="polite"></p>
+          </div>
+
+          <div class="disclaimer-bar">
+            <strong>Availability notice:</strong> PaqMap is presented solely as a separate phone navigation project with CarPlay work. No public release, store listing, or availability claim is made.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;">
+      <div class="container">
+        <div class="info-grid">
+          <div class="panel-card">
+            <h3>Public Scope</h3>
+            <ul>
+              <li>Separate phone navigation project distinct from LockLab and THOTH iOS.</li>
+              <li>Includes CarPlay work focused on readable, glanceable navigation UI.</li>
+              <li>Synthetic corridor preview uses zero third-party map tiles or external APIs.</li>
+            </ul>
+          </div>
+          <div class="panel-card">
+            <h3>AI-Assisted Engineering Fit</h3>
+            <ul>
+              <li>Isolated UI template experiments make CarPlay surface changes easy to review.</li>
+              <li>Clear regression checks help ensure shared navigation logic stays consistent.</li>
+              <li>Accurate communication avoids overstating release or store availability.</li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="project-nav-footer" aria-label="Project navigation">
+          <a class="btn btn-secondary btn-sm" href="thoth-ios.html">← THOTH iOS</a>
+          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
+          <a class="btn btn-primary btn-sm" href="bugbite.html">BugBite →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">Static portfolio · All previews and route concepts are original and wholly synthetic.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Overview</a></li>
+        <li><a href="locklab.html">LockLab</a></li>
+        <li><a href="thoth-ios.html">THOTH iOS</a></li>
+        <li><a href="bugbite.html">BugBite</a></li>
+        <li><a href="wokbeta.html">WokBeta</a></li>
+        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/project-demos.js"></script>
+<script src="../assets/viewer.js"></script></body>
+</html>

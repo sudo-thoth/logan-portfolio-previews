@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seedful — Logan Tucker Portfolio</title>
+  <meta name="description" content="Seedful is a SwiftUI plant-care companion featuring Today check-ins, soil observations, reminders, and plant stories with an interactive local care log.">
+  <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/viewer.css"></head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Seedful</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <span class="badge badge-emerald">SwiftUI App · Plant Companion</span>
+            <h1>Seedful</h1>
+            <p class="hero-lead" style="margin-bottom:1.1rem;">
+              A SwiftUI plant-care companion organized around calm Today check-ins, practical soil observations, gentle reminders, and personal plant stories.
+            </p>
+            <div class="fact-strip">
+              <span class="tag">SwiftUI</span>
+              <span class="tag">Today check-ins</span>
+              <span class="tag">Soil observations</span>
+              <span class="tag">Reminders &amp; stories</span>
+            </div>
+          </div>
+
+          <div class="preview-stage preview-stage-lg">
+            <span class="preview-label">Synthetic preview</span>
+            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic preview of Seedful botanical leaves swaying above a soil moisture meter">
+              <defs>
+                <clipPath id="sf-hero-clip"><rect x="0" y="0" width="480" height="258"/></clipPath>
+              </defs>
+              <g clip-path="url(#sf-hero-clip)">
+                <rect width="480" height="258" fill="#081811"/>
+                <rect x="34" y="34" width="412" height="190" rx="18" fill="#0d1f18" stroke="rgba(132,204,22,0.42)"/>
+                <!-- Stylized pot & swaying leaves -->
+                <path d="M128 164 L142 198 L190 198 L204 164 Z" fill="#854d0e" stroke="#facc15" stroke-opacity="0.35" stroke-width="1.5"/>
+                <g class="anim-leaf">
+                  <path d="M166 164 Q124 128 134 86 Q168 104 166 164 Z" fill="#34d399"/>
+                </g>
+                <g class="anim-leaf-delay">
+                  <path d="M166 164 Q208 122 198 78 Q166 102 166 164 Z" fill="#84cc16"/>
+                </g>
+                <path d="M166 164 Q166 116 166 72" stroke="#a3e635" stroke-width="2.4" fill="none"/>
+                <!-- Companion UI panels -->
+                <text x="242" y="76" fill="#d9f99d" font-size="11" font-family="ui-monospace, monospace" font-weight="700">TODAY CHECK-INS · SAMPLE</text>
+                <rect x="242" y="90" width="176" height="26" rx="8" fill="rgba(52,211,153,0.16)" stroke="rgba(52,211,153,0.35)"/>
+                <text x="256" y="107" fill="#ecfdf5" font-size="10" font-family="ui-monospace, monospace">✓ Soil moisture check</text>
+                <rect x="242" y="126" width="176" height="26" rx="8" fill="rgba(132,204,22,0.14)" stroke="rgba(132,204,22,0.35)"/>
+                <text x="256" y="143" fill="#ecfccb" font-size="10" font-family="ui-monospace, monospace">○ Rotate pot toward light</text>
+                <text x="242" y="176" fill="#93a6c9" font-size="9.5" font-family="ui-monospace, monospace">SOIL LOG &amp; PLANT STORIES</text>
+                <rect x="242" y="184" width="176" height="10" rx="5" fill="rgba(148,163,184,0.18)"/>
+                <rect x="242" y="184" width="122" height="10" rx="5" fill="linear-gradient(90deg,#34d399,#84cc16)" style="fill:#84cc16;"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;" aria-labelledby="sf-demo-heading">
+      <div class="container">
+        <div class="lab-shell" data-seedful-demo>
+          <div class="lab-toolbar">
+            <div>
+              <h2 id="sf-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Interactive Care Log, Check-Ins &amp; Plant Stories</h2>
+              <p class="roi-sub" style="margin:0;">Toggle Today check-ins, log new soil observations, and browse plant stories. Everything saves locally in your browser.</p>
+            </div>
+            <div style="display:flex;gap:0.55rem;align-items:center;flex-wrap:wrap;">
+              <button type="button" class="btn-reset" data-sf-reset>Reset care log</button>
+              <span class="badge badge-synthetic">Local Sample State</span>
+            </div>
+          </div>
+
+          <div class="info-grid">
+            <div class="panel-card">
+              <h3>Today Check-Ins &amp; Reminders</h3>
+              <div class="entry-list" data-sf-checkins></div>
+            </div>
+
+            <div class="panel-card">
+              <h3>Plant Stories</h3>
+              <div class="segmented" role="group" aria-label="Select plant story" style="margin:0.5rem 0 0.9rem;">
+                <button type="button" data-sf-story="monstera" aria-pressed="true">Monstera</button>
+                <button type="button" data-sf-story="pothos" aria-pressed="false">Pothos</button>
+                <button type="button" data-sf-story="fern" aria-pressed="false">Fern</button>
+              </div>
+              <div class="sim-stage">
+                <h4 style="margin:0 0 0.25rem;" data-sf-story-title></h4>
+                <div class="badge badge-emerald" style="margin-bottom:0.65rem;" data-sf-story-light></div>
+                <p style="margin:0;color:var(--text-secondary);" data-sf-story-body></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card" style="margin-top:1.25rem;">
+            <h3>Soil Observations (Editable Care Log)</h3>
+            <div class="editor-grid" style="margin-top:0.8rem;">
+              <div>
+                <label class="field-label" for="sf-plant-select">Plant</label>
+                <select id="sf-plant-select" class="field-select" data-sf-plant>
+                  <option>Monstera Deliciosa (Sample)</option>
+                  <option>Golden Pothos (Sample)</option>
+                  <option>Boston Fern (Sample)</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="sf-moisture-select">Soil Feel</label>
+                <select id="sf-moisture-select" class="field-select" data-sf-moisture>
+                  <option>Dry top layer</option>
+                  <option>Slightly damp</option>
+                  <option>Evenly moist</option>
+                  <option>Wet / hold off</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="sf-note-input">Observation Note</label>
+                <input id="sf-note-input" type="text" class="field-input" placeholder="e.g., Fresh node spotted" data-sf-note>
+              </div>
+              <div>
+                <button type="button" class="btn btn-primary btn-sm" style="width:100%;" data-sf-add-log>Add Soil Observation</button>
+              </div>
+            </div>
+            <div class="entry-list" data-sf-logs></div>
+          </div>
+
+          <div class="disclaimer-bar">
+            <strong>Sample companion data:</strong> Plant entries, reminders, and soil notes shown here are wholly synthetic local examples illustrating the Seedful SwiftUI companion workflow.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;">
+      <div class="container">
+        <nav class="project-nav-footer" aria-label="Project navigation">
+          <a class="btn btn-secondary btn-sm" href="patriot-gutter-solutions.html">← Patriot Gutter Solutions</a>
+          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
+          <a class="btn btn-primary btn-sm" href="pax-construction.html">PAX Construction →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">Static offline portfolio · Seedful care log saves locally in your browser with one-click reset.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Overview</a></li>
+        <li><a href="patriot-gutter-solutions.html">Patriot Gutter Solutions</a></li>
+        <li><a href="pax-construction.html">PAX Construction</a></li>
+        <li><a href="locklab.html">LockLab</a></li>
+        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/project-demos.js"></script>
+<script src="../assets/viewer.js"></script></body>
+</html>
