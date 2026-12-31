@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THOTH iOS — Logan Tucker Portfolio</title>
+  <meta name="description" content="THOTH iOS features a two-phone pairing flow verified in simulation.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">THOTH iOS</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <span class="badge badge-cyan">iOS Pairing · Verified in Simulation</span>
+            <h1>THOTH iOS</h1>
+            <p class="hero-lead" style="margin-bottom:1.1rem;">
+              THOTH iOS includes a two-phone pairing flow verified in simulation—structured around clear discovery, handshake, confirmation, and paired-state transitions.
+            </p>
+            <div class="fact-strip">
+              <span class="tag">Two-phone pairing</span>
+              <span class="tag">Verified in simulation</span>
+              <span class="tag">Explicit state flow</span>
+            </div>
+          </div>
+
+          <div class="preview-stage preview-stage-lg">
+            <span class="preview-label">Synthetic preview</span>
+            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic preview showing two phones exchanging pairing signals in simulation">
+              <rect width="480" height="258" fill="#061423"/>
+              <circle cx="240" cy="126" r="42" fill="none" stroke="#22d3ee" stroke-width="2" class="anim-pulse-ring"/>
+              <circle cx="240" cy="126" r="42" fill="none" stroke="#a855f7" stroke-width="2" class="anim-pulse-ring-delay"/>
+              <line x1="168" y1="126" x2="312" y2="126" stroke="#67e8f9" stroke-width="2.6" stroke-dasharray="8 8" class="anim-dash"/>
+              <!-- Phone A -->
+              <rect x="74" y="42" width="96" height="172" rx="18" fill="#0d1729" stroke="#22d3ee" stroke-width="2.4"/>
+              <rect x="104" y="54" width="36" height="5" rx="2.5" fill="#334155"/>
+              <circle cx="122" cy="112" r="20" fill="rgba(34,211,238,0.18)" stroke="#22d3ee"/>
+              <text x="122" y="117" fill="#a5f3fc" font-size="13" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">A</text>
+              <rect x="92" y="150" width="60" height="8" rx="4" fill="#22d3ee"/>
+              <rect x="98" y="166" width="48" height="7" rx="3.5" fill="#475569"/>
+              <!-- Phone B -->
+              <rect x="310" y="42" width="96" height="172" rx="18" fill="#0d1729" stroke="#a855f7" stroke-width="2.4"/>
+              <rect x="340" y="54" width="36" height="5" rx="2.5" fill="#334155"/>
+              <circle cx="358" cy="112" r="20" fill="rgba(168,85,247,0.2)" stroke="#a855f7"/>
+              <text x="358" y="117" fill="#e9d5ff" font-size="13" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">B</text>
+              <rect x="328" y="150" width="60" height="8" rx="4" fill="#a855f7"/>
+              <rect x="334" y="166" width="48" height="7" rx="3.5" fill="#475569"/>
+              <rect x="174" y="196" width="132" height="24" rx="12" fill="rgba(52,211,153,0.16)" stroke="rgba(52,211,153,0.45)"/>
+              <text x="240" y="212" fill="#a7f3d0" font-size="10" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">SIMULATION VERIFIED</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;" aria-labelledby="thoth-demo-heading">
+      <div class="container">
+        <div class="lab-shell" data-thoth-demo>
+          <div class="lab-toolbar">
+            <div>
+              <h2 id="thoth-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Interactive Two-Phone Pairing Flow (Simulated Model)</h2>
+              <p class="roi-sub" style="margin:0;">Step through the synthetic pairing state machine from discovery to simulation-verified paired status.</p>
+            </div>
+            <span class="badge badge-cyan" data-thoth-badge aria-live="polite">Simulated Discovery</span>
+          </div>
+
+          <div class="stepper-row" role="group" aria-label="Select pairing flow step">
+            <button type="button" class="step-btn" data-thoth-step="0" aria-pressed="true"><span>STEP 01</span><strong>Discover</strong></button>
+            <button type="button" class="step-btn" data-thoth-step="1" aria-pressed="false"><span>STEP 02</span><strong>Handshake</strong></button>
+            <button type="button" class="step-btn" data-thoth-step="2" aria-pressed="false"><span>STEP 03</span><strong>Confirm Code</strong></button>
+            <button type="button" class="step-btn" data-thoth-step="3" aria-pressed="false"><span>STEP 04</span><strong>Sim Verified</strong></button>
+          </div>
+
+          <div class="sim-stage">
+            <div class="info-grid" style="margin-bottom:1rem;">
+              <div class="panel-card" style="border-color:rgba(34,211,238,0.4);">
+                <div class="roi-sub">SIMULATED ENDPOINT A</div>
+                <h3 style="margin-top:0.3rem;">Phone A</h3>
+                <p class="mono" data-thoth-a aria-live="polite"></p>
+              </div>
+              <div class="panel-card" style="border-color:rgba(168,85,247,0.4);">
+                <div class="roi-sub">SIMULATED ENDPOINT B</div>
+                <h3 style="margin-top:0.3rem;">Phone B</h3>
+                <p class="mono" data-thoth-b aria-live="polite"></p>
+              </div>
+            </div>
+            <p style="margin:0;color:var(--text-secondary);" data-thoth-detail aria-live="polite"></p>
+          </div>
+
+          <div class="disclaimer-bar">
+            <strong>Scope boundary:</strong> This interactive diagram illustrates a synthetic pairing flow modeled on the public fact that THOTH iOS has a two-phone pairing flow verified in simulation. No field rollout or real-device availability is claimed.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;">
+      <div class="container">
+        <div class="info-grid">
+          <div class="panel-card">
+            <h3>Public Scope</h3>
+            <ul>
+              <li>Two-phone pairing flow engineered with clear state transitions.</li>
+              <li>Verified in simulation across both simulated endpoints.</li>
+              <li>Presented without private protocol details or deployment claims.</li>
+            </ul>
+          </div>
+          <div class="panel-card">
+            <h3>AI-Assisted Engineering Fit</h3>
+            <ul>
+              <li>Scoped state transitions make generated diffs easy to inspect line by line.</li>
+              <li>Explicit confirmation guards prevent unintended pairing edge cases.</li>
+              <li>Honest verification labeling separates simulation results from broader claims.</li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="project-nav-footer" aria-label="Project navigation">
+          <a class="btn btn-secondary btn-sm" href="locklab.html">← LockLab</a>
+          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
+          <a class="btn btn-primary btn-sm" href="paqmap.html">PaqMap →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">Static portfolio · All previews and interactive states are original and wholly synthetic.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Overview</a></li>
+        <li><a href="locklab.html">LockLab</a></li>
+        <li><a href="paqmap.html">PaqMap</a></li>
+        <li><a href="bugbite.html">BugBite</a></li>
+        <li><a href="wokbeta.html">WokBeta</a></li>
+        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/project-demos.js"></script>
+</body>
+</html>

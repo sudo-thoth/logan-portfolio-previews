@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logan Tucker — AI-Assisted Software Engineering Portfolio</title>
+  <meta name="description" content="Static portfolio for Logan Tucker showcasing iOS engineering, workflow tooling, scientific visualization, and disciplined AI-assisted software engineering practices.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html" aria-current="page">Overview</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#interactive-lab">DVH Demo</a></li>
+          <li><a href="#workflow">AI Workflow</a></li>
+          <li><a href="#principles">Focus</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">AI-Assisted Software Engineering</span>
+          <h1>Building crisp software with <span class="gradient-text">scoped AI iteration</span> and real verification.</h1>
+          <p class="hero-lead">
+            I am <strong>Logan Tucker</strong>. My portfolio focuses on native iOS applications, workflow tooling, and interactive data interfaces—combining AI-assisted implementation with disciplined diff review, regression checks, and careful release verification.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#projects">
+              Explore Project Pages
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#interactive-lab">Try Interactive DVH Demo</a>
+          </div>
+          <ul class="hero-pillars" aria-label="Engineering workflow pillars">
+            <li>01 · Scoped changes</li>
+            <li>02 · Reviewing generated diffs</li>
+            <li>03 · Regression checks</li>
+            <li>04 · Verifying release behavior</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="Synthetic summary console of portfolio focus areas">
+          <div class="console-topbar">
+            <span class="console-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="badge badge-synthetic">Synthetic Preview · Overview</span>
+          </div>
+          <div class="hero-tiles-mini">
+            <div class="mini-signal" style="--accent:#34d399;">
+              <div class="mini-signal-label"><span>iOS Analytics</span><span>LockLab</span></div>
+              <div class="mini-signal-title">Prop Compare &amp; Coverage</div>
+              <div class="mini-signal-desc">Sorting flows backed by regression checks and source coverage review.</div>
+              <div class="signal-bar"><span></span></div>
+            </div>
+            <div class="mini-signal" style="--accent:#22d3ee;">
+              <div class="mini-signal-label"><span>Simulated Flow</span><span>THOTH iOS</span></div>
+              <div class="mini-signal-title">Two-Phone Pairing</div>
+              <div class="mini-signal-desc">Pairing handshake and state transitions verified in simulation.</div>
+              <div class="signal-bar"><span></span></div>
+            </div>
+            <div class="mini-signal" style="--accent:#fbbf24;">
+              <div class="mini-signal-label"><span>Navigation</span><span>PaqMap</span></div>
+              <div class="mini-signal-title">Phone &amp; CarPlay Work</div>
+              <div class="mini-signal-desc">Separate navigation project exploring dual-surface routing UI.</div>
+              <div class="signal-bar"><span></span></div>
+            </div>
+            <div class="mini-signal" style="--accent:#a855f7;">
+              <div class="mini-signal-label"><span>Synthetic Lab</span><span>DVH Explorer</span></div>
+              <div class="mini-signal-title">Dose-Volume Curves</div>
+              <div class="mini-signal-desc">Interactive client-side demo with Gy units and region compare.</div>
+              <div class="signal-bar"><span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Tiles Grid -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2 class="section-title" id="projects-heading">Project tiles with looping synthetic previews</h2>
+            <p class="section-subtitle">
+              Each tile opens a directly loadable project page with scoped public facts, an original looping synthetic preview, and an interactive client-side explorer. Previews respect reduced-motion preferences and the header pause toggle.
+            </p>
+          </div>
+          <span class="badge badge-synthetic">All previews are synthetic</span>
+        </div>
+
+        <div class="project-grid">
+          <!-- 1. LockLab -->
+          <a class="project-card" href="projects/locklab.html" data-accent="emerald" aria-label="Open LockLab project page">
+            <div class="preview-stage">
+              <span class="preview-label">Synthetic preview</span>
+              <svg class="preview-svg" viewBox="0 0 320 200" role="img" aria-label="Animated synthetic preview of LockLab player-prop sorting and regression check scan">
+                <defs>
+                  <linearGradient id="ll-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#07151a"/>
+                    <stop offset="100%" stop-color="#091020"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="200" fill="url(#ll-bg)"/>
+                <rect x="20" y="38" width="280" height="142" rx="14" fill="#0d1926" stroke="rgba(52,211,153,0.34)"/>
+                <text x="34" y="60" fill="#a7f3d0" font-size="10" font-family="ui-monospace, monospace" font-weight="700">PROP COMPARE · SAMPLE ROWS</text>
+                <circle cx="276" cy="56" r="5" fill="#34d399" class="anim-glow"/>
+                <!-- Row A (animates swap) -->
+                <g class="anim-row-a">
+                  <rect x="34" y="72" width="252" height="22" rx="6" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.3)"/>
+                  <rect x="44" y="79" width="66" height="8" rx="4" fill="#e2e8f0"/>
+                  <rect x="130" y="79" width="72" height="8" rx="4" fill="#34d399"/>
+                  <rect x="228" y="78" width="46" height="10" rx="5" fill="rgba(34,211,238,0.28)"/>
+                </g>
+                <!-- Row B (animates swap) -->
+                <g class="anim-row-b">
+                  <rect x="34" y="100" width="252" height="22" rx="6" fill="rgba(34,211,238,0.1)" stroke="rgba(34,211,238,0.28)"/>
+                  <rect x="44" y="107" width="54" height="8" rx="4" fill="#cbd5e1"/>
+                  <rect x="130" y="107" width="90" height="8" rx="4" fill="#22d3ee"/>
+                  <rect x="228" y="106" width="46" height="10" rx="5" fill="rgba(52,211,153,0.28)"/>
+                </g>
+                <!-- Static Row C -->
+                <rect x="34" y="128" width="252" height="22" rx="6" fill="rgba(148,163,184,0.08)"/>
+                <rect x="44" y="135" width="74" height="8" rx="4" fill="#94a3b8"/>
+                <rect x="130" y="135" width="52" height="8" rx="4" fill="#fbbf24"/>
+                <rect x="228" y="134" width="46" height="10" rx="5" fill="rgba(251,191,36,0.26)"/>
+                <!-- Regression scan line -->
+                <rect x="22" y="64" width="276" height="3" fill="#34d399" opacity="0.8" class="anim-scan"/>
+                <text x="34" y="168" fill="#8fa2c9" font-size="9" font-family="ui-monospace, monospace">SORT · SOURCE COVERAGE · REGRESSION CHECK</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-emerald">iOS Sports Analytics</span>
+              </div>
+              <h3 class="project-title">LockLab</h3>
+              <p class="project-summary">
+                An iOS sports analytics app featuring player-prop comparison and sorting, with engineering work focused on regression checks and source coverage.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Prop comparison</span>
+                <span class="tag">Sorting</span>
+                <span class="tag">Regression checks</span>
+                <span class="tag">Source coverage</span>
+              </div>
+              <span class="project-cta">
+                Open case page
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- 2. THOTH iOS -->
+          <a class="project-card" href="projects/thoth-ios.html" data-accent="cyan" aria-label="Open THOTH iOS project page">
+            <div class="preview-stage">
+              <span class="preview-label">Synthetic preview</span>
+              <svg class="preview-svg" viewBox="0 0 320 200" role="img" aria-label="Animated synthetic preview of THOTH iOS two-phone pairing verified in simulation">
+                <defs>
+                  <linearGradient id="th-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#061626"/>
+                    <stop offset="100%" stop-color="#0b1024"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="200" fill="url(#th-bg)"/>
+                <!-- Pulse waves between phones -->
+                <circle cx="160" cy="108" r="24" fill="none" stroke="#22d3ee" stroke-width="1.6" class="anim-pulse-ring"/>
+                <circle cx="160" cy="108" r="24" fill="none" stroke="#a855f7" stroke-width="1.6" class="anim-pulse-ring-delay"/>
+                <line x1="112" y1="108" x2="208" y2="108" stroke="#67e8f9" stroke-width="2.2" stroke-dasharray="6 6" class="anim-dash"/>
+                <!-- Phone A -->
+                <rect x="44" y="44" width="68" height="126" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-width="2"/>
+                <rect x="64" y="52" width="28" height="4" rx="2" fill="#334155"/>
+                <circle cx="78" cy="96" r="14" fill="rgba(34,211,238,0.18)" stroke="#22d3ee"/>
+                <text x="78" y="100" fill="#a5f3fc" font-size="10" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">A</text>
+                <rect x="56" y="122" width="44" height="7" rx="3.5" fill="#22d3ee"/>
+                <rect x="60" y="136" width="36" height="6" rx="3" fill="#475569"/>
+                <!-- Phone B -->
+                <rect x="208" y="44" width="68" height="126" rx="14" fill="#0d1729" stroke="#a855f7" stroke-width="2"/>
+                <rect x="228" y="52" width="28" height="4" rx="2" fill="#334155"/>
+                <circle cx="242" cy="96" r="14" fill="rgba(168,85,247,0.2)" stroke="#a855f7"/>
+                <text x="242" y="100" fill="#e9d5ff" font-size="10" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">B</text>
+                <rect x="220" y="122" width="44" height="7" rx="3.5" fill="#a855f7"/>
+                <rect x="224" y="136" width="36" height="6" rx="3" fill="#475569"/>
+                <!-- Status pill -->
+                <rect x="114" y="156" width="92" height="20" rx="10" fill="rgba(52,211,153,0.16)" stroke="rgba(52,211,153,0.45)"/>
+                <text x="160" y="169" fill="#a7f3d0" font-size="8.5" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">SIM VERIFIED</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-cyan">iOS Pairing · Simulation</span>
+              </div>
+              <h3 class="project-title">THOTH iOS</h3>
+              <p class="project-summary">
+                Features a two-phone pairing flow verified in simulation, modeled with clear peer discovery, handshake, and confirmation states.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Two-phone pairing</span>
+                <span class="tag">Simulation verified</span>
+                <span class="tag">State flow</span>
+              </div>
+              <span class="project-cta">
+                Open case page
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- 3. PaqMap -->
+          <a class="project-card" href="projects/paqmap.html" data-accent="amber" aria-label="Open PaqMap project page">
+            <div class="preview-stage">
+              <span class="preview-label">Synthetic preview</span>
+              <svg class="preview-svg" viewBox="0 0 320 200" role="img" aria-label="Animated synthetic concept map preview for PaqMap phone navigation and CarPlay work">
+                <defs>
+                  <linearGradient id="pm-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#171206"/>
+                    <stop offset="100%" stop-color="#0b1020"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="200" fill="url(#pm-bg)"/>
+                <!-- Concept grid roads -->
+                <path d="M 0 140 L 320 90 M 0 80 L 320 40 M 90 0 L 130 200 M 210 0 L 245 200" stroke="rgba(148,163,184,0.16)" stroke-width="2"/>
+                <path d="M 42 152 Q 86 122 118 96 T 206 58 T 274 36" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="9" stroke-linecap="round"/>
+                <path d="M 42 152 Q 86 122 118 96 T 206 58 T 274 36" fill="none" stroke="#fbbf24" stroke-width="3.6" stroke-linecap="round" class="anim-route"/>
+                <circle cx="274" cy="36" r="7" fill="#34d399" stroke="#060912" stroke-width="2"/>
+                <circle r="7" fill="#fef08a" stroke="#fbbf24" stroke-width="3" class="anim-puck"/>
+                <!-- CarPlay HUD pill -->
+                <rect x="20" y="148" width="168" height="34" rx="10" fill="rgba(10,14,26,0.9)" stroke="rgba(251,191,36,0.45)"/>
+                <path d="M36 170v-8h10m0 0-4-4m4 4-4 4" stroke="#fbbf24" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="56" y="163" fill="#fef3c7" font-size="9" font-family="ui-monospace, monospace" font-weight="700">CARPLAY CONCEPT</text>
+                <text x="56" y="175" fill="#93a6c9" font-size="8" font-family="ui-monospace, monospace">Synthetic route curve</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-amber">Navigation · CarPlay Work</span>
+              </div>
+              <h3 class="project-title">PaqMap</h3>
+              <p class="project-summary">
+                A separate phone navigation project with CarPlay work—focused on glanceable routing UI concepts across phone and dashboard surfaces.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Phone navigation</span>
+                <span class="tag">CarPlay work</span>
+                <span class="tag">Separate project</span>
+              </div>
+              <span class="project-cta">
+                Open case page
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- 4. BugBite -->
+          <a class="project-card" href="projects/bugbite.html" data-accent="rose" aria-label="Open BugBite project page">
+            <div class="preview-stage">
+              <span class="preview-label">Synthetic preview</span>
+              <svg class="preview-svg" viewBox="0 0 320 200" role="img" aria-label="Animated synthetic microphone waveform preview for BugBite internal beta and audio QA">
+                <defs>
+                  <linearGradient id="bb-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1c0913"/>
+                    <stop offset="100%" stop-color="#0b1020"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="200" fill="url(#bb-bg)"/>
+                <rect x="24" y="46" width="272" height="122" rx="16" fill="rgba(16,12,24,0.88)" stroke="rgba(251,113,133,0.38)"/>
+                <!-- Waveform bars -->
+                <g fill="#fb7185">
+                  <rect x="48" y="88" width="8" height="36" rx="4" class="anim-wave" style="animation-delay:0s"/>
+                  <rect x="64" y="72" width="8" height="68" rx="4" class="anim-wave" style="animation-delay:0.12s"/>
+                  <rect x="80" y="80" width="8" height="52" rx="4" fill="#f472b6" class="anim-wave" style="animation-delay:0.24s"/>
+                  <rect x="96" y="64" width="8" height="84" rx="4" class="anim-wave" style="animation-delay:0.36s"/>
+                  <rect x="112" y="78" width="8" height="56" rx="4" fill="#fda4af" class="anim-wave" style="animation-delay:0.48s"/>
+                  <rect x="128" y="68" width="8" height="76" rx="4" class="anim-wave" style="animation-delay:0.6s"/>
+                  <rect x="144" y="84" width="8" height="44" rx="4" fill="#f472b6" class="anim-wave" style="animation-delay:0.15s"/>
+                  <rect x="160" y="60" width="8" height="92" rx="4" class="anim-wave" style="animation-delay:0.27s"/>
+                  <rect x="176" y="76" width="8" height="60" rx="4" fill="#fda4af" class="anim-wave" style="animation-delay:0.39s"/>
+                  <rect x="192" y="70" width="8" height="72" rx="4" class="anim-wave" style="animation-delay:0.51s"/>
+                  <rect x="208" y="86" width="8" height="40" rx="4" fill="#f472b6" class="anim-wave" style="animation-delay:0.63s"/>
+                  <rect x="224" y="74" width="8" height="64" rx="4" class="anim-wave" style="animation-delay:0.2s"/>
+                  <rect x="240" y="82" width="8" height="48" rx="4" fill="#fda4af" class="anim-wave" style="animation-delay:0.45s"/>
+                  <rect x="256" y="90" width="8" height="32" rx="4" class="anim-wave" style="animation-delay:0.1s"/>
+                </g>
+                <text x="160" y="156" fill="#fecdd3" font-size="9" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">MIC QA · INTERNAL BETA (DEVICE QA OPEN)</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-rose">iOS · Internal Beta</span>
+              </div>
+              <h3 class="project-title">BugBite</h3>
+              <p class="project-summary">
+                An iOS project with internal beta and microphone QA work, tracking input behavior and clip cues while keeping device QA open.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Internal beta</span>
+                <span class="tag">Microphone QA</span>
+                <span class="tag">Device QA ongoing</span>
+              </div>
+              <span class="project-cta">
+                Open case page
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- 5. WokBeta -->
+          <a class="project-card" href="projects/wokbeta.html" data-accent="sky" aria-label="Open WokBeta project page">
+            <div class="preview-stage">
+              <span class="preview-label">Synthetic preview</span>
+              <svg class="preview-svg" viewBox="0 0 320 200" role="img" aria-label="Animated synthetic Discord workflow lanes showing distinct Intake, Forecast, and Settlement stages">
+                <defs>
+                  <linearGradient id="wb-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#071329"/>
+                    <stop offset="100%" stop-color="#0c1122"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="200" fill="url(#wb-bg)"/>
+                <!-- 3 distinct lanes -->
+                <rect x="18" y="48" width="84" height="122" rx="10" fill="rgba(96,165,250,0.12)" stroke="rgba(96,165,250,0.4)"/>
+                <text x="60" y="66" fill="#bfdbfe" font-size="9" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">INTAKE</text>
+                <rect x="28" y="78" width="64" height="24" rx="6" fill="#172554" class="anim-token"/>
+                <rect x="28" y="110" width="64" height="24" rx="6" fill="#172554" opacity="0.72"/>
+
+                <rect x="118" y="48" width="84" height="122" rx="10" fill="rgba(168,85,247,0.13)" stroke="rgba(168,85,247,0.42)"/>
+                <text x="160" y="66" fill="#e9d5ff" font-size="9" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">FORECAST</text>
+                <rect x="128" y="78" width="64" height="24" rx="6" fill="#3b0764" class="anim-token-delay"/>
+                <rect x="128" y="110" width="64" height="24" rx="6" fill="#3b0764" opacity="0.72"/>
+
+                <!-- Distinct divider between Forecast and Settlement -->
+                <line x1="210" y1="42" x2="210" y2="176" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="4 4"/>
+
+                <rect x="218" y="48" width="84" height="122" rx="10" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.4)"/>
+                <text x="260" y="66" fill="#a7f3d0" font-size="9" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">SETTLEMENT</text>
+                <rect x="228" y="78" width="64" height="24" rx="6" fill="#064e3b"/>
+                <rect x="228" y="110" width="64" height="24" rx="6" fill="#064e3b" opacity="0.72"/>
+
+                <path d="M102 90h14m86 0h14" stroke="#93c5fd" stroke-width="2" stroke-linecap="round"/>
+                <text x="160" y="186" fill="#fde68a" font-size="8.2" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">FORECAST ≠ SETTLEMENT (SEPARATE RECORDS)</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-sky">Discord Workflow</span>
+              </div>
+              <h3 class="project-title">WokBeta</h3>
+              <p class="project-summary">
+                A Discord workflow for sports picks with structured intake and tracking, keeping forecast and settlement as distinct stages.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Discord workflow</span>
+                <span class="tag">Intake &amp; tracking</span>
+                <span class="tag">Forecast ≠ Settlement</span>
+              </div>
+              <span class="project-cta">
+                Open case page
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- 6. Synthetic DVH Dashboard -->
+          <a class="project-card" href="projects/dvh-dashboard.html" data-accent="violet" aria-label="Open Synthetic DVH Dashboard case study page">
+            <div class="preview-stage">
+              <span class="preview-label">Synthetic preview</span>
+              <svg class="preview-svg" viewBox="0 0 320 200" role="img" aria-label="Animated synthetic cumulative dose-volume histogram curves with dose cursor in Gy">
+                <defs>
+                  <linearGradient id="dvh-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#140928"/>
+                    <stop offset="100%" stop-color="#07111e"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="200" fill="url(#dvh-bg)"/>
+                <rect x="34" y="42" width="260" height="122" fill="#070c1a" stroke="rgba(148,163,184,0.22)"/>
+                <!-- Gridlines -->
+                <path d="M34 82h260M34 122h260M99 42v122M164 42v122M229 42v122" stroke="rgba(148,163,184,0.12)" stroke-dasharray="3 4"/>
+                <!-- Target PTV curve -->
+                <path d="M34 48 L194 50 Q218 52 228 106 T252 162 L294 162" fill="none" stroke="#22d3ee" stroke-width="2.8"/>
+                <!-- Region A curve -->
+                <path d="M34 48 Q106 54 138 104 T224 156 L294 162" fill="none" stroke="#a855f7" stroke-width="2.6"/>
+                <!-- Region B curve -->
+                <path d="M34 48 Q74 58 98 118 T170 160 L294 162" fill="none" stroke="#34d399" stroke-width="2.4"/>
+                <!-- Sweeping cursor -->
+                <g class="anim-dvh-cursor">
+                  <line x1="68" y1="42" x2="68" y2="164" stroke="#f8fafc" stroke-width="1.5" opacity="0.82"/>
+                  <circle cx="68" cy="49" r="3.8" fill="#22d3ee"/>
+                  <circle cx="68" cy="56" r="3.8" fill="#a855f7"/>
+                  <circle cx="68" cy="70" r="3.8" fill="#34d399"/>
+                </g>
+                <text x="164" y="182" fill="#c0cde6" font-size="9" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">CUMULATIVE DOSE (Gy) VS VOLUME (%)</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-violet">Scientific Dashboard · Demo</span>
+              </div>
+              <h3 class="project-title">Synthetic DVH Explorer</h3>
+              <p class="project-summary">
+                A wholly synthetic dose-volume histogram case study for exploring cumulative dose-volume curves and comparing regions with labeled Gy units.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Cumulative DVH</span>
+                <span class="tag">Dose (Gy)</span>
+                <span class="tag">Region compare</span>
+                <span class="tag">Synthetic data</span>
+              </div>
+              <span class="project-cta">
+                Open case study &amp; demo
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- 7. Parking-Ticket Prototype (GitHub Classroom) -->
+          <a class="project-card project-card-wide" href="projects/parking-ticket-prototype.html" data-accent="indigo" aria-label="Open Parking-Ticket Prototype case study page">
+            <div class="preview-stage">
+              <span class="preview-label">Synthetic preview</span>
+              <svg class="preview-svg" viewBox="0 0 420 210" role="img" aria-label="Animated synthetic preview of the 5-stage parking-ticket flow across mobile nav, login, dashboard, ticket search, details, and payment">
+                <defs>
+                  <linearGradient id="pk-card-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#10112a"/>
+                    <stop offset="100%" stop-color="#070c1b"/>
+                  </linearGradient>
+                </defs>
+                <rect width="420" height="210" fill="url(#pk-card-bg)"/>
+                <rect x="26" y="40" width="368" height="26" rx="8" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.42)"/>
+                <rect x="40" y="49" width="46" height="8" rx="4" fill="#c7d2fe"/>
+                <rect x="302" y="49" width="24" height="8" rx="4" fill="#818cf8"/>
+                <rect x="332" y="49" width="24" height="8" rx="4" fill="rgba(148,163,184,0.38)"/>
+                <rect x="362" y="49" width="20" height="8" rx="4" fill="rgba(52,211,153,0.45)"/>
+                <line x1="60" y1="118" x2="360" y2="118" stroke="#818cf8" stroke-width="2.2" stroke-dasharray="6 6" class="anim-dash"/>
+                <g font-family="ui-monospace, monospace" font-weight="700" font-size="8.2" text-anchor="middle">
+                  <rect x="26" y="96" width="66" height="44" rx="10" fill="#0d1729" stroke="#22d3ee" stroke-width="1.8"/>
+                  <text x="59" y="121" fill="#a5f3fc">LOGIN</text>
+                  <rect x="102" y="96" width="66" height="44" rx="10" fill="#0d1729" stroke="#a855f7" stroke-width="1.8"/>
+                  <text x="135" y="121" fill="#e9d5ff">DASH</text>
+                  <rect x="178" y="96" width="66" height="44" rx="10" fill="#0d1729" stroke="#fbbf24" stroke-width="1.8"/>
+                  <text x="211" y="121" fill="#fde68a">SEARCH</text>
+                  <rect x="254" y="96" width="66" height="44" rx="10" fill="#0d1729" stroke="#60a5fa" stroke-width="1.8"/>
+                  <text x="287" y="121" fill="#bfdbfe">DETAILS</text>
+                  <rect x="330" y="96" width="64" height="44" rx="10" fill="#0d1729" stroke="#34d399" stroke-width="1.8"/>
+                  <text x="362" y="121" fill="#a7f3d0">PAY</text>
+                </g>
+                <circle cx="211" cy="118" r="16" fill="none" stroke="#818cf8" stroke-width="1.5" class="anim-pulse-ring"/>
+                <rect x="58" y="160" width="304" height="24" rx="9" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.38)"/>
+                <text x="210" y="175" fill="#a7f3d0" font-size="8.6" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">MOBILE NAV · ANCHOR FIXES · BOOTSTRAP UI</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-violet">GitHub Classroom · Public Repo</span>
+              </div>
+              <h3 class="project-title">Parking-Ticket Prototype</h3>
+              <p class="project-summary">
+                Public Bootstrap prototype where Logan helped define mobile navigation and audited the login, dashboard, ticket search, details, and payment flow—fixing anchor links and standardizing Bootstrap components, with AI helping debug and validate the flow.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Mobile navigation</span>
+                <span class="tag">Flow audit</span>
+                <span class="tag">Anchor link fixes</span>
+                <span class="tag">Bootstrap standardization</span>
+                <span class="tag">AI-assisted debugging</span>
+              </div>
+              <span class="project-cta">
+                Open case study &amp; repo link
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Interactive Client-Side Demo -->
+    <section class="section" id="interactive-lab" aria-labelledby="dvh-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Interactive Client-Side Demo</span>
+            <h2 class="section-title" id="dvh-heading">Synthetic Dose-Volume Histogram (DVH) Explorer</h2>
+            <p class="section-subtitle">
+              Switch between two wholly synthetic dose distributions, drag the chart or slider to inspect any dose in <strong>Gy</strong>, toggle regions, and compare volume differences live in the browser. Zero external libraries—100% vanilla SVG and JavaScript.
+            </p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="projects/dvh-dashboard.html">Dedicated Case Study Page</a>
+        </div>
+
+        <div class="lab-shell" data-dvh-app="home"></div>
+      </div>
+    </section>
+
+    <!-- AI-Assisted Engineering Workflow -->
+    <section class="section" id="workflow" aria-labelledby="workflow-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">How I Work With AI</span>
+            <h2 class="section-title" id="workflow-heading">AI-assisted velocity paired with manual rigor</h2>
+            <p class="section-subtitle">
+              AI tools accelerate drafting and exploration, while engineering judgment owns scope, diff inspection, regression safety, and release behavior. Select a stage below to inspect a synthetic illustrative example.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-shell" data-workflow>
+          <div class="workflow-tabs" role="tablist" aria-label="AI-assisted workflow stages">
+            <button type="button" class="workflow-tab" role="tab" id="wf-tab-0" aria-selected="true" aria-controls="wf-panel-0" tabindex="0">
+              <span class="workflow-step-num">STAGE 01</span>
+              <span class="workflow-step-title">Scoped changes</span>
+            </button>
+            <button type="button" class="workflow-tab" role="tab" id="wf-tab-1" aria-selected="false" aria-controls="wf-panel-1" tabindex="-1">
+              <span class="workflow-step-num">STAGE 02</span>
+              <span class="workflow-step-title">Reviewing generated diffs</span>
+            </button>
+            <button type="button" class="workflow-tab" role="tab" id="wf-tab-2" aria-selected="false" aria-controls="wf-panel-2" tabindex="-1">
+              <span class="workflow-step-num">STAGE 03</span>
+              <span class="workflow-step-title">Regression checks</span>
+            </button>
+            <button type="button" class="workflow-tab" role="tab" id="wf-tab-3" aria-selected="false" aria-controls="wf-panel-3" tabindex="-1">
+              <span class="workflow-step-num">STAGE 04</span>
+              <span class="workflow-step-title">Verifying release behavior</span>
+            </button>
+          </div>
+
+          <!-- Panel 0 -->
+          <div class="workflow-panel" role="tabpanel" id="wf-panel-0" aria-labelledby="wf-tab-0">
+            <div class="workflow-copy">
+              <h3>Constrain every edit to one clear contract</h3>
+              <p>Before asking an AI assistant to generate code, I define the exact boundary: which files may change, which behaviors stay untouched, and what constitutes completion.</p>
+              <ul class="check-list">
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Isolate one feature, bug fix, or state transition per iteration.</span></li>
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>State explicit non-goals so unrelated views and schemas remain stable.</span></li>
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Keep public contracts distinct—for example, separating forecast records from settlement records.</span></li>
+              </ul>
+            </div>
+            <div class="diff-card" aria-label="Synthetic illustrative change scope">
+              <div class="diff-head">
+                <span>change-scope.txt</span>
+                <span class="badge badge-synthetic">Synthetic example</span>
+              </div>
+              <pre class="diff-body"><span class="diff-ctx">TASK:     Sort sample prop rows by delta descending</span>
+<span class="diff-ctx">ALLOW:    PropListSorter, PropListView</span>
+<span class="diff-del">FORBID:   Network schema, historical records, unrelated tabs</span>
+<span class="diff-add">CHECK:    Tie-breaking deterministic; missing sources stay flagged</span>
+<span class="diff-note">DONE:     Diff reviewed + regression check green</span></pre>
+            </div>
+          </div>
+
+          <!-- Panel 1 -->
+          <div class="workflow-panel" role="tabpanel" id="wf-panel-1" aria-labelledby="wf-tab-1" hidden>
+            <div class="workflow-copy">
+              <h3>Inspect every generated line before accepting</h3>
+              <p>Generated code is treated as a first draft under review—checking edge cases, state ownership, naming clarity, and accidental drift from the requested scope.</p>
+              <ul class="check-list">
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Catch subtle nil/NaN handling, sorting stability bugs, and silent fallbacks.</span></li>
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Remove speculative abstractions or unnecessary helper layers.</span></li>
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Ensure status wording accurately matches verification state (simulation vs. device QA).</span></li>
+              </ul>
+            </div>
+            <div class="diff-card" aria-label="Synthetic illustrative diff review">
+              <div class="diff-head">
+                <span>sample-sorter.diff</span>
+                <span class="badge badge-synthetic">Synthetic example</span>
+              </div>
+              <pre class="diff-body"><span class="diff-ctx">  function compareDelta(a, b) {</span>
+<span class="diff-del">-   return (b.proj - b.line) - (a.proj - a.line);</span>
+<span class="diff-add">+   const deltaDiff = (b.proj - b.line) - (a.proj - a.line);</span>
+<span class="diff-add">+   return deltaDiff !== 0 ? deltaDiff : a.id.localeCompare(b.id);</span>
+<span class="diff-ctx">  }</span>
+<span class="diff-note">  // Review note: deterministic tie-breaker avoids jitter</span></pre>
+            </div>
+          </div>
+
+          <!-- Panel 2 -->
+          <div class="workflow-panel" role="tabpanel" id="wf-panel-2" aria-labelledby="wf-tab-2" hidden>
+            <div class="workflow-copy">
+              <h3>Verify critical paths against regressions</h3>
+              <p>Every scoped change should prove existing behavior still holds—checking data coverage, calculation consistency, empty states, and edge transitions.</p>
+              <ul class="check-list">
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Cross-check edge inputs such as missing sources, partial coverage, or equal values.</span></li>
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Keep deterministic verification checks lightweight and repeatable.</span></li>
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Re-verify downstream UI displays after state or sorting changes.</span></li>
+              </ul>
+            </div>
+            <div class="diff-card" aria-label="Synthetic illustrative regression checklist">
+              <div class="diff-head">
+                <span>regression-check.log</span>
+                <span class="badge badge-synthetic">Synthetic example</span>
+              </div>
+              <pre class="diff-body"><span class="diff-add">[PASS] Sample sorting preserves row count after filter switch</span>
+<span class="diff-add">[PASS] Missing-source rows remain visibly flagged</span>
+<span class="diff-add">[PASS] Forecast record stays untouched by settlement entry</span>
+<span class="diff-note">[OPEN] Physical microphone QA continues on target hardware</span></pre>
+            </div>
+          </div>
+
+          <!-- Panel 3 -->
+          <div class="workflow-panel" role="tabpanel" id="wf-panel-3" aria-labelledby="wf-tab-3" hidden>
+            <div class="workflow-copy">
+              <h3>Confirm actual release behavior, never assume</h3>
+              <p>Passing syntax checks is not enough. I check the built artifact end-to-end—verifying direct page loads, navigation paths, responsiveness, accessibility, and honest status claims.</p>
+              <ul class="check-list">
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Exercise real user flows directly against the served static or built output.</span></li>
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Verify reduced-motion fallbacks, keyboard focus order, and narrow viewports.</span></li>
+                <li><span class="check-icon" aria-hidden="true">✓</span><span>Distinguish clearly between simulation verification, internal beta, and open QA.</span></li>
+              </ul>
+            </div>
+            <div class="diff-card" aria-label="Synthetic illustrative release verification matrix">
+              <div class="diff-head">
+                <span>release-verify.txt</span>
+                <span class="badge badge-synthetic">Synthetic example</span>
+              </div>
+              <pre class="diff-body"><span class="diff-add">[OK] Direct page routes resolve locally without dead links</span>
+<span class="diff-add">[OK] Interactive demo responds via pointer + keyboard slider</span>
+<span class="diff-add">[OK] Reduced-motion state pauses looping previews cleanly</span>
+<span class="diff-note">[NOTE] Scope labels match verified reality with no overclaims</span></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Focus & Transparency -->
+    <section class="section" id="principles" aria-labelledby="principles-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Portfolio Scope</span>
+            <h2 class="section-title" id="principles-heading">Honest boundaries and clear verification labels</h2>
+          </div>
+        </div>
+
+        <div class="info-grid info-grid-3">
+          <div class="panel-card">
+            <h3>Public Facts Only</h3>
+            <p>Each project page reflects only high-level public-facing facts—no internal code, no private materials, no employer details, and no invented usage statistics.</p>
+          </div>
+          <div class="panel-card">
+            <h3>Clear Verification Status</h3>
+            <p>Simulation checks, internal betas, ongoing microphone QA, and concept CarPlay work are labeled distinctly so reviewers always know what is and is not claimed.</p>
+          </div>
+          <div class="panel-card">
+            <h3>Zero-Dependency Static Craft</h3>
+            <p>Built cleanly in plain HTML, CSS, SVG, and vanilla JavaScript with responsive layouts, accessible contrast, keyboard navigation, and reduced-motion support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">
+          Static portfolio targeting AI-assisted software engineering roles. All animated previews and interactive demo datasets are original and wholly synthetic.
+        </p>
+      </div>
+      <ul class="footer-links" aria-label="Project pages">
+        <li><a href="projects/locklab.html">LockLab</a></li>
+        <li><a href="projects/thoth-ios.html">THOTH iOS</a></li>
+        <li><a href="projects/paqmap.html">PaqMap</a></li>
+        <li><a href="projects/bugbite.html">BugBite</a></li>
+        <li><a href="projects/wokbeta.html">WokBeta</a></li>
+        <li><a href="projects/dvh-dashboard.html">DVH Explorer</a></li>
+        <li><a href="projects/parking-ticket-prototype.html">Parking-Ticket Prototype</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/dvh-demo.js"></script>
+</body>
+</html>
