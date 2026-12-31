@@ -17,3 +17,4 @@ nav{display:flex;gap:clamp(.65rem,3vw,1.7rem);flex-wrap:wrap;color:var(--muted)}
 .tile-capture img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 5%;animation:scan 10s ease-in-out infinite alternate}
 .tile-capture span{position:absolute;right:.55rem;bottom:.55rem;padding:.2rem .45rem;background:#11251f;color:#c3fbe6;border-radius:.3rem;font-size:.78rem}
 @keyframes scan{75%,100%{object-position:center 91%}}
+.motion-control{border:1px solid var(--stroke);background:transparent;color:var(--muted);padding:.1rem .45rem;border-radius:.32rem;cursor:pointer;line-height:1.25}.motion-control[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}[data-paused] .hero-art div,[data-paused] .flow span,[data-paused] .tile-capture img{animation-play-state:paused}

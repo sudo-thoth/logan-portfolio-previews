@@ -1,0 +1,23 @@
+name: Verify public portfolios
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  remote-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      BASE: https://sudo-thoth.github.io/logan-portfolio-previews
+    steps:
+      - name: Check the public HTML over HTTPS
+        shell: bash
+        run: |
+          set -euo pipefail
+          for route in codex/ codex/locklab.html antigravity/ antigravity/projects/locklab.html claude/; do
+            printf 'Checking %s\n' "$route"
+            curl --fail --silent --show-error --location --max-time 25 \
+              --user-agent 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Safari/604.1' \
+              "$BASE/$route" --output response.html
+            rg -qi '<meta[^>]+name=["'"'"']viewport' response.html
+            rg -qi 'Logan Tucker' response.html
+          done
