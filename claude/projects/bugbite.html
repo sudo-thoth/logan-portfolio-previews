@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BugBite — Logan Tucker</title>
+<meta name="description" content="BugBite: an iOS app with internal beta testing and dedicated microphone QA work.">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Logan Tucker
+    </a>
+    <div class="nav-right">
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#process">Process</a>
+        <a href="../index.html#projects">Projects</a>
+      </nav>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="true">
+        <span class="switch" aria-hidden="true"></span>
+        <span class="label">Motion on</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile">
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#process">Process</a>
+    <a href="../index.html#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+  <div class="container">
+    <div class="detail-hero">
+      <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+      <div class="tag-row"><span class="tag">iOS</span><span class="tag">QA tooling</span></div>
+      <h1>BugBite</h1>
+      <p class="lede">An iOS app carried through an internal beta, with a specific QA focus on getting microphone input right.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <figure class="viz viz-large">
+      <svg viewBox="0 0 800 300" width="100%" height="300" role="img" aria-label="Synthetic animated microphone waveform used to illustrate QA testing">
+        <rect width="800" height="300" fill="var(--surface-1)"/>
+        <g transform="translate(400,150)">
+          <rect class="loop-wave-1" x="-170" y="-60" width="24" height="120" rx="7" fill="var(--series-4)"/>
+          <rect class="loop-wave-2" x="-130" y="-60" width="24" height="120" rx="7" fill="var(--series-4)" style="animation-delay:.08s"/>
+          <rect class="loop-wave-3" x="-90" y="-60" width="24" height="120" rx="7" fill="var(--series-4)" style="animation-delay:.16s"/>
+          <rect class="loop-wave-1" x="-50" y="-60" width="24" height="120" rx="7" fill="var(--series-4)" style="animation-delay:.24s"/>
+          <rect class="loop-wave-2" x="-10" y="-60" width="24" height="120" rx="7" fill="var(--series-4)" style="animation-delay:.12s"/>
+          <rect class="loop-wave-3" x="30" y="-60" width="24" height="120" rx="7" fill="var(--series-4)" style="animation-delay:.28s"/>
+          <rect class="loop-wave-1" x="70" y="-60" width="24" height="120" rx="7" fill="var(--series-4)" style="animation-delay:.04s"/>
+          <rect class="loop-wave-2" x="110" y="-60" width="24" height="120" rx="7" fill="var(--series-4)" style="animation-delay:.2s"/>
+          <rect class="loop-wave-3" x="150" y="-60" width="24" height="120" rx="7" fill="var(--series-4)" style="animation-delay:.1s"/>
+        </g>
+        <rect x="320" y="36" width="160" height="28" rx="14" fill="var(--accent-b-soft)" stroke="var(--accent-b)" stroke-width="1"/>
+        <text x="400" y="55" fill="var(--accent-b)" font-size="12" font-family="system-ui" font-weight="700" text-anchor="middle">Internal beta</text>
+        <text x="400" y="256" fill="var(--text-muted)" font-size="12" font-family="system-ui" text-anchor="middle">Microphone input — QA pass</text>
+      </svg>
+      <figcaption><span class="dot" aria-hidden="true"></span> Synthetic waveform illustration — not a recording or real audio capture.</figcaption>
+    </figure>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="detail-grid">
+        <div>
+          <h2>Overview</h2>
+          <p>BugBite reached internal beta, with microphone behavior tracked for device acceptance. A specific thread of that work focused on microphone QA — making sure audio input behaves correctly across the conditions testers actually hit.</p>
+          <h2>Capabilities</h2>
+          <ul class="capability-list">
+            <li>Internal beta distribution and testing cycle</li>
+            <li>Microphone QA work as part of the beta</li>
+          </ul>
+          <div class="note-card"><strong>Note:</strong> the waveform above is a synthetic, illustrative animation — it does not represent a captured audio signal.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Logan Tucker. Animated illustrations and demo data are synthetic.</p>
+    <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+  </div>
+</footer>
+
+<script src="../assets/script.js"></script>
+</body>
+</html>

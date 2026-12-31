@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PaqMap — Logan Tucker</title>
+<meta name="description" content="PaqMap: a phone navigation app with dedicated CarPlay integration work.">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Logan Tucker
+    </a>
+    <div class="nav-right">
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#process">Process</a>
+        <a href="../index.html#projects">Projects</a>
+      </nav>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="true">
+        <span class="switch" aria-hidden="true"></span>
+        <span class="label">Motion on</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile">
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#process">Process</a>
+    <a href="../index.html#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+  <div class="container">
+    <div class="detail-hero">
+      <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+      <div class="tag-row"><span class="tag">iOS</span><span class="tag">CarPlay</span></div>
+      <h1>PaqMap</h1>
+      <p class="lede">A phone navigation app, separate from my other iOS work, with a dedicated focus on getting routes onto the car screen cleanly through CarPlay.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <figure class="viz viz-large">
+      <svg viewBox="0 0 800 300" width="100%" height="300" role="img" aria-label="Synthetic animated navigation route illustration with a CarPlay badge">
+        <rect width="800" height="300" fill="var(--surface-1)"/>
+        <path d="M60,240 C220,240 180,80 360,80 S520,220 740,60" fill="none" stroke="var(--series-3)" stroke-width="4" stroke-linecap="round" class="loop-dash"/>
+        <circle class="loop-travel" style="--travel-x:260px" cx="60" cy="240" r="9" fill="var(--accent-a)"/>
+        <circle cx="60" cy="240" r="6" fill="var(--text-primary)"/>
+        <circle cx="740" cy="60" r="6" fill="var(--text-primary)"/>
+        <text x="60" y="262" fill="var(--text-muted)" font-size="12" font-family="system-ui">Start</text>
+        <text x="700" y="48" fill="var(--text-muted)" font-size="12" font-family="system-ui">Destination</text>
+        <rect x="330" y="20" width="100" height="28" rx="14" fill="var(--accent-b-soft)" stroke="var(--accent-b)" stroke-width="1"/>
+        <text x="380" y="39" fill="var(--accent-b)" font-size="12" font-family="system-ui" font-weight="700" text-anchor="middle">CarPlay</text>
+      </svg>
+      <figcaption><span class="dot" aria-hidden="true"></span> Synthetic illustration of a navigation route — not a real map, trip, or GPS trace.</figcaption>
+    </figure>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="detail-grid">
+        <div>
+          <h2>Overview</h2>
+          <p>PaqMap is a phone navigation app built as its own, separate project. Part of the work has focused specifically on CarPlay — getting routes and guidance to display correctly when the phone is connected to a car's screen rather than used standalone.</p>
+          <h2>Capabilities</h2>
+          <ul class="capability-list">
+            <li>Phone-based turn-by-turn navigation</li>
+            <li>Dedicated CarPlay integration work, distinct from the phone-only experience</li>
+            <li>Maintained as a standalone project, separate from other apps in this portfolio</li>
+          </ul>
+          <div class="note-card"><strong>Note:</strong> the route shown above is a synthetic illustration for layout purposes — it is not a real street map or recorded trip.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Logan Tucker. Animated illustrations and demo data are synthetic.</p>
+    <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+  </div>
+</footer>
+
+<script src="../assets/script.js"></script>
+</body>
+</html>

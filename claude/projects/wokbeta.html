@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WokBeta — Logan Tucker</title>
+<meta name="description" content="WokBeta: a Discord bot for sports-picks intake and tracking that keeps forecasts and settlements distinct.">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Logan Tucker
+    </a>
+    <div class="nav-right">
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#process">Process</a>
+        <a href="../index.html#projects">Projects</a>
+      </nav>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="true">
+        <span class="switch" aria-hidden="true"></span>
+        <span class="label">Motion on</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile">
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#process">Process</a>
+    <a href="../index.html#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+  <div class="container">
+    <div class="detail-hero">
+      <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+      <div class="tag-row"><span class="tag">Discord bot</span><span class="tag">Sports picks</span></div>
+      <h1>WokBeta</h1>
+      <p class="lede">A Discord bot for sports-picks intake and tracking, built so an open forecast is never confused with a settled result.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <figure class="viz viz-large">
+      <svg viewBox="0 0 800 300" width="100%" height="300" role="img" aria-label="Synthetic animated chat feed illustrating sports-picks intake and tracking, distinguishing forecasts from settlements">
+        <rect width="800" height="300" fill="var(--surface-1)"/>
+
+        <g class="loop-fade-in">
+          <rect x="60" y="36" width="380" height="54" rx="12" fill="var(--surface-card)" stroke="var(--series-1)" stroke-width="1.5"/>
+          <text x="80" y="70" fill="var(--text-secondary)" font-size="15" font-family="system-ui">Pick submitted in #picks-intake</text>
+          <rect x="340" y="50" width="78" height="26" rx="13" fill="var(--series-1)"/>
+          <text x="379" y="68" fill="#fff" font-size="12" font-weight="700" font-family="system-ui" text-anchor="middle">FORECAST</text>
+        </g>
+
+        <g class="loop-fade-in" style="animation-delay:1.6s">
+          <rect x="140" y="118" width="380" height="54" rx="12" fill="var(--surface-card)" stroke="var(--series-7)" stroke-width="1.5"/>
+          <text x="160" y="152" fill="var(--text-secondary)" font-size="15" font-family="system-ui">Tracking open picks this week</text>
+        </g>
+
+        <g class="loop-fade-in" style="animation-delay:3.2s">
+          <rect x="60" y="200" width="380" height="54" rx="12" fill="var(--surface-card)" stroke="var(--series-3)" stroke-width="1.5"/>
+          <text x="80" y="234" fill="var(--text-secondary)" font-size="15" font-family="system-ui">Result recorded</text>
+          <rect x="340" y="214" width="78" height="26" rx="13" fill="var(--series-3)"/>
+          <text x="379" y="232" fill="#fff" font-size="12" font-weight="700" font-family="system-ui" text-anchor="middle">SETTLED</text>
+        </g>
+      </svg>
+      <figcaption><span class="dot" aria-hidden="true"></span> Synthetic chat illustration — invented messages, not a real Discord server.</figcaption>
+    </figure>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="detail-grid">
+        <div>
+          <h2>Overview</h2><p><a class="btn btn-ghost" href="https://github.com/sudo-thoth/WokBeta">View public repository</a></p>
+          <p>WokBeta runs inside Discord, taking in sports picks as they're submitted and tracking them over time. The core design decision is keeping an open forecast clearly separate from a settled outcome at every stage, so the two states are never conflated.</p>
+          <h2>Capabilities</h2>
+          <ul class="capability-list">
+            <li>Discord-based intake for submitted sports picks</li>
+            <li>Ongoing tracking of picks after submission</li>
+            <li>Clear separation between forecasts (open) and settlements (resolved)</li>
+          </ul>
+          <div class="note-card"><strong>Note:</strong> the chat feed above uses invented messages and labels purely to illustrate the forecast/settlement distinction — it is not a capture of a real Discord server.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Logan Tucker. Animated illustrations and demo data are synthetic.</p>
+    <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+  </div>
+</footer>
+
+<script src="../assets/script.js"></script>
+</body>
+</html>

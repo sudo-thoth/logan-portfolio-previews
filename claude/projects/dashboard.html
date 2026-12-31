@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scientific Dashboard Case Study — Logan Tucker</title>
+<meta name="description" content="An independent, fully synthetic illustration of dose-volume histogram dashboard concepts. Not affiliated with any employer.">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Logan Tucker
+    </a>
+    <div class="nav-right">
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#process">Process</a>
+        <a href="../index.html#projects">Projects</a>
+      </nav>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="true">
+        <span class="switch" aria-hidden="true"></span>
+        <span class="label">Motion on</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile">
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#process">Process</a>
+    <a href="../index.html#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+  <div class="container">
+    <div class="detail-hero">
+      <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+      <div class="tag-row"><span class="tag">Case study</span><span class="tag">Synthetic data</span></div>
+      <h1>Scientific dashboard case study</h1>
+      <p class="lede">An independently designed, fully synthetic illustration exploring how a dashboard might present dose-volume histogram (DVH) data — built entirely from invented numbers, with no connection to any employer's systems or data.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="note-card" style="margin-bottom:28px;">
+      <strong>Independence note:</strong> this case study was created independently, outside of and unaffiliated with any employer. It does not name, describe, or reproduce any employer's systems, data, or implementation — every number, curve, and region label below is synthetic and invented solely to illustrate a visualization concept.
+    </div>
+
+    <figure class="viz viz-large">
+      <svg viewBox="0 0 800 340" width="100%" height="340" role="img" aria-label="Synthetic cumulative dose-volume histogram comparing two illustrative regions, with dose in gray and volume as a percentage">
+        <rect width="800" height="340" fill="var(--surface-1)"/>
+
+        <!-- axes -->
+        <line x1="70" y1="20" x2="70" y2="280" stroke="var(--gridline)" stroke-width="1"/>
+        <line x1="70" y1="280" x2="760" y2="280" stroke="var(--baseline)" stroke-width="1"/>
+        <line x1="70" y1="150" x2="760" y2="150" stroke="var(--gridline)" stroke-width="1" stroke-dasharray="4 6"/>
+        <text x="70" y="146" fill="var(--text-muted)" font-size="11" font-family="system-ui">50%</text>
+        <text x="70" y="36" fill="var(--text-muted)" font-size="11" font-family="system-ui">100%</text>
+        <text x="40" y="160" fill="var(--text-muted)" font-size="12" font-family="system-ui" transform="rotate(-90 40 160)" text-anchor="middle">Volume (%)</text>
+        <text x="415" y="312" fill="var(--text-muted)" font-size="12" font-family="system-ui" text-anchor="middle">Dose (Gy)</text>
+        <text x="90" y="296" fill="var(--text-muted)" font-size="11" font-family="system-ui">0</text>
+        <text x="740" y="296" fill="var(--text-muted)" font-size="11" font-family="system-ui">60</text>
+
+        <!-- Region A cumulative curve -->
+        <path d="M80,34 C200,36 320,60 420,130 C520,195 620,250 752,278" fill="none" stroke="var(--series-1)" stroke-width="3" stroke-dasharray="520" class="loop-draw"/>
+        <!-- Region B cumulative curve -->
+        <path d="M80,50 C170,70 260,120 360,180 C460,230 560,262 752,279" fill="none" stroke="var(--series-2)" stroke-width="3" stroke-dasharray="520" class="loop-draw" style="animation-delay:.35s"/>
+
+        <!-- legend -->
+        <rect x="560" y="36" width="12" height="12" rx="2" fill="var(--series-1)"/>
+        <text x="580" y="46" fill="var(--text-secondary)" font-size="13" font-family="system-ui">Region A (synthetic)</text>
+        <rect x="560" y="58" width="12" height="12" rx="2" fill="var(--series-2)"/>
+        <text x="580" y="68" fill="var(--text-secondary)" font-size="13" font-family="system-ui">Region B (synthetic)</text>
+      </svg>
+      <figcaption><span class="dot" aria-hidden="true"></span> Fully synthetic illustration of cumulative DVH curves — invented values, labeled in illustrative dose units (Gy), for two placeholder regions.</figcaption>
+    </figure>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="detail-grid">
+        <div>
+          <h2>Overview</h2>
+          <p>Dose-volume histograms are a common way to summarize how a quantity of dose is distributed across a volume, typically shown as a cumulative curve: what percentage of a region's volume receives at least a given dose. This case study is my own, independently built illustration of that concept — designed to explore how such curves could be compared across two regions on a dashboard, using invented data from start to finish.</p>
+          <h2>What the illustration shows</h2>
+          <ul class="capability-list">
+            <li>Cumulative dose-volume curves, plotted as percentage of volume against dose</li>
+            <li>Side-by-side comparison between two illustrative regions, Region A and Region B</li>
+            <li>Dose units labeled explicitly on the chart axis (Gy), as a real DVH chart would</li>
+            <li>Built as a standalone, synthetic exercise — not a representation of any employer's tooling</li>
+          </ul>
+        </div>
+        <div>
+          <div class="note-card">
+            <strong>Scope of this case study:</strong> this page intentionally omits any implementation detail, data source, or employer reference. It exists to demonstrate visualization and comparison concepts for dose-volume data in the abstract, using only invented numbers.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Logan Tucker. Animated illustrations and demo data are synthetic.</p>
+    <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+  </div>
+</footer>
+
+<script src="../assets/script.js"></script>
+</body>
+</html>

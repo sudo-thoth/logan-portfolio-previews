@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logan Tucker — AI-Assisted Software Engineering</title>
+<meta name="description" content="Logan Tucker builds iOS apps, bots, and dashboard visualizations using a disciplined, review-first AI-assisted engineering workflow.">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Logan Tucker
+    </a>
+    <div class="nav-right">
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#projects">Projects</a>
+      </nav>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="true">
+        <span class="switch" aria-hidden="true"></span>
+        <span class="label">Motion on</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile">
+    <a href="#about">About</a>
+    <a href="#process">Process</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">AI-assisted software engineering</span>
+      <h1>Shipping <span class="gradient-text">iOS apps, bots, and dashboards</span> with a review-first workflow.</h1>
+      <p class="lede">I'm Logan Tucker. I build small, focused products — sports-analytics tooling, a two-device pairing app, a navigation app, bug-tracking workflows, and a Discord-based picks tracker — using AI-assisted development paired with deliberate human review at every step.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-ghost" href="#process">See the AI-assisted process</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>Focused products, built deliberately</h2>
+        <p>My work spans iOS apps and bot tooling — a sports-analytics companion, a two-phone pairing experiment, a CarPlay-enabled navigation app, internal QA tooling for a bug-tracking app, and a Discord bot for tracking sports picks. Alongside app work, I maintain a case study exploring dashboard visualization concepts, illustrated entirely with synthetic data. Across all of it, I lean on AI assistance for drafting and iteration, but every change is scoped, reviewed, and checked before it ships.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How I work</span>
+        <h2>An AI-assisted workflow, with review built in</h2>
+        <p>AI accelerates drafting, but it doesn't get to decide what ships. Every change moves through the same four gates before it's considered done.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-card">
+          <span class="step-num">1</span>
+          <h3>Scope</h3>
+          <p>Define the specific change before generating anything — what's in, what's explicitly out, and what "done" looks like.</p>
+        </div>
+        <div class="process-card">
+          <span class="step-num">2</span>
+          <h3>Review generated diffs</h3>
+          <p>Read every AI-generated diff line by line against the scope — nothing lands unreviewed, regardless of how it was drafted.</p>
+        </div>
+        <div class="process-card">
+          <span class="step-num">3</span>
+          <h3>Regression checks</h3>
+          <p>Re-run and extend checks around the change so existing behavior is confirmed, not assumed, before it moves forward.</p>
+        </div>
+        <div class="process-card">
+          <span class="step-num">4</span>
+          <h3>Verify release behavior</h3>
+          <p>Confirm the change behaves as expected in a release-like context before calling it finished.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Projects</span>
+        <h2>Six projects, six different problems</h2>
+        <p>Every illustration below is a synthetic, independently created visual built to demonstrate how each project's interface behaves — none of it is real user data.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <!-- LockLab -->
+        <a class="project-card" href="projects/locklab.html">
+          <div class="viz-slot">
+            <svg viewBox="0 0 400 150" width="100%" height="100%" role="img" aria-label="Synthetic animated bar chart comparing two players' prop projections">
+              <rect width="400" height="150" fill="var(--surface-1)"/>
+              <line x1="92" y1="20" x2="92" y2="128" stroke="var(--gridline)" stroke-width="1"/>
+              <text x="24" y="52" fill="var(--text-secondary)" font-size="11" font-family="system-ui">Player A</text>
+              <rect class="loop-bar-a" x="92" y="40" width="260" height="22" rx="5" fill="var(--series-1)"/>
+              <text x="24" y="100" fill="var(--text-secondary)" font-size="11" font-family="system-ui">Player B</text>
+              <rect class="loop-bar-b" x="92" y="88" width="260" height="22" rx="5" fill="var(--series-2)"/>
+              <line x1="92" y1="128" x2="352" y2="128" stroke="var(--baseline)" stroke-width="1"/>
+            </svg>
+          </div>
+          <div class="project-card-body">
+            <div class="tag-row"><span class="tag">iOS</span><span class="tag">Sports analytics</span></div>
+            <h3>LockLab</h3>
+            <p>Player-prop comparison and sorting, with regression checks and multi-source coverage.</p>
+            <span class="card-cta">View project →</span>
+          </div>
+        </a>
+
+        <!-- THOTH -->
+        <a class="project-card" href="projects/thoth.html">
+          <div class="viz-slot">
+            <svg viewBox="0 0 400 150" width="100%" height="100%" role="img" aria-label="Synthetic animation of two phones pairing over a simulated connection">
+              <rect width="400" height="150" fill="var(--surface-1)"/>
+              <circle class="loop-pulse" cx="70" cy="75" r="30" fill="none" stroke="var(--series-7)" stroke-width="2"/>
+              <rect x="52" y="48" width="36" height="58" rx="8" fill="var(--surface-card)" stroke="var(--series-7)" stroke-width="2"/>
+              <circle class="loop-pulse" cx="330" cy="75" r="30" fill="none" stroke="var(--series-1)" stroke-width="2" style="animation-delay:.6s"/>
+              <rect x="312" y="48" width="36" height="58" rx="8" fill="var(--surface-card)" stroke="var(--series-1)" stroke-width="2"/>
+              <line x1="88" y1="75" x2="312" y2="75" stroke="var(--gridline)" stroke-width="2" stroke-dasharray="6 6"/>
+              <circle class="loop-travel" style="--travel-x:200px" cx="100" cy="75" r="5" fill="var(--accent-b)"/>
+              <text x="200" y="130" fill="var(--text-secondary)" font-size="11" font-family="system-ui" text-anchor="middle">Pairing simulation</text>
+            </svg>
+          </div>
+          <div class="project-card-body">
+            <div class="tag-row"><span class="tag">iOS</span><span class="tag">Two-device pairing</span></div>
+            <h3>THOTH</h3>
+            <p>Two-phone pairing flow, verified in simulation across paired devices.</p>
+            <span class="card-cta">View project →</span>
+          </div>
+        </a>
+
+        <!-- PaqMap -->
+        <a class="project-card" href="projects/paqmap.html">
+          <div class="viz-slot">
+            <svg viewBox="0 0 400 150" width="100%" height="100%" role="img" aria-label="Synthetic animated navigation route illustration">
+              <rect width="400" height="150" fill="var(--surface-1)"/>
+              <path d="M30,120 C120,120 100,40 180,40 S280,110 370,30" fill="none" stroke="var(--series-3)" stroke-width="3" stroke-linecap="round" class="loop-dash"/>
+              <circle class="loop-travel" style="--travel-x:140px" cx="30" cy="120" r="6" fill="var(--accent-a)"/>
+              <circle cx="30" cy="120" r="4" fill="var(--text-primary)"/>
+              <circle cx="370" cy="30" r="4" fill="var(--text-primary)"/>
+              <text x="200" y="138" fill="var(--text-secondary)" font-size="11" font-family="system-ui" text-anchor="middle">Route preview</text>
+            </svg>
+          </div>
+          <div class="project-card-body">
+            <div class="tag-row"><span class="tag">iOS</span><span class="tag">CarPlay</span></div>
+            <h3>PaqMap</h3>
+            <p>Phone navigation app with dedicated CarPlay integration work.</p>
+            <span class="card-cta">View project →</span>
+          </div>
+        </a>
+
+        <!-- BugBite -->
+        <a class="project-card" href="projects/bugbite.html">
+          <div class="viz-slot">
+            <svg viewBox="0 0 400 150" width="100%" height="100%" role="img" aria-label="Synthetic animated microphone waveform used for illustrating QA testing">
+              <rect width="400" height="150" fill="var(--surface-1)"/>
+              <g transform="translate(200,75)">
+                <rect class="loop-wave-1" x="-70" y="-30" width="14" height="60" rx="4" fill="var(--series-4)"/>
+                <rect class="loop-wave-2" x="-45" y="-30" width="14" height="60" rx="4" fill="var(--series-4)" style="animation-delay:.1s"/>
+                <rect class="loop-wave-3" x="-20" y="-30" width="14" height="60" rx="4" fill="var(--series-4)" style="animation-delay:.2s"/>
+                <rect class="loop-wave-1" x="5" y="-30" width="14" height="60" rx="4" fill="var(--series-4)" style="animation-delay:.3s"/>
+                <rect class="loop-wave-2" x="30" y="-30" width="14" height="60" rx="4" fill="var(--series-4)" style="animation-delay:.15s"/>
+                <rect class="loop-wave-3" x="55" y="-30" width="14" height="60" rx="4" fill="var(--series-4)" style="animation-delay:.25s"/>
+              </g>
+              <text x="200" y="138" fill="var(--text-secondary)" font-size="11" font-family="system-ui" text-anchor="middle">Mic QA waveform</text>
+            </svg>
+          </div>
+          <div class="project-card-body">
+            <div class="tag-row"><span class="tag">iOS</span><span class="tag">QA tooling</span></div>
+            <h3>BugBite</h3>
+            <p>Internal beta testing with dedicated microphone QA work.</p>
+            <span class="card-cta">View project →</span>
+          </div>
+        </a>
+
+        <!-- WokBeta -->
+        <a class="project-card" href="projects/wokbeta.html">
+          <div class="viz-slot">
+            <svg viewBox="0 0 400 150" width="100%" height="100%" role="img" aria-label="Synthetic animated chat feed illustrating sports-picks intake and tracking">
+              <rect width="400" height="150" fill="var(--surface-1)"/>
+              <g class="loop-fade-in">
+                <rect x="30" y="24" width="190" height="30" rx="8" fill="var(--surface-card)" stroke="var(--series-1)" stroke-width="1.5"/>
+                <text x="42" y="43" fill="var(--text-secondary)" font-size="10" font-family="system-ui">Pick submitted</text>
+                <rect x="170" y="28" width="42" height="16" rx="8" fill="var(--series-1)"/>
+                <text x="191" y="39" fill="#fff" font-size="8" font-family="system-ui" text-anchor="middle">FCST</text>
+              </g>
+              <g class="loop-fade-in" style="animation-delay:1.6s">
+                <rect x="60" y="64" width="190" height="30" rx="8" fill="var(--surface-card)" stroke="var(--series-7)" stroke-width="1.5"/>
+                <text x="72" y="83" fill="var(--text-secondary)" font-size="10" font-family="system-ui">Tracking open picks</text>
+              </g>
+              <g class="loop-fade-in" style="animation-delay:3.2s">
+                <rect x="30" y="104" width="190" height="30" rx="8" fill="var(--surface-card)" stroke="var(--series-3)" stroke-width="1.5"/>
+                <text x="42" y="123" fill="var(--text-secondary)" font-size="10" font-family="system-ui">Result settled</text>
+                <rect x="170" y="108" width="42" height="16" rx="8" fill="var(--series-3)"/>
+                <text x="191" y="119" fill="#fff" font-size="8" font-family="system-ui" text-anchor="middle">SETL</text>
+              </g>
+            </svg>
+          </div>
+          <div class="project-card-body">
+            <div class="tag-row"><span class="tag">Discord bot</span><span class="tag">Sports picks</span></div>
+            <h3>WokBeta</h3>
+            <p>Discord intake and tracking that keeps forecasts and settlements distinct.</p>
+            <span class="card-cta">View project →</span>
+          </div>
+        </a>
+
+        <!-- Scientific Dashboard -->
+        <a class="project-card" href="projects/dashboard.html">
+          <div class="viz-slot">
+            <svg viewBox="0 0 400 150" width="100%" height="100%" role="img" aria-label="Synthetic cumulative dose-volume histogram comparing two illustrative regions">
+              <rect width="400" height="150" fill="var(--surface-1)"/>
+              <line x1="48" y1="16" x2="48" y2="126" stroke="var(--gridline)" stroke-width="1"/>
+              <line x1="48" y1="126" x2="372" y2="126" stroke="var(--baseline)" stroke-width="1"/>
+              <path d="M48,30 C110,32 150,70 200,100 C250,118 300,124 372,126" fill="none" stroke="var(--series-1)" stroke-width="2.5" stroke-dasharray="420" class="loop-draw"/>
+              <path d="M48,50 C100,55 140,90 190,112 C230,122 300,126 372,126" fill="none" stroke="var(--series-2)" stroke-width="2.5" stroke-dasharray="420" class="loop-draw" style="animation-delay:.3s"/>
+              <text x="210" y="142" fill="var(--text-muted)" font-size="10" font-family="system-ui" text-anchor="middle">Dose (Gy)</text>
+            </svg>
+          </div>
+          <div class="project-card-body">
+            <div class="tag-row"><span class="tag">Case study</span><span class="tag">Synthetic data</span></div>
+            <h3>Scientific dashboard</h3>
+            <p>Independent, fully synthetic illustration of dose-volume histogram concepts.</p>
+            <span class="card-cta">View project →</span>
+          </div>
+        </a>
+
+        <a class="project-card" href="projects/coursework.html">
+          <div class="viz-slot course-flow" aria-label="Illustrative prototype flow">
+            <span>Search</span><span>Details</span><span>Payment</span>
+          </div>
+          <div class="project-card-body">
+            <div class="tag-row"><span class="tag">Coursework</span><span class="tag">Bootstrap</span></div>
+            <h3>Parking ticket prototype</h3>
+            <p>Connected and reviewed the pages of a static GitHub Classroom team project.</p>
+            <span class="card-cta">View project</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Logan Tucker. Animated illustrations and demo data are synthetic.</p>
+    <p>Built with an AI-assisted, review-first workflow.</p>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

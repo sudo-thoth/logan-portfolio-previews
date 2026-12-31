@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THOTH — Logan Tucker</title>
+<meta name="description" content="THOTH: an iOS app pairing two phones, verified in simulation.">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Logan Tucker
+    </a>
+    <div class="nav-right">
+      <nav class="main-nav" aria-label="Primary">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#process">Process</a>
+        <a href="../index.html#projects">Projects</a>
+      </nav>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="true">
+        <span class="switch" aria-hidden="true"></span>
+        <span class="label">Motion on</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile">
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#process">Process</a>
+    <a href="../index.html#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+  <div class="container">
+    <div class="detail-hero">
+      <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+      <div class="tag-row"><span class="tag">iOS</span><span class="tag">Two-device pairing</span></div>
+      <h1>THOTH</h1>
+      <p class="lede">A two-phone pairing experiment — a connection flow between a pair of iPhones, verified end to end in simulation.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <figure class="viz viz-large">
+      <svg viewBox="0 0 800 300" width="100%" height="300" role="img" aria-label="Synthetic animation of two phones pairing over a simulated connection">
+        <rect width="800" height="300" fill="var(--surface-1)"/>
+        <circle class="loop-pulse" cx="150" cy="150" r="60" fill="none" stroke="var(--series-7)" stroke-width="2"/>
+        <rect x="112" y="98" width="76" height="118" rx="14" fill="var(--surface-card)" stroke="var(--series-7)" stroke-width="2.5"/>
+        <rect x="128" y="112" width="44" height="78" rx="4" fill="var(--page-bg)"/>
+        <text x="150" y="238" fill="var(--text-secondary)" font-size="13" font-family="system-ui" text-anchor="middle">Phone 1</text>
+
+        <circle class="loop-pulse" cx="650" cy="150" r="60" fill="none" stroke="var(--series-1)" stroke-width="2" style="animation-delay:.7s"/>
+        <rect x="612" y="98" width="76" height="118" rx="14" fill="var(--surface-card)" stroke="var(--series-1)" stroke-width="2.5"/>
+        <rect x="628" y="112" width="44" height="78" rx="4" fill="var(--page-bg)"/>
+        <text x="650" y="238" fill="var(--text-secondary)" font-size="13" font-family="system-ui" text-anchor="middle">Phone 2</text>
+
+        <line x1="190" y1="150" x2="610" y2="150" stroke="var(--gridline)" stroke-width="2" stroke-dasharray="8 8"/>
+        <circle class="loop-travel" style="--travel-x:420px" cx="200" cy="150" r="7" fill="var(--accent-b)"/>
+        <text x="400" y="110" fill="var(--text-muted)" font-size="13" font-family="system-ui" text-anchor="middle">Pairing session — simulator</text>
+      </svg>
+      <figcaption><span class="dot" aria-hidden="true"></span> Synthetic illustration of a pairing handshake — not a capture of real device traffic.</figcaption>
+    </figure>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="detail-grid">
+        <div>
+          <h2>Overview</h2>
+          <p>THOTH explores a two-device pairing flow: two iPhones establishing and holding a connection with each other. The pairing handshake was built and verified end to end inside the iOS Simulator, running both sides of the connection to confirm the flow behaves correctly before any on-device testing.</p>
+          <h2>Capabilities</h2>
+          <ul class="capability-list">
+            <li>Two-phone pairing flow between a pair of iOS devices</li>
+            <li>Pairing handshake verified end to end in simulation</li>
+            <li>Simulator-based verification covering both sides of the connection</li>
+          </ul>
+          <div class="note-card"><strong>Note:</strong> the animation above is an original synthetic illustration of the pairing concept — it does not depict real device output or network data.</div>
+        </div>
+        <div>
+          <div class="note-card">
+            <strong>Why simulation first:</strong> verifying a two-device handshake entirely in the simulator makes it possible to exercise both ends of the pairing flow deterministically before introducing real hardware variables.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Logan Tucker. Animated illustrations and demo data are synthetic.</p>
+    <a class="back-link" href="../index.html#projects">← Back to all projects</a>
+  </div>
+</footer>
+
+<script src="../assets/script.js"></script>
+</body>
+</html>
