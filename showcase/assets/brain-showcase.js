@@ -19,7 +19,7 @@
     }
     const canvas=host.querySelector('canvas'), context=canvas.getContext('2d');
     if(!context) return;
-    let selected=compact?-1:0, angle=.55, paused=reduced.matches, visible=true, previous=0;
+    let selected=compact?-1:0, angle=.55, paused=reduced.matches, visible=true, previous=0, lastFrame="";
     let rng=463;
     const random=()=>((rng=Math.imul(rng,1664525)+1013904223|0)>>>0)/4294967296;
     const dots=[];
@@ -77,6 +77,9 @@
       const bounds=canvas.getBoundingClientRect(), dpr=Math.min(devicePixelRatio,2);
       const width=Math.round(bounds.width*dpr), height=Math.round(bounds.height*dpr);
       if(!width||!height) return;
+      const frameKey=[angle,selected,width,height].join(":");
+      if(frameKey===lastFrame) return;
+      lastFrame=frameKey;
       if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
       const w=width/dpr,h=height/dpr;
       context.setTransform(dpr,0,0,dpr,0,0);context.clearRect(0,0,w,h);

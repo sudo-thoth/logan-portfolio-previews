@@ -201,7 +201,7 @@
       { title: "Patriot Gutter Solutions LLC", sub: "Virginia Beach site & house gutter visualizer", group: "Websites", color: "#2dd4bf", href: `${rootPrefix}projects/patriot-gutter-solutions.html` },
       { title: "PAX Construction", sub: "Contractor concept & local imagery chooser", group: "Websites", color: "#fb923c", href: `${rootPrefix}projects/pax-construction.html` },
       { title: "Parking-Ticket Prototype", sub: "GitHub Classroom flow audit & Bootstrap UI", group: "Websites", color: "#818cf8", href: `${rootPrefix}projects/parking-ticket-prototype.html` },
-      { title: "LockLab Discord bot", sub: "Discord picks workflow · Forecast ≠ Settlement", group: "Other Work", color: "#60a5fa", href: `${rootPrefix}projects/wokbeta.html` },
+      { title: "LockLab Discord bot", sub: "Discord picks workflow · Forecast ≠ Settlement", group: "Other Work", color: "#60a5fa", href: `${rootPrefix}projects/locklab-discord.html` },
       { title: "Synthetic DVH Explorer", sub: "Full DVH workbench & metric formulas", group: "Other Work", color: "#a855f7", href: `${rootPrefix}projects/dvh-dashboard.html` },
       { title: "THOTH Local AI", sub: "Interactive workspace brain", group: "Projects", color: "#7ae6fc", href: `${rootPrefix}projects/thoth-brain.html` },
       { title: "LockLab Engine", sub: "Source feed to comparison", group: "Projects", color: "#7ae6fc", href: `${rootPrefix}projects/locklab-engine.html` },
