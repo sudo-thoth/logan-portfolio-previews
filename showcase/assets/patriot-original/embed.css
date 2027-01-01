@@ -1,0 +1,8 @@
+body{margin:0;background:#eef4f6}
+.visualizer-root{padding:clamp(8px,2.5vw,22px)}
+#colors{margin:0 auto;max-width:1200px}
+#preview-status{margin:.2rem 0 .45rem;color:#23435d}
+#preview-status:empty{display:none}
+#retry-preview,#reset-preview{min-height:44px;border:1px solid #45728a;color:#143c54;background:white;border-radius:.5rem;padding:.45rem .8rem;font:inherit;font-weight:600;cursor:pointer}
+#reset-preview{margin-top:.75rem}
+#roofline[hidden],#retry-preview[hidden]{display:none}

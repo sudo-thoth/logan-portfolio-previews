@@ -18,3 +18,11 @@ body:has(.sv.expanded){overflow:hidden}.sv.expanded{position:fixed;inset:0;z-ind
 @media(max-width:760px){.svbody{grid-template-columns:1fr;padding:14px}.svmenu{flex-direction:row;flex-wrap:wrap}.svpage,.svnav{width:100%;margin:0}.svstage img{max-height:54svh}.svbar{padding:10px}.sv button,.sv a{font-size:13px;padding:10px}.source-strip{display:flex;overflow:auto;scroll-snap-type:x mandatory}.source-strip button{flex:0 0 78%;scroll-snap-align:start}.source-strip img{height:300px}.svbar span{width:100%}}
 .source-strip a{display:block;min-width:0;text-decoration:none;background:#131f30;border:1px solid #ffffff20;border-radius:18px;padding:14px;flex:0 0 80%}.source-strip a img{height:auto;aspect-ratio:1.48}.source-strip a:hover{border-color:var(--tint)}
 .study-extra{margin:28px 0;border-block:1px solid #ffffff20;padding:18px 0}.study-extra summary{font:550 15px system-ui;cursor:pointer;color:var(--tint)}.study-extra[open] summary{margin-bottom:18px}
+
+.svstage [hidden],.svfeedback[hidden]{display:none}
+.svfeedback{padding:28px 16px;text-align:center}
+.svfeedback p{margin:0 0 12px;color:#d4ddec}
+.svstage .svfeedback button{min-height:44px;padding:10px 14px;border:1px solid #ffffff35;background:#16293d;color:#f3f6ff}
+.svstage .svfeedback button:hover{padding:10px 14px;border:1px solid #ffffff35;background:#a8efd9;color:#091720}
+.original-visualizer-frame{display:block;width:100%;height:700px;border:0;background:#eef4f6}
+@media(max-width:760px){.original-visualizer-frame{height:930px}}

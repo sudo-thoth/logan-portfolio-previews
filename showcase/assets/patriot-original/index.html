@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Patriot Gutter Solutions roofline visualizer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="embed.css">
+<script src="roofline.js" defer></script>
+</head>
+<body><main class="visualizer-root"><section id="colors"><h2>Find a color for your roofline</h2><p>Match the house below to yours, then try 29 Ply Gem Mastic colors on the gutters, downspouts and aluminum fascia wrap.</p>
+<div class="finish-layout"><div class="house-preview">
+<strong id="view-label">Choose your view</strong><div id="angles" role="group" aria-labelledby="view-label"><button type="button">Whole house</button><button type="button">Side</button><button type="button">Corner</button><button type="button">Close-up</button></div>
+<p id="preview-status" role="status">Loading the reference image…</p><button type="button" id="retry-preview" hidden>Retry image</button><canvas id="roofline" width="1200" height="600" role="img" aria-label="Gutter and fascia color preview" hidden></canvas>
+<div class="match-home" role="group" aria-labelledby="match-title" aria-describedby="match-help">
+<h3 id="match-title"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></svg>Make it look like your home</h3>
+<p id="match-help">Choose the material and color closest to your walls. For a white brick home, pick Brick, then White brick.</p>
+<div class="wall-options"><label>Your exterior material<select id="cladding"><option>Horizontal siding</option><option>Brick</option><option>Board and batten</option><option>Stucco</option></select></label>
+<label>Your exterior color<select id="wall-tone"></select></label></div></div></div>
+<div class="finish-controls">
+<label for="finish-picker">Gutter &amp; trim color</label><select id="finish-picker"></select>
+<p id="color-choice" aria-live="polite">Select a color below.</p><div id="swatches" role="group" aria-label="Gutter &amp; trim colors"></div>
+</div></div><p class="illustrations">Exterior materials are shown for comparison. Screen colors are approximate.</p><button type="button" id="reset-preview">Reset visualizer</button></section></main></body>
+</html>
