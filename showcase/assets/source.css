@@ -26,3 +26,6 @@ body:has(.sv.expanded){overflow:hidden}.sv.expanded{position:fixed;inset:0;z-ind
 .svstage .svfeedback button:hover{padding:10px 14px;border:1px solid #ffffff35;background:#a8efd9;color:#091720}
 .original-visualizer-frame{display:block;width:100%;height:700px;border:0;background:#eef4f6}
 @media(max-width:760px){.original-visualizer-frame{height:930px}}
+.svmenu [data-shot]{display:flex;align-items:center;gap:8px;padding:5px 9px;min-height:44px}
+.svthumb{display:block;width:52px;height:42px;flex:0 0 52px;object-fit:contain;background:#0b1422;border-radius:6px}
+.svthumb[hidden]{display:none}

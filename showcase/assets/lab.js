@@ -23,6 +23,28 @@ for(const lab of document.querySelectorAll('[data-mobile]')){
 }
 if(!host)return;
 let q={},room=12,done='', log=[];
+let practicing=false, reference=false;
+const reversible=['cutout','luma'].includes(slug);
+const undo=[], redo=[];
+const snapshot=()=>({q:{...q},log:[...log],done});
+function remember(){
+ if(!reversible)return;
+ undo.push(snapshot());
+ redo.length=0;
+}
+function restore(from,to){
+ if(!from.length)return;
+ to.push(snapshot());
+ ({q,log,done}=from.pop());
+ reference=false;
+}
+function previewControls(original,edited){
+ return '<div class="practice-controls" role="group" aria-label="Preview edits">'+
+  '<button type="button" class="preview-mode" data-cmd="original" aria-pressed="'+reference+'"><span class="edit-thumb" aria-hidden="true">'+original+'</span>Original</button>'+
+  '<button type="button" class="preview-mode" data-cmd="edited" aria-pressed="'+!reference+'"><span class="edit-thumb" aria-hidden="true">'+edited+'</span>Edits</button>'+
+  '<button type="button" data-cmd="undo" '+(undo.length?'':'disabled')+'>Undo</button>'+
+  '<button type="button" data-cmd="redo" '+(redo.length?'':'disabled')+'>Redo</button></div>';
+}
 const check=(id,label)=>'<label><input type="checkbox" data-flag="'+id+'" '+(q[id]?'checked':'')+'> '+label+'</label>';
 const slider=(id,min,max,n,suffix)=>'<label>'+id+' <output>'+(q[id]??n)+suffix+'</output><input aria-label="'+id+'" type="range" data-slide="'+id+'" min="'+min+'" max="'+max+'" value="'+(q[id]??n)+'"></label>';
 const cases={
@@ -47,18 +69,30 @@ livilens(){
  return [(q.location?map(q.bird):draw('<path d="M12 136L300 113" stroke="#876f56" stroke-width="7"/><path d="M52 124L104 86Q129 71 145 42L146 7L181 25L206 52L268 57L205 68Q207 135 151 128L116 111L61 144Z" fill="'+(q.bird?'#fe675e':'#589bce')+'"/><circle cx="187" cy="45" r="5"/><path d="M148 60L205 69L190 86L139 79Z" fill="#fff"/>'))+card('Guide',a[0]),action('bird','Switch species')+action('location',q.location?'Show field plate':'Show sample map')+card('Field mark',a[1])+card('Habitat',a[2])+action('sight','Log observation')+log.map(v=>card('Sighting',v)).join('')]
 },
 luma(){
- return ['<div class="markup">'+map(false)+(q.ink?'<i></i>':'')+'</div>'+card('Frame',q.ink?'Turn flagged':'Original'),action('ink','Toggle ink annotation')+action('saveframe','Save to report')+log.map((v,i)=>card('Frame '+(i+1),v)).join('')+'<p>Annotations travel with a frame in this sample report.</p>']
+ const frame=marked=>'<span class="markup preview-frame">'+map(false)+(marked?'<i></i>':'')+'</span>';
+ const marked=!reference&&q.ink;
+ return [frame(marked)+card('Frame',marked?'Turn flagged':'Original'),
+ previewControls(frame(false),frame(q.ink))+action('ink','Toggle ink annotation')+action('saveframe','Save to report')+
+ log.map((v,i)=>card('Frame '+(i+1),v)).join('')+'<p>The original remains available while you review annotations.</p>']
 },
 cutout(){
- const s=q.Scale??80;
- return ['<div class="cut '+(q.mask?'alpha':'')+'"><div style="width:'+s+'%">'+graphic('plant')+'</div></div>',check('mask','Preview transparent background')+slider('Scale',35,100,80,'%')+card('Selection','Sample leaf mask')+'<p>Use the checkerboard to inspect negative space around the stem.</p>']
+ const frame=(mask,scale)=>'<span class="cut '+(mask?'alpha':'')+'"><span style="width:'+scale+'%">'+graphic('plant')+'</span></span>';
+ const edited=frame(q.mask,q.Scale??80);
+ const original=frame(false,80);
+ return [reference?original:edited,
+ previewControls(original,edited)+check('mask','Preview transparent background')+slider('Scale',35,100,q.Scale??80,'%')+
+ card('Preview',reference?'Original leaf':'Current edits')+'<p>Use the checkerboard to inspect the edge. Original shows the unedited sample.</p>']
 },
 'voice-lab'(){
  const start=q.Offset??35;
  return [draw('<rect x="12" y="33" width="150" height="33" rx="7" fill="#a0abff"/><rect x="'+(12+start*2)+'" y="85" width="100" height="33" rx="7" fill="#70e1bc"/><rect x="'+(12+start*2)+'" y="30" width="'+Math.max(0,150-start*2)+'" height="93" fill="#ff858565"/>')+card('Turn A','0 – 750 ms')+card('Turn B',start*10+' – '+(start*10+500)+' ms'),slider('Offset',25,100,35,' × 10 ms')+card('Overlap',Math.max(0,750-start*10)+' ms')+card('Silence',Math.max(0,start*10-750)+' ms')+'<p>Slide the second voice past the end of the first turn.</p>']
 },
 wumpus(){
- return ['<div class="cave">'+Array.from({length:25},(_,i)=>'<i class="'+(room===i?'you':'')+'">'+(room===i?'◆':i===8&&done?'W':'·')+'</i>').join('')+'</div>',card('Clue',done||([3,7,9,13].includes(room)?'You hear breathing nearby':'Start one step east of center. Listen north.'))+check('shoot','Shoot on next move')+['North','East','South','West'].map((s,i)=>action('move'+i,s)).join('')]
+ if(!practicing)return [
+  card('Practice lobby','Hunt the Wumpus')+card('Players','Solo practice'),
+  '<p>Enter the existing sample cave. Use its clues to move or take a shot.</p>'+action('begin','Start practice')
+ ];
+ return ['<div class="cave">'+Array.from({length:25},(_,i)=>'<i class="'+(room===i?'you':'')+'">'+(room===i?'◆':i===8&&done?'W':'·')+'</i>').join('')+'</div>',card('Clue',done||([3,7,9,13].includes(room)?'You hear breathing nearby':'Start one step east of center. Listen north.'))+check('shoot','Shoot on next move')+['North','East','South','West'].map((s,i)=>action('move'+i,s)).join('')+action('lobby','Return to practice lobby')]
 },
 sundara(){
  return ['<div class="sunset"><strong>S U N D A R A</strong><small>'+(q.sent?'Thank you for subscribing':'Coming soon')+'</small></div>',action('valid',q.valid?'Use incomplete address':'Use sample address')+card('Address',q.valid?'reader@example.test':'reader@')+action('subscribe','Subscribe in demo')+card('Form',done||'Ready')+'<p>This preview sends no data.</p>']
@@ -70,20 +104,48 @@ function render(){
  let [l,r]=cases[slug]();host.innerHTML='<div>'+l+'</div><div>'+r+'</div>'; 
 }
 host.addEventListener('click',e=>{
- const b=e.target.closest('[data-cmd]');if(!b)return;let k=b.dataset.cmd;
- if(k.startsWith('move')){if(done)return;let d=+k[4],next=room+[-5,1,5,-1][d];if(next<0||next>24||(Math.abs(next%5-room%5)>1))return;
+ const b=e.target.closest('[data-cmd]');if(!b)return;const k=b.dataset.cmd;
+ if(k==='original'||k==='edited'){reference=k==='original';}
+ else if(k==='undo'){restore(undo,redo);}
+ else if(k==='redo'){restore(redo,undo);}
+ else if(k==='begin'||k==='lobby'){
+  practicing=k==='begin';q={};room=12;done='';
+ }
+ else if(k.startsWith('move')){if(done)return;let d=+k[4],next=room+[-5,1,5,-1][d];if(next<0||next>24||(Math.abs(next%5-room%5)>1))return;
  if(q.shoot)done=next===8?'You found the Wumpus!':'Missed. Try again.';else if(next===8)done='The Wumpus found you.';else room=next}
  else if(k==='save')log.push({...q});
  else if(k.startsWith('rev'))q={...log[+k.slice(3)]};
  else if(k.startsWith('row'))done=k.slice(3);
  else if(k.startsWith('page'))q.page=+k[4];
  else if(k==='sight')log.push(q.bird?'Cardinal':'Kingfisher');
- else if(k==='saveframe')log.push(q.ink?'With annotation':'Original');
+ else if(k==='saveframe'){remember();log.push(!reference&&q.ink?'With annotation':'Original');}
+ else if(k==='ink'){remember();q.ink=!q.ink;reference=false;}
  else if(k==='commit'){const fields=['Title','Audio','Artwork'].filter(x=>q[x]);done=!q.match?'Confirm a match first':!fields.length?'Select fields first':'Applied';if(done==='Applied'){log.push((q.alt?'Live':'Studio')+' · '+fields.join(', '));q={}}}
  else if(k==='subscribe'){q.sent=q.valid;done=q.valid?'Confirmed':'Check the address'}
  else{done='';q[k]=k==='run'||!q[k];if(k==='alt')q.match=false;if(k==='valid')q.sent=false}
- render();host.querySelector('[data-cmd="'+k+'"]')?.focus({preventScroll:true})
+ render();
+ const nextFocus={begin:'move0',lobby:'begin'}[k]||k;
+ const focused=host.querySelector('[data-cmd="'+nextFocus+'"]:not(:disabled)');
+ (focused||host.querySelector('[data-cmd="edited"]'))?.focus({preventScroll:true});
 });
-host.addEventListener('change',e=>{let a=e.target.dataset,k=a.flag||a.slide;q[k]=a.flag?e.target.checked:+e.target.value;q.run=false;if(slug!=='wumpus')done='';render();host.querySelector('[data-'+(a.flag?'flag':'slide')+'="'+k+'"]')?.focus({preventScroll:true})});
-$('#clearSample').onclick=()=>{q={};room=12;log=[];done='';render()};render()
+host.addEventListener('keydown',e=>{
+ if(!e.target.matches('.preview-mode')||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();
+ host.querySelector(e.target.dataset.cmd==='original'?'[data-cmd="edited"]':'[data-cmd="original"]').click();
+});
+host.addEventListener('change',e=>{
+ const {flag,slide}=e.target.dataset;
+ if(!flag&&!slide)return;
+ const key=flag||slide;
+ remember();reference=false;
+ q[key]=flag?e.target.checked:+e.target.value;
+ q.run=false;
+ if(slug!=='wumpus')done='';
+ render();
+ host.querySelector('[data-'+(flag?'flag':'slide')+'="'+key+'"]')?.focus({preventScroll:true});
+});
+$('#clearSample').onclick=()=>{
+ q={};room=12;log=[];done='';practicing=false;reference=false;undo.length=0;redo.length=0;render();
+};
+render();
 })();

@@ -54,6 +54,18 @@
     const page = select('.svpage');
     if (!buttons.length || !stage || !image || !full || !page) return;
     const imageButton = image.closest('button');
+    for (const button of buttons) {
+      const thumb = document.createElement('img');
+      thumb.className = 'svthumb';
+      thumb.alt = '';
+      thumb.width = 52;
+      thumb.height = 42;
+      thumb.loading = 'lazy';
+      thumb.decoding = 'async';
+      thumb.src = button.dataset.url;
+      thumb.addEventListener('error', () => { thumb.hidden = true; }, { once: true });
+      button.prepend(thumb);
+    }
 
     const feedback = document.createElement('div');
     feedback.className = 'svfeedback';
@@ -108,7 +120,10 @@
     const show = (next) => {
       index = (next + buttons.length) % buttons.length;
       const current = buttons[index];
-      buttons.forEach(button => button.setAttribute('aria-pressed', String(button === current)));
+      buttons.forEach(button => {
+        button.setAttribute('aria-pressed', String(button === current));
+        button.tabIndex = button === current ? 0 : -1;
+      });
       full.href = current.dataset.url;
       page.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(buttons.length).padStart(2, '0');
       loadCurrent();
@@ -129,9 +144,16 @@
       });
     });
     box.addEventListener('keydown', event => {
-      if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+      const onThumbnail = buttons.includes(event.target);
+      let next;
+      if (event.key === 'ArrowRight' || (onThumbnail && event.key === 'ArrowDown')) next = index + 1;
+      else if (event.key === 'ArrowLeft' || (onThumbnail && event.key === 'ArrowUp')) next = index - 1;
+      else if (onThumbnail && event.key === 'Home') next = 0;
+      else if (onThumbnail && event.key === 'End') next = buttons.length - 1;
+      else return;
       event.preventDefault();
-      show(index + (event.key === 'ArrowRight' ? 1 : -1));
+      show(next);
+      if (onThumbnail) buttons[index].focus();
     });
     stage.addEventListener('touchstart', event => {
       start = event.touches.length === 1 ? event.touches[0].clientX : null;

@@ -42,13 +42,25 @@
     document.querySelectorAll("[data-motion-toggle]").forEach((btn) => {
       btn.addEventListener("click", () => {
         isPaused = !isPaused;
+        saved = isPaused ? "paused" : "running";
         try {
-          window.sessionStorage.setItem(MOTION_KEY, isPaused ? "paused" : "running");
+          window.sessionStorage.setItem(MOTION_KEY, saved);
         } catch (_) {
           // Ignore storage restrictions
         }
         applyMotionState(isPaused);
       });
+    });
+
+    window.addEventListener("pageshow", (event) => {
+      if (!event.persisted) return;
+      try {
+        saved = window.sessionStorage.getItem(MOTION_KEY);
+      } catch (_) {
+        return;
+      }
+      isPaused = saved ? saved === "paused" : prefersReducedMotion();
+      applyMotionState(isPaused);
     });
 
     if (typeof window.matchMedia === "function") {
@@ -167,6 +179,80 @@
     });
 
     applyFilter("all");
+  }
+
+  function initProjectReturn() {
+    const returnKey = "lt_project_return_v1";
+    const readyKey = "lt_project_return_ready_v1";
+    const grid = document.querySelector("[data-project-grid]");
+    const filters = document.querySelector("[data-project-filters]");
+    function read(key) {
+      try { return JSON.parse(sessionStorage.getItem(key)); }
+      catch (_) { return null; }
+    }
+    function write(key, value) {
+      try {
+        if (value === null) sessionStorage.removeItem(key);
+        else sessionStorage.setItem(key, JSON.stringify(value));
+      } catch (_) { /* Native history navigation remains available. */ }
+    }
+
+    if (!grid) {
+      document.querySelectorAll('a[href="../index.html#projects"]').forEach((link) => {
+        link.addEventListener("click", (event) => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          const origin = read(returnKey);
+          if (origin?.path === location.pathname) write(readyKey, origin);
+        });
+      });
+      return;
+    }
+
+    const cards = [...grid.querySelectorAll("a.project-card[href]")];
+    grid.addEventListener("click", (event) => {
+      const card = event.target.closest("a.project-card[href]");
+      if (!card || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const state = {
+        path: new URL(card.href).pathname,
+        filter: filters?.querySelector('[aria-pressed="true"]')?.dataset.filter || "all",
+        offset: card.getBoundingClientRect().top,
+        scroll: window.scrollY,
+        width: window.innerWidth
+      };
+      write(returnKey, state);
+      history.replaceState({ ...history.state, portfolioReturn: state }, "");
+    });
+
+    function restore(state) {
+      if (!state) return;
+      const card = cards.find((item) => new URL(item.href).pathname === state.path);
+      const filter = [...(filters?.querySelectorAll("[data-filter]") || [])]
+        .find((item) => item.dataset.filter === state.filter);
+      if (!card) return;
+      if (filter?.getAttribute("aria-pressed") === "false") filter.click();
+      const placeCard = () => {
+        const top = state.width === window.innerWidth
+          ? state.scroll
+          : window.scrollY + card.getBoundingClientRect().top - state.offset;
+        window.scrollTo({ top, behavior: "instant" });
+      };
+      requestAnimationFrame(() => {
+        card.focus({ preventScroll: true });
+        placeCard();
+        requestAnimationFrame(placeCard);
+      });
+    }
+
+    window.addEventListener("pageshow", (event) => {
+      const pending = read(readyKey);
+      const type = performance.getEntriesByType("navigation")[0]?.type;
+      if (pending && location.hash === "#projects") {
+        write(readyKey, null);
+        restore(pending);
+      } else if (event.persisted || type === "back_forward") {
+        restore(history.state?.portfolioReturn);
+      }
+    });
   }
 
   function initCardSpotlight() {
@@ -385,6 +471,7 @@
   initMobileMenu();
   initWorkflowTabs();
   initProjectFilters();
+  initProjectReturn();
   initCardSpotlight();
   initCommandPalette();
 })();
