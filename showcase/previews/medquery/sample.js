@@ -1,4 +1,5 @@
 (()=>{
+Object.defineProperty(document,'cookie',{get:()=>'',set:()=>{}});
 const data=['Avery Lake','Ellis Pine','Jules Hall','Sam West','Taylor Lane','Reese Hill','Alex Shore','Cameron Oak'].map((n,i)=>({patientId:101+i,demographics:{patient_first_name:n.split(' ')[0],patient_last_name:n.split(' ')[1],age:35+i*5,sex:i%2?'Female':'Male'}}));
 const store=new Map();Object.defineProperty(window,'localStorage',{value:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v),removeItem:k=>store.delete(k)}})
 class Local extends EventTarget{
