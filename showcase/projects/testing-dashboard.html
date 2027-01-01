@@ -1,49 +1,462 @@
 <!DOCTYPE html>
-<html lang="en" data-motion="running">
+
+<html data-motion="running" lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Test Coverage Dashboard | Logan Tucker</title>
-  <meta name="description" content="Trace a question about a fictional medical cold-storage monitor through test conditions, source functions, run results, coverage, and review notes.">
-  <link rel="stylesheet" href="../assets/styles.css">
-<link rel="stylesheet" href="../assets/viewer.css"><link rel="stylesheet" href="../assets/showcase.css"></head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
-            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
-          </svg>
-        </span>
-        <span>Logan Tucker</span>
-      </a>
-      <nav aria-label="Primary">
-        <ul class="nav-links" id="primary-nav">
-          <li><a href="../index.html">Overview</a></li>
-          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
-          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
-          <li><a href="../index.html#workflow">AI Workflow</a></li>
-        </ul>
-      </nav>
-      <div class="header-actions">
-        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
-          <span class="motion-dot" aria-hidden="true"></span>
-          <span class="motion-label">Pause previews</span>
-        </button>
-        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-<main id="main-content"><section class="project-hero show-hero"><div class="container">
-<a href="../index.html#projects" class="eyebrow">All projects</a><p class="show-kicker">Scientific software · Synthetic example</p><h1>Test Coverage Dashboard</h1><p class="section-lede">Trace a question about a fictional medical cold-storage monitor through test conditions, source functions, run results, coverage, and review notes.</p></div></section><section class="section show-section"><div class="container"><p class="show-kicker">Interactive workspace</p><h2>Test Coverage Dashboard</h2>
-<div class="mac-shell"><div class="mac-toolbar"><span class="traffic-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Test Coverage Dashboard</span><span>Synthetic workspace</span></div><div class="mac-display" data-desk="testing"></div></div></div></section><section class="section walkthrough"><div class="container"><p class="show-kicker">Architecture walkthrough</p><h2>How the pieces connect</h2><ol class="flow-steps"><li><b>Map intent</b><p>The question gives the behavior a reviewer needs to verify. Tags connect questions, conditions, functions and tests across views.</p></li><li><b>Read evidence</b><p>An identifier detector links function and test references in narrative text. Inline help defines the relationship and distinguishes a test run from a coverage observation.</p></li><li><b>Review together</b><p>A row opens into its own addressable detail view. Reviewers can inspect linked checks, filter the table and add a local note in the sample workspace.</p></li><li><b>Report scope</b><p>Run status and source coverage answer different questions. The demo calculates coverage from explicit covered and coverable line counts.</p></li></ol></div></section></main><footer class="site-footer"><div class="container footer-inner"><strong>Logan Tucker</strong><a href="../index.html#projects">All projects</a></div></footer><script src="../assets/app.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script></body></html>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Test Coverage Dashboard · Logan Tucker</title>
+<meta content="Trace a medical-software question through its conditions, tests, source functions, run results and review notes." name="description"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<link href="../assets/viewer.css" rel="stylesheet"/><link href="../assets/showcase.css" rel="stylesheet"/><link href="../assets/edition.css" rel="stylesheet"/></head>
+<body data-case="testing-dashboard" style="--tint:#59e5bd">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Logan Tucker portfolio home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">
+<svg fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<circle cx="19" cy="6" fill="#c084fc" r="2.2"></circle>
+<circle cx="5" cy="17" fill="#34d399" r="2.2"></circle>
+</svg>
+</span>
+<span>Logan Tucker</span>
+</a>
+<nav aria-label="Primary">
+<ul class="nav-links" id="primary-nav">
+<li><a href="../index.html">Overview</a></li>
+<li><a aria-current="page" href="../index.html#projects">Projects</a></li>
+<li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+<li><a href="../index.html#workflow">AI Workflow</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button aria-label="Pause looping synthetic previews" aria-pressed="false" class="motion-toggle" data-motion-toggle="" type="button">
+<span aria-hidden="true" class="motion-dot"></span>
+<span class="motion-label">Pause previews</span>
+</button>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu" class="menu-toggle" data-menu-toggle="" type="button">
+<svg aria-hidden="true" fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main id="main-content"><section class="opener"><div class="container"><a class="back" href="../index.html#projects">← Selected work</a><div class="opening"><div><small>01 / Scientific software</small><h1>Test Coverage Dashboard</h1><p>Trace a medical-software question through its conditions, tests, source functions, run results and review notes.</p><div class="jump"><a href="#sandbox">Try the demo ↓</a></div></div><div aria-hidden="true" class="plate"><svg aria-label="Test Coverage Dashboard interlocking nodes illustration" class="td-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="50%" id="td-bg" r="74%">
+<stop offset="0%" stop-color="#113134"></stop>
+<stop offset="56%" stop-color="#091a1e"></stop>
+<stop offset="100%" stop-color="#040d0f"></stop>
+</radialgradient>
+<lineargradient id="td-card" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#163238"></stop>
+<stop offset="100%" stop-color="#0b191d"></stop>
+</lineargradient>
+<lineargradient id="td-hub" x1="10%" x2="90%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#1a3d43"></stop>
+<stop offset="100%" stop-color="#0c2024"></stop>
+</lineargradient>
+<lineargradient id="td-mint" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#6ee7b7"></stop>
+<stop offset="100%" stop-color="#10b981"></stop>
+</lineargradient>
+<lineargradient id="td-cyan" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#67e8f9"></stop>
+<stop offset="100%" stop-color="#0891b2"></stop>
+</lineargradient>
+<lineargradient id="td-sheen" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#6ee7b7" stop-opacity="0"></stop>
+<stop offset="50%" stop-color="#a7f3d0" stop-opacity="0.26"></stop>
+<stop offset="100%" stop-color="#6ee7b7" stop-opacity="0"></stop>
+</lineargradient>
+<pattern height="24" id="td-grid" patternunits="userSpaceOnUse" width="24">
+<path d="M24,0 L0,0 0,24" fill="none" stroke="#2dd4bf" stroke-opacity="0.09" stroke-width="0.7"></path>
+<path d="M0,0 L2,0 M0,0 L0,2" stroke="#6ee7b7" stroke-opacity="0.24" stroke-width="0.9"></path>
+</pattern>
+<clippath id="td-hub-clip">
+<polygon points="210,74 256,100 256,150 210,176 164,150 164,100"></polygon>
+</clippath>
+<style>
+      .td-ring-spin { transform-box: fill-box; transform-origin: center; animation: td-spin 26s linear infinite; }
+      .td-pulse-trace { stroke-dasharray: 28 76; animation: td-trace 3.8s linear infinite; }
+      .td-pulse-trace-b { stroke-dasharray: 22 82; animation: td-trace-rev 4.4s linear infinite; }
+      .td-badge-1 { transform-box: fill-box; transform-origin: center; animation: td-pop 3.2s ease-in-out infinite; }
+      .td-badge-2 { transform-box: fill-box; transform-origin: center; animation: td-pop 3.2s ease-in-out -0.8s infinite; }
+      .td-badge-3 { transform-box: fill-box; transform-origin: center; animation: td-pop 3.2s ease-in-out -1.6s infinite; }
+      .td-badge-4 { transform-box: fill-box; transform-origin: center; animation: td-pop 3.2s ease-in-out -2.4s infinite; }
+      .td-scan { animation: td-sweep 5.2s ease-in-out infinite; }
+      @keyframes td-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes td-trace { from { stroke-dashoffset: 104; } to { stroke-dashoffset: 0; } }
+      @keyframes td-trace-rev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 104; } }
+      @keyframes td-pop { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+      @keyframes td-sweep { 0% { transform: translateX(-90px); opacity: 0; } 25%, 75% { opacity: 1; } 100% { transform: translateX(90px); opacity: 0; } }
+      html[data-motion="paused"] .td-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .td-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#td-bg)" height="250" width="420"></rect>
+<rect fill="url(#td-grid)" height="250" width="420"></rect>
+<g transform="translate(210 125)">
+<circle fill="none" r="92" stroke="#2dd4bf" stroke-opacity="0.14" stroke-width="1"></circle>
+<circle class="td-ring-spin" fill="none" r="83" stroke="#34d399" stroke-dasharray="4 9" stroke-opacity="0.28" stroke-width="1.2"></circle>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M126,74 L152,74 L164,104" stroke="#1e4e55" stroke-width="3.2"></path>
+<path d="M126,176 L152,176 L164,146" stroke="#1e4e55" stroke-width="3.2"></path>
+<path d="M294,74 L268,74 L256,104" stroke="#1e4e55" stroke-width="3.2"></path>
+<path d="M294,176 L268,176 L256,146" stroke="#1e4e55" stroke-width="3.2"></path>
+<path d="M98,98 L98,152 M322,98 L322,152" stroke="#1e4e55" stroke-dasharray="3 4" stroke-width="2"></path>
+<path class="td-pulse-trace" d="M126,74 L152,74 L164,104" stroke="#34d399" stroke-width="2.2"></path>
+<path class="td-pulse-trace-b" d="M126,176 L152,176 L164,146" stroke="#22d3ee" stroke-width="2.2"></path>
+<path class="td-pulse-trace-b" d="M294,74 L268,74 L256,104" stroke="#22d3ee" stroke-width="2.2"></path>
+<path class="td-pulse-trace" d="M294,176 L268,176 L256,146" stroke="#34d399" stroke-width="2.2"></path>
+</g>
+<rect fill="#0c2024" height="8" rx="1.5" stroke="#34d399" stroke-width="1.6" transform="rotate(45 152 74)" width="8" x="148" y="70"></rect>
+<rect fill="#0c2024" height="8" rx="1.5" stroke="#22d3ee" stroke-width="1.6" transform="rotate(45 268 74)" width="8" x="264" y="70"></rect>
+<rect fill="#0c2024" height="8" rx="1.5" stroke="#22d3ee" stroke-width="1.6" transform="rotate(45 152 176)" width="8" x="148" y="172"></rect>
+<rect fill="#0c2024" height="8" rx="1.5" stroke="#fbbf24" stroke-width="1.6" transform="rotate(45 268 176)" width="8" x="264" y="172"></rect>
+<g>
+<rect fill="url(#td-card)" height="52" rx="10" stroke="#34d399" stroke-opacity="0.58" stroke-width="1.5" width="84" x="52" y="48"></rect>
+<rect fill="#22d3ee" height="5" rx="2.5" width="26" x="62" y="59"></rect>
+<rect fill="#476e75" height="4" rx="2" width="50" x="62" y="71"></rect>
+<rect fill="#34d399" fill-opacity="0.72" height="4" rx="2" width="38" x="62" y="81"></rect>
+<rect fill="#2dd4bf" fill-opacity="0.4" height="3" rx="1.5" width="24" x="62" y="89"></rect>
+<g class="td-badge-1">
+<circle cx="122" cy="60" fill="url(#td-mint)" r="10.5" stroke="#061417" stroke-width="2"></circle>
+<path d="M117.5,60.3 L120.7,63.5 L126.8,56.9" fill="none" stroke="#052e16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</g>
+</g>
+<g>
+<rect fill="url(#td-card)" height="52" rx="10" stroke="#22d3ee" stroke-opacity="0.56" stroke-width="1.5" width="84" x="52" y="150"></rect>
+<rect fill="#6ee7b7" height="5" rx="2.5" width="32" x="62" y="162"></rect>
+<rect fill="#0d2329" height="7" rx="3.5" width="60" x="62" y="175"></rect>
+<rect fill="url(#td-cyan)" height="7" rx="3.5" width="46" x="62" y="175"></rect>
+<rect fill="#476e75" height="3.5" rx="1.75" width="22" x="62" y="188"></rect>
+<rect fill="#fbbf24" fill-opacity="0.85" height="3.5" rx="1.75" width="14" x="89" y="188"></rect>
+<g class="td-badge-2">
+<circle cx="122" cy="162" fill="url(#td-cyan)" r="10.5" stroke="#061417" stroke-width="2"></circle>
+<path d="M117.5,162.3 L120.7,165.5 L126.8,158.9" fill="none" stroke="#042f2e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</g>
+</g>
+<g>
+<rect fill="url(#td-card)" height="52" rx="10" stroke="#22d3ee" stroke-opacity="0.58" stroke-width="1.5" width="84" x="284" y="48"></rect>
+<circle cx="298" cy="61" fill="#34d399" r="3"></circle>
+<rect fill="#6ee7b7" height="5" rx="2.5" width="28" x="306" y="58.5"></rect>
+<rect fill="#476e75" height="4" rx="2" width="62" x="294" y="72"></rect>
+<rect fill="#22d3ee" fill-opacity="0.72" height="4" rx="2" width="44" x="294" y="81"></rect>
+<rect fill="#34d399" height="4" rx="2" width="14" x="342" y="81"></rect>
+<rect fill="#33545a" height="3" rx="1.5" width="32" x="294" y="89"></rect>
+<g class="td-badge-3">
+<circle cx="354" cy="60" fill="url(#td-cyan)" r="10.5" stroke="#061417" stroke-width="2"></circle>
+<path d="M349.5,60.3 L352.7,63.5 L358.8,56.9" fill="none" stroke="#042f2e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</g>
+</g>
+<g>
+<rect fill="url(#td-card)" height="52" rx="10" stroke="#34d399" stroke-opacity="0.58" stroke-width="1.5" width="84" x="284" y="150"></rect>
+<rect fill="#34d399" height="10" rx="2.5" width="12" x="294" y="162"></rect>
+<rect fill="#22d3ee" height="10" rx="2.5" width="12" x="311" y="162"></rect>
+<rect fill="#34d399" height="10" rx="2.5" width="12" x="328" y="162"></rect>
+<rect fill="#22d3ee" height="10" rx="2.5" width="12" x="294" y="177"></rect>
+<rect fill="#34d399" height="10" rx="2.5" width="12" x="311" y="177"></rect>
+<rect fill="#fbbf24" height="10" rx="2.5" width="12" x="328" y="177"></rect>
+<rect fill="#1b3a40" height="10" rx="2.5" stroke="#34d399" stroke-opacity="0.45" stroke-width="1" width="12" x="345" y="177"></rect>
+<g class="td-badge-4">
+<circle cx="354" cy="162" fill="url(#td-mint)" r="10.5" stroke="#061417" stroke-width="2"></circle>
+<path d="M349.5,162.3 L352.7,165.5 L358.8,158.9" fill="none" stroke="#052e16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</g>
+</g>
+<g>
+<polygon fill="#041013" opacity="0.65" points="210,66 263,96 263,154 210,184 157,154 157,96"></polygon>
+<polygon fill="url(#td-hub)" points="210,70 259,98 259,152 210,180 161,152 161,98" stroke="#6ee7b7" stroke-linejoin="round" stroke-width="2.2"></polygon>
+<polygon fill="none" points="210,77 253,102 253,148 210,173 167,148 167,102" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1"></polygon>
+<g clip-path="url(#td-hub-clip)">
+<rect class="td-scan" fill="url(#td-sheen)" height="110" width="68" x="176" y="70"></rect>
+</g>
+<circle cx="210" cy="125" fill="#081a1e" r="32" stroke="#1d444a" stroke-width="6"></circle>
+<circle cx="210" cy="125" fill="none" r="32" stroke="#34d399" stroke-dasharray="126 76" stroke-linecap="round" stroke-width="6" transform="rotate(-90 210 125)"></circle>
+<circle cx="210" cy="125" fill="none" r="32" stroke="#22d3ee" stroke-dasharray="38 164" stroke-linecap="round" stroke-width="6" transform="rotate(142 210 125)"></circle>
+<circle cx="210" cy="125" fill="none" r="32" stroke="#fbbf24" stroke-dasharray="16 186" stroke-linecap="round" stroke-width="6" transform="rotate(218 210 125)"></circle>
+<circle cx="210" cy="125" fill="url(#td-mint)" r="20"></circle>
+<path d="M200.5,125.6 L207.2,132.4 L220.4,117.8" fill="none" stroke="#052e16" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.4"></path>
+</g>
+</svg></div></div></div></section><section class="band" id="part2"><div class="container"><div class="meter"><span>02 / Design brief</span><i></i></div><h2>Can a passing test leave gaps?</h2><div class="dual"><p>Reviewing a fictional medical cold-storage monitor fails when test pass badges float loose from the code they inspect. A passing run can skip critical error-handling lines, leaving reviewers unable to trace a safety question from requirement to function, test identifier, and explicit covered line counts in one place.</p><div class="insight"><small>Design choice</small><p>Test Coverage Dashboard connects questions, conditions, functions, and tests via shared tags and inline identifier links, opening every row into an addressable detail view.</p></div></div></div></section><section class="band" id="part3"><div class="container"><div class="meter"><span>03 / Interface study</span><i></i></div><h2>Three views of Test Coverage Dashboard</h2><p>Browser recreation · Sample data</p><div class="stills"><figure><a aria-label="Enlarge sample 1" href="../assets/states/testing-dashboard-0.png"><div class="caps">● ● ●</div><img alt="Test Coverage Dashboard demo state 1" loading="lazy" src="../assets/states/testing-dashboard-0.png"/></a><figcaption>01 / Questions</figcaption></figure><figure><a aria-label="Enlarge sample 2" href="../assets/states/testing-dashboard-1.png"><div class="caps">● ● ●</div><img alt="Test Coverage Dashboard demo state 2" loading="lazy" src="../assets/states/testing-dashboard-1.png"/></a><figcaption>02 / Review tag</figcaption></figure><figure><a aria-label="Enlarge sample 3" href="../assets/states/testing-dashboard-2.png"><div class="caps">● ● ●</div><img alt="Test Coverage Dashboard demo state 3" loading="lazy" src="../assets/states/testing-dashboard-2.png"/></a><figcaption>03 / Source coverage</figcaption></figure></div></div></section><section class="band" id="sandbox"><div class="container"><div class="meter"><span>04 / Interactive demo</span><i></i></div><h2>Try it yourself</h2><p class="guide">Open Q-01 and follow the two clickable identifiers. The sample passes with one line still unexercised. Open Q-03 to see a failing run, then add a review note.</p><div class="module"><h2>Test Coverage Dashboard</h2>
+<div class="mac-shell"><div class="mac-toolbar"><span aria-hidden="true" class="traffic-lights"><i></i><i></i><i></i></span><span>Test Coverage Dashboard</span><span>Synthetic workspace</span></div><div class="mac-display" data-desk="testing"></div></div></div></div></section><section class="band" id="part5"><div class="container"><div class="meter"><span>05 / Architecture</span><i></i></div><h2>Follow the flow</h2><div class="rail"><button aria-pressed="true" data-flow="0" data-value="Question Q-01"><small>01</small>Question Q-01</button><button aria-pressed="false" data-flow="1" data-value="Duplicate timestamps"><small>02</small>Duplicate timestamps</button><button aria-pressed="false" data-flow="2" data-value="14 of 15 lines"><small>03</small>14 of 15 lines</button><button aria-pressed="false" data-flow="3" data-value="93% coverage"><small>04</small>93% coverage</button></div><div aria-live="polite" class="detailbox"></div></div></section><section class="band" id="part6"><div class="container"><div class="meter"><span>06 / Implementation</span><i></i></div><h2>Inside Test Coverage Dashboard</h2><div class="steps"><article><small>01</small><h3>Intent Tag Mapping</h3><p>Each cold-storage monitor question states the exact behavior under review. Shared tags bind that question to test conditions, source functions, and verification cases so reviewers navigate directly across views from a single requirement anchor.</p></article><article><small>02</small><h3>Evidence links</h3><p>Each question links to two identifiers. One names the source function under review. The other names the test that exercises it. Select either link for a contextual explanation and the run or coverage figures.</p></article><article><small>03</small><h3>Addressable Review Views</h3><p>Selecting any table row opens a dedicated addressable detail view holding linked checks and context. Reviewers can filter rows by state and record local review notes inside the sample workspace during collaborative triage sessions.</p></article><article><small>04</small><h3>Explicit Coverage Math</h3><p>Dashboard percentages compute directly from explicit covered and coverable line counts displayed alongside run status. Keeping numerator and denominator visible exposes small sample effects and prevents raw pass rates from masking uncovered branches in monitored functions.</p></article></div></div></section><section class="band" id="part7"><div class="container"><div class="meter"><span>07 / Test scenario</span><i></i></div><h2>Passing Run Uncovered Branches</h2><div class="dual"><p>A fictional cold-storage monitor check can show a passing run status and still record low covered over coverable line counts for its alarm path. Test by opening the addressable row detail view, reading inline links, and checking numerator and denominator separately.</p><div class="insight"><small>What to watch</small><p>Open Q-01 and follow the two clickable identifiers. The sample passes with one line still unexercised. Open Q-03 to see a failing run, then add a review note.</p></div></div></div></section><section class="band" id="part8"><div class="container"><div class="meter"><span>08 / Further reading</span><i></i></div><h2>Related work</h2><div class="follow"><a href="analytical-lab.html"><div aria-hidden="true" class="plate"><svg aria-label="Analytical Lab 3D volumetric cutaway render" class="al-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="48%" id="al-bg" r="74%">
+<stop offset="0%" stop-color="#172c58"></stop>
+<stop offset="56%" stop-color="#0b152c"></stop>
+<stop offset="100%" stop-color="#050914"></stop>
+</radialgradient>
+<radialgradient cx="34%" cy="30%" id="al-shell" r="70%">
+<stop offset="0%" stop-color="#60a5fa" stop-opacity="0.92"></stop>
+<stop offset="38%" stop-color="#1d4ed8" stop-opacity="0.86"></stop>
+<stop offset="78%" stop-color="#1e1b4b" stop-opacity="0.94"></stop>
+<stop offset="100%" stop-color="#0f172a"></stop>
+</radialgradient>
+<radialgradient cx="0%" cy="100%" id="al-cut-glow" r="100%">
+<stop offset="0%" stop-color="#fef08a"></stop>
+<stop offset="28%" stop-color="#f59e0b"></stop>
+<stop offset="54%" stop-color="#fb7185"></stop>
+<stop offset="76%" stop-color="#8b5cf6"></stop>
+<stop offset="100%" stop-color="#22d3ee"></stop>
+</radialgradient>
+<lineargradient id="al-dose-bar" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#fef08a"></stop>
+<stop offset="24%" stop-color="#f59e0b"></stop>
+<stop offset="48%" stop-color="#f43f5e"></stop>
+<stop offset="72%" stop-color="#8b5cf6"></stop>
+<stop offset="100%" stop-color="#22d3ee"></stop>
+</lineargradient>
+<lineargradient id="al-plane" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"></stop>
+<stop offset="100%" stop-color="#22d3ee" stop-opacity="0.04"></stop>
+</lineargradient>
+<pattern height="18" id="al-dots" patternunits="userSpaceOnUse" width="18">
+<circle cx="9" cy="9" fill="#60a5fa" fill-opacity="0.16" r="0.85"></circle>
+</pattern>
+<clippath id="al-cut-left">
+<path d="M210,124 L210,64 A60,60 0 0,0 158,154 Z"></path>
+</clippath>
+<clippath id="al-cut-right">
+<path d="M210,124 L210,64 A60,60 0 0,1 262,154 Z"></path>
+</clippath>
+<clippath id="al-sphere-clip">
+<circle cx="210" cy="124" r="60"></circle>
+</clippath>
+<style>
+      .al-scan-plane { animation: al-sweep 6.4s ease-in-out infinite; }
+      .al-core-pulse { transform-box: fill-box; transform-origin: center; animation: al-core 3.4s ease-in-out infinite; }
+      .al-vox-a { animation: al-bob 4.2s ease-in-out infinite; }
+      .al-vox-b { animation: al-bob 4.2s ease-in-out -1.4s infinite; }
+      .al-vox-c { animation: al-bob 4.2s ease-in-out -2.8s infinite; }
+      @keyframes al-sweep { 0%, 100% { transform: translateY(-22px); opacity: 0.72; } 50% { transform: translateY(20px); opacity: 0.35; } }
+      @keyframes al-core { 0%, 100% { transform: scale(1); opacity: 0.96; } 50% { transform: scale(1.12); opacity: 0.75; } }
+      @keyframes al-bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      html[data-motion="paused"] .al-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .al-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#al-bg)" height="250" width="420"></rect>
+<rect fill="url(#al-dots)" height="250" width="420"></rect>
+<g>
+<polygon fill="#0f2347" fill-opacity="0.38" points="210,36 296,79 210,122 124,79"></polygon>
+<polygon fill="#0a1936" fill-opacity="0.5" points="124,79 210,36 210,126 124,169"></polygon>
+<polygon fill="#132952" fill-opacity="0.42" points="210,36 296,79 296,169 210,126"></polygon>
+<polygon fill="#0b1d3d" fill-opacity="0.72" points="124,169 210,126 296,169 210,212"></polygon>
+<g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="0.9">
+<line x1="145.5" x2="231.5" y1="158.2" y2="201.2"></line>
+<line x1="167" x2="253" y1="147.5" y2="190.5"></line>
+<line x1="188.5" x2="274.5" y1="136.7" y2="179.7"></line>
+<line x1="145.5" x2="231.5" y1="179.7" y2="136.7"></line>
+<line x1="167" x2="253" y1="190.5" y2="147.5"></line>
+<line x1="188.5" x2="274.5" y1="201.2" y2="158.2"></line>
+</g>
+<g fill="none" stroke="#60a5fa" stroke-opacity="0.42" stroke-width="1.2">
+<polyline points="124,169 124,79 210,36 296,79 296,169"></polyline>
+<line stroke-dasharray="3 4" stroke-opacity="0.3" x1="210" x2="210" y1="36" y2="126"></line>
+<polygon points="124,169 210,126 296,169 210,212" stroke-opacity="0.5"></polygon>
+</g>
+</g>
+<g class="al-scan-plane">
+<polygon fill="url(#al-plane)" points="124,124 210,81 296,124 210,167" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1"></polygon>
+</g>
+<g>
+<circle cx="210" cy="124" fill="url(#al-shell)" r="60" stroke="#60a5fa" stroke-opacity="0.8" stroke-width="1.6"></circle>
+<g clip-path="url(#al-sphere-clip)" fill="none" stroke="#93c5fd" stroke-opacity="0.22" stroke-width="1">
+<ellipse cx="210" cy="100" rx="55" ry="18"></ellipse>
+<ellipse cx="210" cy="148" rx="55" ry="18"></ellipse>
+<ellipse cx="210" cy="124" rx="28" ry="60"></ellipse>
+</g>
+<g>
+<path d="M210,124 L210,64 A60,60 0 0,1 262,154 Z" fill="#0f172a"></path>
+<g clip-path="url(#al-cut-right)">
+<circle cx="210" cy="124" fill="#22d3ee" r="59"></circle>
+<circle cx="210" cy="124" fill="#3b82f6" r="49"></circle>
+<circle cx="210" cy="124" fill="#8b5cf6" r="39"></circle>
+<circle cx="210" cy="124" fill="#f43f5e" r="29"></circle>
+<circle cx="210" cy="124" fill="#f59e0b" r="19"></circle>
+<circle cx="210" cy="124" fill="#fef08a" r="10"></circle>
+</g>
+<path d="M210,124 L210,64 A60,60 0 0,0 158,154 Z" fill="#091326" opacity="0.22"></path>
+<g clip-path="url(#al-cut-left)">
+<circle cx="210" cy="124" fill="#0ea5e9" fill-opacity="0.92" r="59"></circle>
+<circle cx="210" cy="124" fill="#6366f1" fill-opacity="0.94" r="49"></circle>
+<circle cx="210" cy="124" fill="#c026d3" fill-opacity="0.94" r="39"></circle>
+<circle cx="210" cy="124" fill="#fb7185" r="29"></circle>
+<circle cx="210" cy="124" fill="#fbbf24" r="19"></circle>
+<circle cx="210" cy="124" fill="#fef9c3" r="10"></circle>
+</g>
+<path d="M210,124 L158,154 A60,60 0 0,0 262,154 Z" fill="#0b1830" opacity="0.3"></path>
+<path d="M210,124 L158,154 L210,180 L262,154 Z" fill="#172554" fill-opacity="0.88" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="1"></path>
+<path d="M210,124 L173,145 L210,164 L247,145 Z" fill="#8b5cf6" fill-opacity="0.85"></path>
+<path d="M210,124 L186,138 L210,151 L234,138 Z" fill="#f43f5e" fill-opacity="0.92"></path>
+<path d="M210,124 L198,131 L210,138 L222,131 Z" fill="#fbbf24"></path>
+<circle class="al-core-pulse" cx="210" cy="124" fill="none" r="13" stroke="#fef9c3" stroke-opacity="0.75" stroke-width="1.3"></circle>
+<path d="M210,64 L210,124 L158,154 M210,124 L262,154" fill="none" stroke="#e0f2fe" stroke-linejoin="round" stroke-width="1.6"></path>
+<path d="M210,64 A60,60 0 0,0 158,154 M210,64 A60,60 0 0,1 262,154" fill="none" stroke="#bae6fd" stroke-opacity="0.7" stroke-width="1.5"></path>
+</g>
+</g>
+<g stroke="#e0f2fe" stroke-opacity="0.75" stroke-width="0.9">
+<g class="al-vox-a">
+<polygon fill="#38bdf8" points="104,104 114,99 124,104 114,109"></polygon>
+<polygon fill="#0284c7" points="104,104 114,109 114,119 104,114"></polygon>
+<polygon fill="#0369a1" points="124,104 114,109 114,119 124,114"></polygon>
+</g>
+<g class="al-vox-b">
+<polygon fill="#fb7185" points="300,92 310,87 320,92 310,97"></polygon>
+<polygon fill="#e11d48" points="300,92 310,97 310,107 300,102"></polygon>
+<polygon fill="#be123c" points="320,92 310,97 310,107 320,102"></polygon>
+</g>
+<g class="al-vox-c">
+<polygon fill="#fef08a" points="292,188 300,184 308,188 300,192"></polygon>
+<polygon fill="#f59e0b" points="292,188 300,192 300,200 292,196"></polygon>
+<polygon fill="#b45309" points="308,188 300,192 300,200 308,196"></polygon>
+</g>
+</g>
+<g>
+<line stroke="#67e8f9" stroke-opacity="0.7" stroke-width="1.2" x1="124" x2="124" y1="169" y2="79"></line>
+<polyline fill="none" points="124,169 210,212 296,169" stroke="#67e8f9" stroke-opacity="0.65" stroke-width="1.2"></polyline>
+</g>
+<g>
+<rect fill="#0b152c" height="112" rx="6" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1" width="12" x="348" y="68"></rect>
+<rect fill="url(#al-dose-bar)" height="108" rx="4" width="8" x="350" y="70"></rect>
+<g stroke="#93c5fd" stroke-opacity="0.7" stroke-width="1.1">
+<line x1="364" x2="371" y1="74" y2="74"></line>
+<line x1="364" x2="369" y1="100" y2="100"></line>
+<line x1="364" x2="371" y1="124" y2="124"></line>
+<line x1="364" x2="369" y1="148" y2="148"></line>
+<line x1="364" x2="371" y1="174" y2="174"></line>
+</g>
+</g>
+<g>
+<rect fill="#0a1630" fill-opacity="0.9" height="44" rx="7" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="1" width="60" x="44" y="158"></rect>
+<polyline fill="none" points="52,166 52,194 96,194" stroke="#93c5fd" stroke-opacity="0.5" stroke-width="1"></polyline>
+<path d="M52,170 C64,170 68,174 75,184 C81,192 86,193 95,193" fill="none" stroke="#22d3ee" stroke-linecap="round" stroke-width="1.8"></path>
+<path d="M52,168 C68,168 74,172 80,180 C86,188 90,192 95,192" fill="none" stroke="#fb7185" stroke-dasharray="2 2.5" stroke-linecap="round" stroke-width="1.5"></path>
+</g>
+</svg></div><span>Analytical Lab ↗</span></a><a href="locklab-engine.html"><div aria-hidden="true" class="plate"><svg aria-label="LockLab Engine kinetic processing cross-section" class="le-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="50%" id="le-bg" r="74%">
+<stop offset="0%" stop-color="#1f2536"></stop>
+<stop offset="56%" stop-color="#0f121b"></stop>
+<stop offset="100%" stop-color="#07080d"></stop>
+</radialgradient>
+<lineargradient id="le-shell" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#2c3347"></stop>
+<stop offset="48%" stop-color="#191e2b"></stop>
+<stop offset="100%" stop-color="#10131c"></stop>
+</lineargradient>
+<lineargradient id="le-gear-a" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#fdba74"></stop>
+<stop offset="55%" stop-color="#ea580c"></stop>
+<stop offset="100%" stop-color="#9a3412"></stop>
+</lineargradient>
+<lineargradient id="le-gear-b" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#93c5fd"></stop>
+<stop offset="55%" stop-color="#3b82f6"></stop>
+<stop offset="100%" stop-color="#1e3a8a"></stop>
+</lineargradient>
+<lineargradient id="le-prism" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#fef08a"></stop>
+<stop offset="50%" stop-color="#fb923c"></stop>
+<stop offset="100%" stop-color="#f43f5e"></stop>
+</lineargradient>
+<pattern height="12" id="le-hatch" patterntransform="rotate(45)" patternunits="userSpaceOnUse" width="12">
+<line stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1" x1="0" x2="0" y1="0" y2="12"></line>
+</pattern>
+<style>
+      .le-gear-cw { transform-box: fill-box; transform-origin: center; animation: le-rot-cw 6s linear infinite; }
+      .le-gear-ccw { transform-box: fill-box; transform-origin: center; animation: le-rot-ccw 4.8s linear infinite; }
+      .le-in-1 { animation: le-flow-in 2.4s linear infinite; }
+      .le-in-2 { animation: le-flow-in 2.4s linear -0.8s infinite; }
+      .le-in-3 { animation: le-flow-in 2.4s linear -1.6s infinite; }
+      .le-out-1 { animation: le-flow-out 2.2s linear infinite; }
+      .le-out-2 { animation: le-flow-out 2.2s linear -1.1s infinite; }
+      .le-core { transform-box: fill-box; transform-origin: center; animation: le-pulse 2.6s ease-in-out infinite; }
+      @keyframes le-rot-cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes le-rot-ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes le-flow-in { 0% { transform: translateX(-28px); opacity: 0; } 25%, 78% { opacity: 1; } 100% { transform: translateX(48px); opacity: 0; } }
+      @keyframes le-flow-out { 0% { transform: translateX(-18px); opacity: 0; } 20%, 82% { opacity: 1; } 100% { transform: translateX(58px); opacity: 0; } }
+      @keyframes le-pulse { 0%, 100% { transform: scale(1); opacity: 0.95; } 50% { transform: scale(1.12); opacity: 0.72; } }
+      html[data-motion="paused"] .le-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .le-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#le-bg)" height="250" width="420"></rect>
+<rect fill="url(#le-hatch)" height="250" width="420"></rect>
+<g>
+<rect fill="#171c28" height="16" rx="5" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.2" width="90" x="24" y="70"></rect>
+<rect fill="#171c28" height="16" rx="5" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.2" width="90" x="24" y="117"></rect>
+<rect fill="#171c28" height="16" rx="5" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.2" width="90" x="24" y="164"></rect>
+<rect class="le-in-1" fill="#60a5fa" height="7" rx="2.5" width="18" x="52" y="74.5"></rect>
+<rect class="le-in-2" fill="#fb923c" height="7" rx="2.5" width="20" x="46" y="121.5"></rect>
+<rect class="le-in-3" fill="#22d3ee" height="7" rx="2.5" width="16" x="54" y="168.5"></rect>
+<rect fill="#334155" height="26" rx="2" stroke="#94a3b8" stroke-opacity="0.5" stroke-width="1" width="10" x="103" y="65"></rect>
+<rect fill="#334155" height="26" rx="2" stroke="#94a3b8" stroke-opacity="0.5" stroke-width="1" width="10" x="103" y="112"></rect>
+<rect fill="#334155" height="26" rx="2" stroke="#94a3b8" stroke-opacity="0.5" stroke-width="1" width="10" x="103" y="159"></rect>
+</g>
+<g>
+<rect fill="#171c28" height="18" rx="5" stroke="#facc15" stroke-opacity="0.55" stroke-width="1.2" width="90" x="306" y="96"></rect>
+<rect fill="#171c28" height="18" rx="5" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.2" width="90" x="306" y="136"></rect>
+<rect class="le-out-1" fill="#facc15" height="7" rx="3" width="22" x="322" y="101.5"></rect>
+<rect class="le-out-2" fill="#34d399" height="7" rx="3" width="22" x="326" y="141.5"></rect>
+<rect fill="#334155" height="28" rx="2" stroke="#94a3b8" stroke-opacity="0.5" stroke-width="1" width="10" x="305" y="91"></rect>
+<rect fill="#334155" height="28" rx="2" stroke="#94a3b8" stroke-opacity="0.5" stroke-width="1" width="10" x="305" y="131"></rect>
+</g>
+<g>
+<polygon fill="#1f2536" points="146,198 164,198 156,216 138,216" stroke="#475569" stroke-width="1.2"></polygon>
+<polygon fill="#1f2536" points="256,198 274,198 282,216 264,216" stroke="#475569" stroke-width="1.2"></polygon>
+<rect fill="#334155" height="6" rx="3" width="192" x="114" y="216"></rect>
+</g>
+<g>
+<rect fill="#334155" height="10" rx="2" width="14" x="136" y="42"></rect>
+<rect fill="#334155" height="10" rx="2" width="14" x="156" y="42"></rect>
+<rect fill="#334155" height="10" rx="2" width="14" x="176" y="42"></rect>
+<rect fill="#334155" height="10" rx="2" width="14" x="196" y="42"></rect>
+<polygon fill="url(#le-shell)" points="126,50 294,50 308,64 308,186 294,200 126,200 112,186 112,64" stroke="#64748b" stroke-linejoin="round" stroke-width="1.8"></polygon>
+<polygon fill="#0b0e15" points="132,62 288,62 296,70 296,180 288,188 132,188 124,180 124,70" stroke="#1e293b" stroke-width="1.4"></polygon>
+<circle cx="128" cy="59" fill="#475569" r="3" stroke="#94a3b8" stroke-width="0.8"></circle>
+<circle cx="128" cy="191" fill="#475569" r="3" stroke="#94a3b8" stroke-width="0.8"></circle>
+<circle cx="292" cy="191" fill="#475569" r="3" stroke="#94a3b8" stroke-width="0.8"></circle>
+<g transform="translate(168 106)">
+<g class="le-gear-cw">
+<path d="M-5,-36 L5,-36 L7,-28 L12,-26 L18,-31 L25,-24 L20,-18 L24,-13 L32,-12 L34,-3 L26,1 L26,7 L32,12 L27,20 L19,18 L15,23 L17,31 L8,34 L4,27 L-2,27 L-6,35 L-15,32 L-13,24 L-18,19 L-26,21 L-31,13 L-25,7 L-26,1 L-34,-2 L-32,-12 L-24,-13 L-20,-18 L-25,-24 L-18,-31 L-11,-26 L-6,-28 Z" fill="url(#le-gear-a)" stroke="#fed7aa" stroke-opacity="0.7" stroke-width="1"></path>
+<circle fill="#181c28" r="19" stroke="#fb923c" stroke-width="1.4"></circle>
+<circle fill="#ea580c" r="9" stroke="#fef08a" stroke-width="1.2"></circle>
+<circle fill="#0b0e15" r="3.5"></circle>
+<circle cx="0" cy="-14" fill="#fdba74" r="2"></circle>
+<circle cx="14" cy="0" fill="#fdba74" r="2"></circle>
+<circle cx="0" cy="14" fill="#fdba74" r="2"></circle>
+<circle cx="-14" cy="0" fill="#fdba74" r="2"></circle>
+</g>
+</g>
+<g transform="translate(198 153)">
+<g class="le-gear-ccw">
+<path d="M-4.5,-26 L4.5,-26 L6,-19 L11,-17 L16,-22 L22,-16 L17,-11 L19,-6 L26,-4.5 L26,4.5 L19,6 L17,11 L22,16 L16,22 L11,17 L6,19 L4.5,26 L-4.5,26 L-6,19 L-11,17 L-16,22 L-22,16 L-17,11 L-19,6 L-26,4.5 L-26,-4.5 L-19,-6 L-17,-11 L-22,-16 L-16,-22 L-11,-17 L-6,-19 Z" fill="url(#le-gear-b)" stroke="#bfdbfe" stroke-opacity="0.7" stroke-width="1"></path>
+<circle fill="#141926" r="12" stroke="#60a5fa" stroke-width="1.3"></circle>
+<circle fill="#60a5fa" r="5"></circle>
+<circle fill="#0b0e15" r="2"></circle>
+</g>
+</g>
+<g fill="none" stroke="#fb923c" stroke-opacity="0.35" stroke-width="1.1">
+<line x1="204" x2="232" y1="106" y2="125"></line>
+<line x1="224" x2="232" y1="153" y2="125"></line>
+<line stroke="#facc15" stroke-opacity="0.7" stroke-width="1.6" x1="276" x2="296" y1="125" y2="105"></line>
+<line stroke="#34d399" stroke-opacity="0.7" stroke-width="1.6" x1="276" x2="296" y1="125" y2="145"></line>
+</g>
+<polygon fill="#161b29" points="228,84 282,98 282,152 228,166" stroke="#94a3b8" stroke-opacity="0.45" stroke-width="1.2"></polygon>
+<g transform="translate(256 125)">
+<polygon class="le-core" fill="url(#le-prism)" points="0,-24 20,0 0,24 -20,0" stroke="#fef9c3" stroke-width="1.4"></polygon>
+<polygon fill="#fef9c3" fill-opacity="0.88" points="0,-12 10,0 0,12 -10,0"></polygon>
+</g>
+<g transform="translate(284 74)">
+<circle fill="#0b0e15" r="12" stroke="#94a3b8" stroke-width="1.6"></circle>
+<path d="M-7,4 A8,8 0 1,1 7,4" fill="none" stroke="#34d399" stroke-linecap="round" stroke-width="2"></path>
+<path d="M3,-6 A8,8 0 0,1 7,4" fill="none" stroke="#fb923c" stroke-linecap="round" stroke-width="2"></path>
+<line stroke="#facc15" stroke-linecap="round" stroke-width="1.6" x1="0" x2="5" y1="0" y2="-4"></line>
+<circle fill="#e2e8f0" r="2"></circle>
+</g>
+</g>
+</svg></div><span>LockLab Engine ↗</span></a></div></div></section></main><footer class="site-footer"><div class="container footer-inner"><strong>Logan Tucker</strong><a href="../index.html#projects">All projects</a></div></footer><script src="../assets/app.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script><script defer="" src="../assets/edition.js"></script><script defer="" src="../assets/lab.js"></script></body></html>

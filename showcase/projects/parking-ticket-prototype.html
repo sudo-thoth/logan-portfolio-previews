@@ -1,216 +1,225 @@
 <!DOCTYPE html>
-<html lang="en" data-motion="running">
+
+<html data-motion="running" lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Parking-Ticket Prototype — Logan Tucker Portfolio</title>
-  <meta name="description" content="Case study for the public GitHub Classroom parking-ticket prototype (ugly-build-with-bootstrap-group-14) covering mobile navigation, end-to-end flow auditing, anchor-link fixes, Bootstrap standardization, and AI-assisted debugging and validation.">
-  <link rel="stylesheet" href="../assets/styles.css">
-<link rel="stylesheet" href="../assets/viewer.css"><link rel="stylesheet" href="../assets/showcase.css"></head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
-            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
-          </svg>
-        </span>
-        <span>Logan Tucker</span>
-      </a>
-      <nav aria-label="Primary">
-        <ul class="nav-links" id="primary-nav">
-          <li><a href="../index.html">Overview</a></li>
-          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
-          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
-          <li><a href="../index.html#workflow">AI Workflow</a></li>
-        </ul>
-      </nav>
-      <div class="header-actions">
-        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
-          <span class="motion-dot" aria-hidden="true"></span>
-          <span class="motion-label">Pause previews</span>
-        </button>
-        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <section class="project-hero">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="../index.html">Portfolio</a>
-          <span aria-hidden="true">/</span>
-          <a href="../index.html#projects">Projects</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Parking-Ticket Prototype</span>
-        </nav>
-
-        <div class="project-hero-grid">
-          <div>
-            <span class="badge badge-violet">GitHub Classroom · Public Repo</span>
-            <h1>Parking-Ticket Prototype</h1>
-            <p class="hero-lead" style="margin-bottom:1.1rem;">
-              A public GitHub Classroom web prototype built with Bootstrap. Logan helped define mobile navigation and audited the login, dashboard, ticket search, details, and payment flow—fixing anchor links and standardizing Bootstrap components, with AI assistance to debug and validate the flow.
-            </p>
-            <div class="fact-strip">
-              <span class="tag">Mobile navigation</span>
-              <span class="tag">5-stage flow audit</span>
-              <span class="tag">Anchor link fixes</span>
-              <span class="tag">Bootstrap standardization</span>
-            </div>
-            <div class="repo-link-row">
-              <a class="btn btn-primary btn-sm" href="https://github.com/sudo-thoth/ugly-build-with-bootstrap-group-14" target="_blank" rel="noopener noreferrer">
-                View Public Repository
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="preview-stage preview-stage-lg">
-            <span class="preview-label">Synthetic preview</span>
-            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic preview depicting the 5-stage parking-ticket flow: Login, Dashboard, Ticket Search, Details, and Payment">
-              <defs>
-                <linearGradient id="pk-bg" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#0f1029"/>
-                  <stop offset="100%" stop-color="#070d1c"/>
-                </linearGradient>
-              </defs>
-              <rect width="480" height="258" fill="url(#pk-bg)"/>
-              <!-- Top mobile nav frame -->
-              <rect x="28" y="34" width="424" height="32" rx="10" fill="rgba(129,140,248,0.14)" stroke="rgba(129,140,248,0.45)"/>
-              <rect x="44" y="46" width="52" height="8" rx="4" fill="#c7d2fe"/>
-              <rect x="332" y="45" width="26" height="10" rx="5" fill="#818cf8"/>
-              <rect x="366" y="45" width="26" height="10" rx="5" fill="rgba(148,163,184,0.35)"/>
-              <rect x="400" y="45" width="36" height="10" rx="5" fill="rgba(52,211,153,0.4)"/>
-              <!-- Dashed flow connector -->
-              <line x1="72" y1="138" x2="408" y2="138" stroke="#818cf8" stroke-width="2.4" stroke-dasharray="6 6" class="anim-dash"/>
-              <!-- 5 Flow Nodes -->
-              <g font-family="ui-monospace, monospace" font-weight="700" font-size="9" text-anchor="middle">
-                <rect x="34" y="112" width="76" height="52" rx="12" fill="#0d1729" stroke="#22d3ee" stroke-width="2"/>
-                <text x="72" y="136" fill="#a5f3fc">LOGIN</text>
-                <text x="72" y="150" fill="#8fa2c9" font-size="8">01</text>
-
-                <rect x="120" y="112" width="76" height="52" rx="12" fill="#0d1729" stroke="#a855f7" stroke-width="2"/>
-                <text x="158" y="136" fill="#e9d5ff">DASH</text>
-                <text x="158" y="150" fill="#8fa2c9" font-size="8">02</text>
-
-                <rect x="206" y="112" width="76" height="52" rx="12" fill="#0d1729" stroke="#fbbf24" stroke-width="2"/>
-                <text x="244" y="136" fill="#fde68a">SEARCH</text>
-                <text x="244" y="150" fill="#8fa2c9" font-size="8">03</text>
-
-                <rect x="292" y="112" width="76" height="52" rx="12" fill="#0d1729" stroke="#60a5fa" stroke-width="2"/>
-                <text x="330" y="136" fill="#bfdbfe">DETAILS</text>
-                <text x="330" y="150" fill="#8fa2c9" font-size="8">04</text>
-
-                <rect x="378" y="112" width="72" height="52" rx="12" fill="#0d1729" stroke="#34d399" stroke-width="2"/>
-                <text x="414" y="136" fill="#a7f3d0">PAY</text>
-                <text x="414" y="150" fill="#8fa2c9" font-size="8">05</text>
-              </g>
-              <circle cx="244" cy="138" r="18" fill="none" stroke="#818cf8" stroke-width="1.6" class="anim-pulse-ring"/>
-              <!-- Bottom validation bar -->
-              <rect x="64" y="192" width="352" height="30" rx="10" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.38)"/>
-              <text x="240" y="211" fill="#a7f3d0" font-size="10" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">ANCHOR LINKS FIXED · BOOTSTRAP STANDARDIZED</text>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" style="padding-top:1rem;" aria-labelledby="pk-demo-heading">
-      <div class="container">
-        <div class="mac-toolbar inline-toolbar"><span class="traffic-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Interactive workspace</span></div><div class="lab-shell" data-parking-demo>
-          <div class="lab-toolbar">
-            <div>
-              <h2 id="pk-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Interactive Flow-Audit Walkthrough</h2>
-              <p class="roi-sub" style="margin:0;">Select any stage of the audited parking-ticket user flow to review what was standardized and checked.</p>
-            </div>
-            <div style="display:flex;gap:0.55rem;align-items:center;flex-wrap:wrap;">
-              <button type="button" class="btn-reset" data-pk-reset>Reset audit state</button>
-              <span class="badge badge-cyan" data-pk-badge aria-live="polite">Auth Entry Audited</span>
-            </div>
-          </div>
-
-          <div class="stepper-row stepper-row-5" role="group" aria-label="Select parking-ticket prototype flow stage">
-            <button type="button" class="step-btn" data-pk-step="0" aria-pressed="true"><span>STEP 01</span><strong>Login</strong></button>
-            <button type="button" class="step-btn" data-pk-step="1" aria-pressed="false"><span>STEP 02</span><strong>Dashboard</strong></button>
-            <button type="button" class="step-btn" data-pk-step="2" aria-pressed="false"><span>STEP 03</span><strong>Ticket Search</strong></button>
-            <button type="button" class="step-btn" data-pk-step="3" aria-pressed="false"><span>STEP 04</span><strong>Details</strong></button>
-            <button type="button" class="step-btn" data-pk-step="4" aria-pressed="false"><span>STEP 05</span><strong>Payment</strong></button>
-          </div>
-
-          <div class="sim-stage">
-            <h3 style="margin:0 0 0.8rem;" data-pk-title aria-live="polite">Stage 1: Login</h3>
-            <ul class="check-list" data-pk-list aria-live="polite"></ul>
-            <div style="margin-top:0.9rem;">
-              <label class="field-label" for="pk-note-in">Local Audit Note</label>
-              <textarea id="pk-note-in" class="field-textarea" placeholder="Add a local review note for this prototype flow..." data-pk-note></textarea>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" style="padding-top:1rem;">
-      <div class="container">
-        <div class="info-grid">
-          <div class="panel-card">
-            <h3>Verified Contribution</h3>
-            <ul>
-              <li>Helped define mobile navigation across the Bootstrap prototype.</li>
-              <li>Audited the full flow: login, dashboard, ticket search, details, and payment.</li>
-              <li>Fixed anchor links and standardized Bootstrap components for consistency.</li>
-            </ul>
-          </div>
-          <div class="panel-card">
-            <h3>AI-Assisted Engineering Fit</h3>
-            <ul>
-              <li>Used AI assistance to help debug broken flow transitions and validate the end-to-end path.</li>
-              <li>Reviewed generated changes directly against actual navigation links and component classes.</li>
-              <li>Public source repository: <a href="https://github.com/sudo-thoth/ugly-build-with-bootstrap-group-14" target="_blank" rel="noopener noreferrer">ugly-build-with-bootstrap-group-14</a>.</li>
-            </ul>
-          </div>
-        </div>
-
-        <nav class="project-nav-footer" aria-label="Project navigation">
-          <a class="btn btn-secondary btn-sm" href="dvh-dashboard.html">← Synthetic DVH Explorer</a>
-          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
-          <a class="btn btn-primary btn-sm" href="patriot-gutter-solutions.html">Patriot Gutter Solutions →</a>
-        </nav>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Logan Tucker</strong>
-        <p class="footer-note">Static portfolio · Synthetic preview diagram; public GitHub Classroom source linked above.</p>
-      </div>
-      <ul class="footer-links">
-        <li><a href="../index.html">Overview</a></li>
-        <li><a href="locklab.html">LockLab</a></li>
-        <li><a href="thoth-ios.html">THOTH iOS</a></li>
-        <li><a href="paqmap.html">PaqMap</a></li>
-        <li><a href="bugbite.html">BugBite</a></li>
-        <li><a href="locklab-discord.html">LockLab Discord bot</a></li>
-        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
-      </ul>
-    </div>
-  </footer>
-
-  <script src="../assets/app.js"></script>
-  <script src="../assets/project-demos.js"></script>
-<script src="../assets/viewer.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script></body>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Parking-Ticket Prototype · Logan Tucker</title>
+<meta content="Public Bootstrap prototype where Logan helped define mobile navigation and audited the login, dashboard, ticket search, details, and payment flow—fixing anchor links and standardizing Bootstrap components, with AI helping debug and validate the flow." name="description"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<link href="../assets/viewer.css" rel="stylesheet"/><link href="../assets/showcase.css" rel="stylesheet"/><link href="../assets/edition.css" rel="stylesheet"/></head>
+<body data-case="parking-ticket-prototype" style="--tint:#99adff">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Logan Tucker portfolio home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">
+<svg fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<circle cx="19" cy="6" fill="#c084fc" r="2.2"></circle>
+<circle cx="5" cy="17" fill="#34d399" r="2.2"></circle>
+</svg>
+</span>
+<span>Logan Tucker</span>
+</a>
+<nav aria-label="Primary">
+<ul class="nav-links" id="primary-nav">
+<li><a href="../index.html">Overview</a></li>
+<li><a aria-current="page" href="../index.html#projects">Projects</a></li>
+<li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+<li><a href="../index.html#workflow">AI Workflow</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button aria-label="Pause looping synthetic previews" aria-pressed="false" class="motion-toggle" data-motion-toggle="" type="button">
+<span aria-hidden="true" class="motion-dot"></span>
+<span class="motion-label">Pause previews</span>
+</button>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu" class="menu-toggle" data-menu-toggle="" type="button">
+<svg aria-hidden="true" fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main id="main-content"><section class="opener"><div class="container"><a class="back" href="../index.html#projects">← Selected work</a><div class="opening"><div><small>01 / GitHub Classroom · Public Repo</small><h1>Parking-Ticket Prototype</h1><p>Public Bootstrap prototype where Logan helped define mobile navigation and audited the login, dashboard, ticket search, details, and payment flow—fixing anchor links and standardizing Bootstrap components, with AI helping debug and validate the flow.</p><div class="jump"><a href="#sandbox">Try the demo ↓</a><a class="outlink" href="https://github.com/sudo-thoth/ugly-build-with-bootstrap-group-14">View source ↗</a></div></div><div aria-hidden="true" class="plate"><svg aria-label="Animated synthetic preview of the 5-stage parking-ticket flow across mobile nav, login, dashboard, ticket search, details, and payment" class="preview-svg" role="img" viewbox="0 0 420 210">
+<defs>
+<lineargradient id="pk-card-bg" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0%" stop-color="#10112a"></stop>
+<stop offset="100%" stop-color="#070c1b"></stop>
+</lineargradient>
+</defs>
+<rect fill="url(#pk-card-bg)" height="210" width="420"></rect>
+<rect fill="rgba(129,140,248,0.14)" height="26" rx="8" stroke="rgba(129,140,248,0.42)" width="368" x="26" y="40"></rect>
+<rect fill="#c7d2fe" height="8" rx="4" width="46" x="40" y="49"></rect>
+<rect fill="#818cf8" height="8" rx="4" width="24" x="302" y="49"></rect>
+<rect fill="rgba(148,163,184,0.38)" height="8" rx="4" width="24" x="332" y="49"></rect>
+<rect fill="rgba(52,211,153,0.45)" height="8" rx="4" width="20" x="362" y="49"></rect>
+<line class="anim-dash" stroke="#818cf8" stroke-dasharray="6 6" stroke-width="2.2" x1="60" x2="360" y1="118" y2="118"></line>
+<g font-family="ui-monospace, monospace" font-size="8.2" font-weight="700" text-anchor="middle">
+<rect fill="#0d1729" height="44" rx="10" stroke="#22d3ee" stroke-width="1.8" width="66" x="26" y="96"></rect>
+<text fill="#a5f3fc" x="59" y="121">LOGIN</text>
+<rect fill="#0d1729" height="44" rx="10" stroke="#a855f7" stroke-width="1.8" width="66" x="102" y="96"></rect>
+<text fill="#e9d5ff" x="135" y="121">DASH</text>
+<rect fill="#0d1729" height="44" rx="10" stroke="#fbbf24" stroke-width="1.8" width="66" x="178" y="96"></rect>
+<text fill="#fde68a" x="211" y="121">SEARCH</text>
+<rect fill="#0d1729" height="44" rx="10" stroke="#60a5fa" stroke-width="1.8" width="66" x="254" y="96"></rect>
+<text fill="#bfdbfe" x="287" y="121">DETAILS</text>
+<rect fill="#0d1729" height="44" rx="10" stroke="#34d399" stroke-width="1.8" width="64" x="330" y="96"></rect>
+<text fill="#a7f3d0" x="362" y="121">PAY</text>
+</g>
+<circle class="anim-pulse-ring" cx="211" cy="118" fill="none" r="16" stroke="#818cf8" stroke-width="1.5"></circle>
+<rect fill="rgba(52,211,153,0.12)" height="24" rx="9" stroke="rgba(52,211,153,0.38)" width="304" x="58" y="160"></rect>
+<text fill="#a7f3d0" font-family="ui-monospace, monospace" font-size="8.6" font-weight="700" text-anchor="middle" x="210" y="175">MOBILE NAV · ANCHOR FIXES · BOOTSTRAP UI</text>
+</svg></div></div></div></section><section class="band" id="part2"><div class="container"><div class="meter"><span>02 / Design brief</span><i></i></div><h2>Can a visitor finish on a phone?</h2><div class="dual"><p>Multi-page classroom prototypes break silently when separate contributors assemble screens with mismatched navigation markup. Inside the group Bootstrap parking-ticket repo, broken anchor links and inconsistent component classes interrupted the path across login, dashboard, ticket search, details, and payment. On narrow mobile viewports, mismatched navigation wrappers made moving between stages unpredictable.</p><div class="insight"><small>Design choice</small><p>Logan helped define consistent mobile navigation, audited every link across the five-stage flow, and standardized Bootstrap components in place.</p></div></div></div></section><section class="band" id="part3"><div class="container"><div class="meter"><span>03 / Interface study</span><i></i></div><h2>Three views of Parking-Ticket Prototype</h2><p>Browser recreation · Sample data</p><div class="stills"><figure><a aria-label="Enlarge sample 1" href="../assets/states/parking-ticket-prototype-0.png"><div class="caps">● ● ●</div><img alt="Parking-Ticket Prototype demo state 1" loading="lazy" src="../assets/states/parking-ticket-prototype-0.png"/></a><figcaption>01 / Login</figcaption></figure><figure><a aria-label="Enlarge sample 2" href="../assets/states/parking-ticket-prototype-1.png"><div class="caps">● ● ●</div><img alt="Parking-Ticket Prototype demo state 2" loading="lazy" src="../assets/states/parking-ticket-prototype-1.png"/></a><figcaption>02 / Dashboard</figcaption></figure><figure><a aria-label="Enlarge sample 3" href="../assets/states/parking-ticket-prototype-2.png"><div class="caps">● ● ●</div><img alt="Parking-Ticket Prototype demo state 3" loading="lazy" src="../assets/states/parking-ticket-prototype-2.png"/></a><figcaption>03 / Ticket search</figcaption></figure></div></div></section><section class="band" id="sandbox"><div class="container"><div class="meter"><span>04 / Interactive demo</span><i></i></div><h2>Try it yourself</h2><p class="guide">Walk through the five stages in order. Check that each page has a clear entry point, return path and next action. This is a team project, with my contribution focused on navigation and flow review.</p><div class="module">
+<div class="mac-toolbar inline-toolbar"><span aria-hidden="true" class="traffic-lights"><i></i><i></i><i></i></span><span>Interactive workspace</span></div><div class="lab-shell" data-parking-demo="">
+<div class="lab-toolbar">
+<div>
+<h2 id="pk-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Interactive Flow-Audit Walkthrough</h2>
+<p class="roi-sub" style="margin:0;">Select any stage of the audited parking-ticket user flow to review what was standardized and checked.</p>
+</div>
+<div style="display:flex;gap:0.55rem;align-items:center;flex-wrap:wrap;">
+<button class="btn-reset" data-pk-reset="" type="button">Reset audit state</button>
+<span aria-live="polite" class="badge badge-cyan" data-pk-badge="">Auth Entry Audited</span>
+</div>
+</div>
+<div aria-label="Select parking-ticket prototype flow stage" class="stepper-row stepper-row-5" role="group">
+<button aria-pressed="true" class="step-btn" data-pk-step="0" type="button"><span>STEP 01</span><strong>Login</strong></button>
+<button aria-pressed="false" class="step-btn" data-pk-step="1" type="button"><span>STEP 02</span><strong>Dashboard</strong></button>
+<button aria-pressed="false" class="step-btn" data-pk-step="2" type="button"><span>STEP 03</span><strong>Ticket Search</strong></button>
+<button aria-pressed="false" class="step-btn" data-pk-step="3" type="button"><span>STEP 04</span><strong>Details</strong></button>
+<button aria-pressed="false" class="step-btn" data-pk-step="4" type="button"><span>STEP 05</span><strong>Payment</strong></button>
+</div>
+<div class="sim-stage">
+<h3 aria-live="polite" data-pk-title="" style="margin:0 0 0.8rem;">Stage 1: Login</h3>
+<ul aria-live="polite" class="check-list" data-pk-list=""></ul>
+<div style="margin-top:0.9rem;">
+<label class="field-label" for="pk-note-in">Local Audit Note</label>
+<textarea class="field-textarea" data-pk-note="" id="pk-note-in" placeholder="Add a local review note for this prototype flow..."></textarea>
+</div>
+</div>
+</div>
+</div></div></section><section class="band" id="part5"><div class="container"><div class="meter"><span>05 / Architecture</span><i></i></div><h2>Follow the flow</h2><div class="rail"><button aria-pressed="true" data-flow="0" data-value="Login"><small>01</small>Login</button><button aria-pressed="false" data-flow="1" data-value="Dashboard"><small>02</small>Dashboard</button><button aria-pressed="false" data-flow="2" data-value="Ticket search"><small>03</small>Ticket search</button><button aria-pressed="false" data-flow="3" data-value="Details and payment"><small>04</small>Details and payment</button></div><div aria-live="polite" class="detailbox"></div></div></section><section class="band" id="part6"><div class="container"><div class="meter"><span>06 / Implementation</span><i></i></div><h2>Inside Parking-Ticket Prototype</h2><div class="steps"><article><small>01</small><h3>Mobile Nav Definition</h3><p>Shared mobile navigation was defined across the Bootstrap prototype so narrow viewports expose consistent stage entry controls. Aligning collapse structure and links keeps Login, Dashboard, Ticket Search, Details, and Payment reachable across screen widths.</p></article><article><small>02</small><h3>Five-Stage Flow Audit</h3><p>Each transition from Login through Dashboard, Ticket Search, Details, and Payment received a manual link-by-link audit. Tracing real href targets across every page caught dead or misrouted anchor links that previously stalled multi-step navigation midway.</p></article><article><small>03</small><h3>Component Standardization</h3><p>Ad hoc markup across contributor pages was brought onto standard Bootstrap component classes. Unifying buttons, navigation items, and form containers reduces styling drift from Login through Payment and keeps the public GitHub Classroom codebase uniform.</p></article><article><small>04</small><h3>AI-Assisted Diff Review</h3><p>AI assistance helped debug broken flow transitions and validate the full end-to-end path. Every generated edit underwent direct manual review against actual navigation anchor links and Bootstrap component classes inside the public group repository before acceptance.</p></article></div></div></section><section class="band" id="part7"><div class="container"><div class="meter"><span>07 / Test scenario</span><i></i></div><h2>Misrouted Anchor Link Transitions</h2><div class="dual"><p>A Ticket Search button or Dashboard card pointing at a stale anchor stops a visitor short of Details and Payment. Test by clicking sequentially from Login through Payment on desktop and mobile widths, checking every rendered anchor target against actual destination markup.</p><div class="insight"><small>What to watch</small><p>Walk through the five stages in order. Check that each page has a clear entry point, return path and next action. This is a team project, with my contribution focused on navigation and flow review.</p></div></div></div></section><section class="band" id="part8"><div class="container"><div class="meter"><span>08 / Further reading</span><i></i></div><h2>Related work</h2><div class="follow"><a href="sundara.html"><div aria-hidden="true" class="plate"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="46%" id="sundara-bg" r="74%">
+<stop offset="0%" stop-color="#3a2330"></stop>
+<stop offset="56%" stop-color="#1a121f"></stop>
+<stop offset="100%" stop-color="#0b0810"></stop>
+</radialgradient>
+<lineargradient id="sundara-sky" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#5c2d42"></stop>
+<stop offset="55%" stop-color="#c45c4c"></stop>
+<stop offset="100%" stop-color="#f2b866"></stop>
+</lineargradient>
+<radialgradient cx="50%" cy="72%" id="sundara-sun" r="60%">
+<stop offset="0%" stop-color="#fff4c4"></stop>
+<stop offset="52%" stop-color="#ffd06b"></stop>
+<stop offset="100%" stop-color="#e38636"></stop>
+</radialgradient>
+<lineargradient id="sundara-gold" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#ffe7b3"></stop>
+<stop offset="50%" stop-color="#d4963f"></stop>
+<stop offset="100%" stop-color="#87541c"></stop>
+</lineargradient>
+<lineargradient id="sundara-env-body" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#fbf4e6"></stop>
+<stop offset="100%" stop-color="#dfd0b6"></stop>
+</lineargradient>
+<lineargradient id="sundara-env-flap" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#f6ebd6"></stop>
+<stop offset="100%" stop-color="#d4be9a"></stop>
+</lineargradient>
+<clippath id="sundara-arch-clip">
+<path d="M122 152 L122 104 A88 88 0 0 1 298 104 L298 152 Z"></path>
+</clippath>
+<filter height="150%" id="sundara-shadow" width="150%" x="-25%" y="-25%">
+<fedropshadow dx="0" dy="10" flood-color="#09050b" flood-opacity="0.68" stddeviation="9"></fedropshadow>
+</filter>
+</defs>
+<rect fill="url(#sundara-bg)" height="250" width="420"></rect>
+<g fill="none" stroke="#e0ad60" stroke-opacity="0.22" stroke-width="0.9">
+<rect height="226" rx="2" width="396" x="12" y="12"></rect>
+<rect height="216" rx="1" stroke-opacity="0.1" width="386" x="17" y="17"></rect>
+<rect fill="#d9a14e" fill-opacity="0.55" height="6" stroke="none" width="6" x="10" y="10"></rect>
+<rect fill="#d9a14e" fill-opacity="0.55" height="6" stroke="none" width="6" x="404" y="10"></rect>
+<rect fill="#d9a14e" fill-opacity="0.55" height="6" stroke="none" width="6" x="10" y="234"></rect>
+<rect fill="#d9a14e" fill-opacity="0.55" height="6" stroke="none" width="6" x="404" y="234"></rect>
+</g>
+<g clip-path="url(#sundara-arch-clip)">
+<rect fill="url(#sundara-sky)" height="142" width="184" x="118" y="12"></rect>
+<g stroke="#fff1c4" stroke-opacity="0.34" stroke-width="1.3">
+<line x1="210" x2="112" y1="152" y2="94"></line>
+<line x1="210" x2="132" y1="152" y2="56"></line>
+<line x1="210" x2="168" y1="152" y2="26"></line>
+<line x1="210" x2="210" y1="152" y2="14"></line>
+<line x1="210" x2="252" y1="152" y2="26"></line>
+<line x1="210" x2="288" y1="152" y2="56"></line>
+<line x1="210" x2="308" y1="152" y2="94"></line>
+</g>
+<circle cx="210" cy="152" fill="#f7c46a" fill-opacity="0.35" r="66"></circle>
+<circle cx="210" cy="152" fill="url(#sundara-sun)" r="50"></circle>
+<circle cx="210" cy="152" fill="none" r="34" stroke="#fff7dc" stroke-opacity="0.65" stroke-width="1"></circle>
+</g>
+<path d="M122 152 L122 104 A88 88 0 0 1 298 104 L298 152" fill="none" stroke="url(#sundara-gold)" stroke-width="2.6"></path>
+<path d="M114 152 L114 104 A96 96 0 0 1 306 104 L306 152" fill="none" stroke="#d9a14e" stroke-opacity="0.38" stroke-width="1"></path>
+<g stroke="#d9a14e" stroke-opacity="0.35" stroke-width="1">
+<line x1="48" x2="372" y1="152" y2="152"></line>
+<line stroke-opacity="0.22" x1="66" x2="354" y1="164" y2="164"></line>
+<line stroke-opacity="0.16" x1="88" x2="332" y1="176" y2="176"></line>
+</g>
+<g filter="url(#sundara-shadow)">
+<rect fill="url(#sundara-env-body)" height="92" rx="5" stroke="url(#sundara-gold)" stroke-width="1.3" width="152" x="134" y="124"></rect>
+<polygon fill="#eadcc4" points="134,216 210,164 286,216"></polygon>
+<polygon fill="#e5d5ba" fill-opacity="0.55" points="134,124 210,170 134,216"></polygon>
+<polygon fill="#ccb795" fill-opacity="0.45" points="286,124 210,170 286,216"></polygon>
+<path d="M134 216 L210 164 L286 216" fill="none" stroke="#bda276" stroke-width="0.9"></path>
+<polygon fill="#6b4620" fill-opacity="0.16" points="134,124 286,124 210,178"></polygon>
+<polygon fill="url(#sundara-env-flap)" points="134,124 286,124 210,172" stroke="#c79e5e" stroke-width="1"></polygon>
+<rect fill="none" height="78" rx="2" stroke="#c99a4a" stroke-opacity="0.32" stroke-width="0.8" width="136" x="142" y="131"></rect>
+</g>
+<g class="kinetic">
+<circle cx="210" cy="170" fill="url(#sundara-gold)" r="18" stroke="#fff0cc" stroke-width="1.3"></circle>
+<circle cx="210" cy="170" fill="#a86320" fill-opacity="0.45" r="13.5" stroke="#fde8b8" stroke-width="0.8"></circle>
+<path d="M210 159 L212.2 166.8 L220 166.8 L213.8 171.2 L216 179 L210 174.2 L204 179 L206.2 171.2 L200 166.8 L207.8 166.8 Z" fill="#fff5d6"></path>
+<path d="M104 108 L106 114 L112 116 L106 118 L104 124 L102 118 L96 116 L102 114 Z" fill="#ffe29c"></path>
+<path d="M316 96 L317.8 101.2 L323 103 L317.8 104.8 L316 110 L314.2 104.8 L309 103 L314.2 101.2 Z" fill="#ffe29c"></path>
+<circle cx="210" cy="24" fill="#ffe9b3" r="2.6"></circle>
+</g>
+</svg></div><span>Sundara ↗</span></a><a href="pax-construction.html"><div aria-hidden="true" class="plate"><svg aria-label="Animated synthetic architectural elevation preview for PAX Construction" class="preview-svg" role="img" viewbox="0 0 420 210">
+<defs>
+<clippath id="home-pax-clip"><rect height="210" width="420" x="0" y="0"></rect></clippath>
+</defs>
+<g clip-path="url(#home-pax-clip)">
+<rect fill="#130d06" height="210" width="420"></rect>
+<g stroke="rgba(251,146,60,0.12)" stroke-width="1">
+<path d="M0 42h420M0 84h420M0 126h420M0 168h420M70 0v210M140 0v210M210 0v210M280 0v210M350 0v210"></path>
+</g>
+<rect class="anim-rise" fill="rgba(251,146,60,0.22)" height="68" rx="4" stroke="#fb923c" stroke-width="1.8" width="76" x="52" y="102"></rect>
+<rect class="anim-rise" fill="rgba(251,191,36,0.2)" height="98" rx="4" stroke="#fbbf24" stroke-width="1.8" style="animation-delay:0.5s" width="112" x="144" y="72"></rect>
+<rect class="anim-rise" fill="rgba(34,211,238,0.16)" height="82" rx="4" stroke="#22d3ee" stroke-width="1.8" style="animation-delay:1s" width="96" x="272" y="88"></rect>
+<line stroke="#f8fafc" stroke-width="2" x1="34" x2="386" y1="170" y2="170"></line>
+<text fill="#fed7aa" font-family="ui-monospace, monospace" font-size="8.6" font-weight="700" text-anchor="middle" x="210" y="191">BOOTSTRAP CONCEPT · ORIGINAL LOCAL IMAGERY</text>
+</g>
+</svg></div><span>PAX Construction ↗</span></a></div></div></section></main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<div>
+<strong>Logan Tucker</strong>
+<p class="footer-note">Static portfolio · Synthetic preview diagram; public GitHub Classroom source linked above.</p>
+</div>
+<ul class="footer-links">
+<li><a href="../index.html">Overview</a></li>
+<li><a href="locklab.html">LockLab</a></li>
+<li><a href="thoth-ios.html">THOTH iOS</a></li>
+<li><a href="paqmap.html">PaqMap</a></li>
+<li><a href="bugbite.html">BugBite</a></li>
+<li><a href="locklab-discord.html">LockLab Discord bot</a></li>
+<li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+</ul>
+</div>
+</footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/project-demos.js"></script>
+<script src="../assets/viewer.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script><script defer="" src="../assets/edition.js"></script><script defer="" src="../assets/lab.js"></script></body>
 </html>

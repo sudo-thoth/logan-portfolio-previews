@@ -1,168 +1,314 @@
 <!DOCTYPE html>
-<html lang="en" data-motion="running">
+
+<html data-motion="running" lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Synthetic DVH Explorer — Logan Tucker Portfolio</title>
-  <meta name="description" content="A wholly synthetic scientific dashboard case study featuring an interactive cumulative dose-volume histogram (DVH) with labeled Gy units and region comparison.">
-  <link rel="stylesheet" href="../assets/styles.css">
-<link rel="stylesheet" href="../assets/viewer.css"><link rel="stylesheet" href="../assets/showcase.css"></head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
-            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
-          </svg>
-        </span>
-        <span>Logan Tucker</span>
-      </a>
-      <nav aria-label="Primary">
-        <ul class="nav-links" id="primary-nav">
-          <li><a href="../index.html">Overview</a></li>
-          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
-          <li><a href="#interactive-dvh">DVH Demo</a></li>
-          <li><a href="../index.html#workflow">AI Workflow</a></li>
-        </ul>
-      </nav>
-      <div class="header-actions">
-        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
-          <span class="motion-dot" aria-hidden="true"></span>
-          <span class="motion-label">Pause previews</span>
-        </button>
-        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <section class="project-hero">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="../index.html">Portfolio</a>
-          <span aria-hidden="true">/</span>
-          <a href="../index.html#projects">Projects</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Synthetic DVH Explorer</span>
-        </nav>
-
-        <div class="project-hero-grid">
-          <div>
-            <span class="badge badge-violet">Scientific Dashboard Case Study</span>
-            <h1>Synthetic DVH Explorer</h1>
-            <p class="hero-lead" style="margin-bottom:1.1rem;">
-              A wholly synthetic dose-volume histogram dashboard built to explore cumulative dose-volume curves, scrub exact dose levels in <strong>Gy</strong>, and compare regions side by side with zero third-party libraries.
-            </p>
-            <div class="fact-strip">
-              <span class="tag">Cumulative DVH</span>
-              <span class="tag">Labeled dose units (Gy)</span>
-              <span class="tag">Region comparison</span>
-              <span class="tag">Wholly synthetic</span>
-            </div>
-          </div>
-
-          <div class="preview-stage preview-stage-lg">
-            <span class="preview-label">Synthetic preview</span>
-            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic preview of cumulative dose-volume histogram curves with sweeping Gy cursor clipped to plot bounds">
-              <defs>
-                <clipPath id="page-dvh-clip">
-                  <rect x="50" y="42" width="388" height="168"/>
-                </clipPath>
-              </defs>
-              <rect width="480" height="258" fill="#120826"/>
-              <rect x="50" y="42" width="388" height="168" fill="#070c1a" stroke="rgba(148,163,184,0.24)"/>
-              <path d="M50 84h388M50 126h388M50 168h388M147 42v168M244 42v168M341 42v168" stroke="rgba(148,163,184,0.12)" stroke-dasharray="4 5"/>
-              <g clip-path="url(#page-dvh-clip)">
-                <path d="M50 50 L292 53 Q328 56 344 128 T378 206 L438 206" fill="none" stroke="#22d3ee" stroke-width="3.2"/>
-                <path d="M50 50 Q158 58 208 124 T336 200 L438 206" fill="none" stroke="#a855f7" stroke-width="3"/>
-                <path d="M50 50 Q112 64 148 144 T258 204 L438 206" fill="none" stroke="#34d399" stroke-width="2.8"/>
-                <path d="M50 50 Q94 74 124 158 T222 205 L438 206" fill="none" stroke="#fbbf24" stroke-width="2.4"/>
-                <g class="anim-dvh-cursor">
-                  <line x1="120" y1="42" x2="120" y2="210" stroke="#f4f7ff" stroke-width="1.6" opacity="0.85"/>
-                  <circle cx="120" cy="51" r="4.5" fill="#22d3ee"/>
-                  <circle cx="120" cy="63" r="4.5" fill="#a855f7"/>
-                  <circle cx="120" cy="87" r="4.5" fill="#34d399"/>
-                </g>
-              </g>
-              <text x="244" y="232" fill="#c0cde6" font-size="11" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">DOSE (Gy) VS CUMULATIVE VOLUME (%)</text>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="interactive-dvh" style="padding-top:1rem;" aria-labelledby="dvh-page-heading">
-      <div class="container">
-        <div class="section-header" style="margin-bottom:1.3rem;">
-          <div>
-            <h2 class="section-title" id="dvh-page-heading" style="margin-top:0;">Interactive Cumulative DVH Workbench</h2>
-            <p class="section-subtitle">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Synthetic DVH Explorer · Logan Tucker</title>
+<meta content="A wholly synthetic dose-volume histogram case study for exploring cumulative dose-volume curves and comparing regions with labeled Gy units." name="description"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<link href="../assets/viewer.css" rel="stylesheet"/><link href="../assets/showcase.css" rel="stylesheet"/><link href="../assets/edition.css" rel="stylesheet"/></head>
+<body data-case="dvh-dashboard" style="--tint:#bd9dff">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Logan Tucker portfolio home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">
+<svg fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<circle cx="19" cy="6" fill="#c084fc" r="2.2"></circle>
+<circle cx="5" cy="17" fill="#34d399" r="2.2"></circle>
+</svg>
+</span>
+<span>Logan Tucker</span>
+</a>
+<nav aria-label="Primary">
+<ul class="nav-links" id="primary-nav">
+<li><a href="../index.html">Overview</a></li>
+<li><a aria-current="page" href="../index.html#projects">Projects</a></li>
+<li><a href="#interactive-dvh">DVH Demo</a></li>
+<li><a href="../index.html#workflow">AI Workflow</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button aria-label="Pause looping synthetic previews" aria-pressed="false" class="motion-toggle" data-motion-toggle="" type="button">
+<span aria-hidden="true" class="motion-dot"></span>
+<span class="motion-label">Pause previews</span>
+</button>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu" class="menu-toggle" data-menu-toggle="" type="button">
+<svg aria-hidden="true" fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main id="main-content"><section class="opener"><div class="container"><a class="back" href="../index.html#projects">← Selected work</a><div class="opening"><div><small>01 / Scientific Dashboard · Demo</small><h1>Synthetic DVH Explorer</h1><p>A wholly synthetic dose-volume histogram case study for exploring cumulative dose-volume curves and comparing regions with labeled Gy units.</p><div class="jump"><a href="#sandbox">Try the demo ↓</a></div></div><div aria-hidden="true" class="plate"><svg aria-label="Animated synthetic cumulative dose-volume histogram curves clipped to plot bounds" class="preview-svg" role="img" viewbox="0 0 320 200">
+<defs>
+<lineargradient id="dvh-bg" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0%" stop-color="#140928"></stop>
+<stop offset="100%" stop-color="#07111e"></stop>
+</lineargradient>
+<clippath id="home-dvh-clip">
+<rect height="122" width="260" x="34" y="42"></rect>
+</clippath>
+</defs>
+<rect fill="url(#dvh-bg)" height="200" width="320"></rect>
+<rect fill="#070c1a" height="122" stroke="rgba(148,163,184,0.22)" width="260" x="34" y="42"></rect>
+<!-- Gridlines -->
+<path d="M34 82h260M34 122h260M99 42v122M164 42v122M229 42v122" stroke="rgba(148,163,184,0.12)" stroke-dasharray="3 4"></path>
+<!-- Clipped curves & sweeping cursor -->
+<g clip-path="url(#home-dvh-clip)">
+<path d="M34 48 L194 50 Q218 52 228 106 T252 162 L294 162" fill="none" stroke="#22d3ee" stroke-width="2.8"></path>
+<path d="M34 48 Q106 54 138 104 T224 156 L294 162" fill="none" stroke="#a855f7" stroke-width="2.6"></path>
+<path d="M34 48 Q74 58 98 118 T170 160 L294 162" fill="none" stroke="#34d399" stroke-width="2.4"></path>
+<g class="anim-dvh-cursor">
+<line opacity="0.82" stroke="#f8fafc" stroke-width="1.5" x1="68" x2="68" y1="42" y2="164"></line>
+<circle cx="68" cy="49" fill="#22d3ee" r="3.8"></circle>
+<circle cx="68" cy="56" fill="#a855f7" r="3.8"></circle>
+<circle cx="68" cy="70" fill="#34d399" r="3.8"></circle>
+</g>
+</g>
+<text fill="#c0cde6" font-family="ui-monospace, monospace" font-size="9" font-weight="700" text-anchor="middle" x="164" y="182">CUMULATIVE DOSE (Gy) VS VOLUME (%)</text>
+</svg></div></div></div></section><section class="band" id="part2"><div class="container"><div class="meter"><span>02 / Design brief</span><i></i></div><h2>What does one point on a DVH mean?</h2><div class="dual"><p>Dose-volume readouts lose trust when a tooltip, comparator, and summary table read from separate snapshots or omit units. Clinical labels inside a synthetic prototype add confusion too. This dashboard keeps Gy and percent volume explicit everywhere and names curves Target PTV, Region A, Region B, and Region C.</p><div class="insight"><small>Design choice</small><p>Every curve is generated by analytical sigmoid functions in plain JavaScript with zero charting libraries, external stylesheets, or remote assets. One plotted synthetic array feeds the SVG plot, region comparator, and dosimetric metrics, keeping interaction fast, portable, and self-contained offline.</p></div></div></div></section><section class="band" id="part3"><div class="container"><div class="meter"><span>03 / Interface study</span><i></i></div><h2>Three views of Synthetic DVH Explorer</h2><p>Browser recreation · Sample data</p><div class="stills"><figure><a aria-label="Enlarge sample 1" href="../assets/states/dvh-dashboard-0.png"><div class="caps">● ● ●</div><img alt="Synthetic DVH Explorer demo state 1" loading="lazy" src="../assets/states/dvh-dashboard-0.png"/></a><figcaption>01 / Tight gradient</figcaption></figure><figure><a aria-label="Enlarge sample 2" href="../assets/states/dvh-dashboard-1.png"><div class="caps">● ● ●</div><img alt="Synthetic DVH Explorer demo state 2" loading="lazy" src="../assets/states/dvh-dashboard-1.png"/></a><figcaption>02 / Broader field</figcaption></figure><figure><a aria-label="Enlarge sample 3" href="../assets/states/dvh-dashboard-2.png"><div class="caps">● ● ●</div><img alt="Synthetic DVH Explorer demo state 3" loading="lazy" src="../assets/states/dvh-dashboard-2.png"/></a><figcaption>03 / Plan comparison</figcaption></figure></div></div></section><section class="band" id="sandbox"><div class="container"><div class="meter"><span>04 / Interactive demo</span><i></i></div><h2>Try it yourself</h2><p class="guide">Pick a dose on the horizontal axis. Read the fraction of each region receiving at least that dose, then compare plans with the same threshold and region.</p><div class="module" id="interactive-dvh">
+<div class="section-header" style="margin-bottom:1.3rem;">
+<div>
+<h2 class="section-title" id="dvh-page-heading" style="margin-top:0;">Interactive Cumulative DVH Workbench</h2>
+<p class="section-subtitle">
               All values in the chart, region comparator, and dosimetric table (<code>D95</code>, <code>D50</code>, <code>D5</code>, <code>Dmax</code>, <code>V20Gy</code>, <code>V40Gy</code>, <code>V60Gy</code>) are computed live from the plotted synthetic arrays.
             </p>
-          </div>
-        </div>
-
-        <div class="mac-toolbar inline-toolbar"><span class="traffic-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Interactive workspace</span></div><div class="lab-shell" data-dvh-app="page"></div>
-      </div>
-    </section>
-
-    <section class="section" style="padding-top:1rem;">
-      <div class="container">
-        <div class="info-grid">
-          <div class="panel-card">
-            <h3>Interaction Design Choices</h3>
-            <ul>
-              <li>Explicit unit labeling on every axis, badge, and computed metric (<code>Gy</code> and <code>%</code> volume).</li>
-              <li>Dual control path: direct pointer scrubbing on the SVG plot plus a keyboard-accessible range slider.</li>
-              <li>Live monotonic curve interpolation ensures the tooltip, comparator, and table always agree.</li>
-            </ul>
-          </div>
-          <div class="panel-card">
-            <h3>Synthetic Data Discipline</h3>
-            <ul>
-              <li>Curves are generated via clean analytical sigmoid functions in JavaScript.</li>
-              <li>Generic region names (<code>Target PTV</code>, <code>Region A</code>, <code>Region B</code>, <code>Region C</code>) prevent confusion with clinical datasets.</li>
-              <li>Zero external charting libraries, stylesheets, or remote assets are used.</li>
-            </ul>
-          </div>
-        </div>
-
-        <nav class="project-nav-footer" aria-label="Project navigation">
-          <a class="btn btn-secondary btn-sm" href="locklab-discord.html">← LockLab Discord bot</a>
-          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
-          <a class="btn btn-primary btn-sm" href="parking-ticket-prototype.html">Parking-Ticket Prototype →</a>
-        </nav>
-      </div>
-    </section>
-  <section class="section"><div class="container"><h2>Related work</h2><div class="device-switch"><a class="btn btn-secondary" href="analytical-lab.html">Analytical Lab</a><a class="btn btn-secondary" href="testing-dashboard.html">Test Coverage Dashboard</a></div></div></section></main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Logan Tucker</strong>
-        <p class="footer-note">Static portfolio · Wholly synthetic DVH case study — not clinical or patient data.</p>
-      </div>
-      <ul class="footer-links">
-        <li><a href="../index.html">Overview</a></li>
-        <li><a href="locklab.html">LockLab</a></li>
-        <li><a href="thoth-ios.html">THOTH iOS</a></li>
-        <li><a href="paqmap.html">PaqMap</a></li>
-        <li><a href="bugbite.html">BugBite</a></li>
-        <li><a href="locklab-discord.html">LockLab Discord bot</a></li>
-      </ul>
-    </div>
-  </footer>
-
-  <script src="../assets/app.js"></script>
-  <script src="../assets/dvh-demo.js"></script>
-<script src="../assets/viewer.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script></body>
+</div>
+</div>
+<div class="mac-toolbar inline-toolbar"><span aria-hidden="true" class="traffic-lights"><i></i><i></i><i></i></span><span>Interactive workspace</span></div><div class="lab-shell" data-dvh-app="page"></div>
+</div></div></section><section class="band" id="part5"><div class="container"><div class="meter"><span>05 / Architecture</span><i></i></div><h2>Follow the flow</h2><div class="rail"><button aria-pressed="true" data-flow="0" data-value="Dose threshold"><small>01</small>Dose threshold</button><button aria-pressed="false" data-flow="1" data-value="Volume above dose"><small>02</small>Volume above dose</button><button aria-pressed="false" data-flow="2" data-value="Plan comparison"><small>03</small>Plan comparison</button><button aria-pressed="false" data-flow="3" data-value="Metric definitions"><small>04</small>Metric definitions</button></div><div aria-live="polite" class="detailbox"></div></div></section><section class="band" id="part6"><div class="container"><div class="meter"><span>06 / Implementation</span><i></i></div><h2>Inside Synthetic DVH Explorer</h2><div class="steps"><article><small>01</small><h3>Generate Synthetic Curves</h3><p>Analytical sigmoid functions in JavaScript produce smooth cumulative arrays for Target PTV, Region A, Region B, and Region C. Generic labels clearly signal wholly synthetic math and prevent confusion with real patient or clinical records.</p></article><article><small>02</small><h3>Scrub Dose Inputs</h3><p>A dual control path supports direct pointer scrubbing on the SVG plot alongside a keyboard-accessible range slider. Both controls update the same active dose position in Gy so mouse and keyboard navigation stay completely aligned.</p></article><article><small>03</small><h3>Interpolate Curve Values</h3><p>Live monotonic curve interpolation evaluates cumulative volume percentages at the selected Gy position directly from the plotted arrays. Using one shared interpolation step guarantees smooth readout transitions between array samples for every visible curve.</p></article><article><small>04</small><h3>Inspect the metrics</h3><p>D95 is the dose at 95% of the region volume. V20 is the percentage receiving at least 20 Gy. Here Dmax uses a 0.5% volume cutoff to give the synthetic sigmoid tail a finite endpoint. The table explains each convention.</p></article></div></div></section><section class="band" id="part7"><div class="container"><div class="meter"><span>07 / Test scenario</span><i></i></div><h2>Drifting Tooltip and Table Readouts</h2><div class="dual"><p>Rounding errors or duplicate formulas could make the tooltip show a different V20Gy or V40Gy value than the region comparator and dosimetric table. Scrubbing the SVG plot and keyboard slider across boundary Gy steps checks that all three readouts match exactly.</p><div class="insight"><small>What to watch</small><p>Pick a dose on the horizontal axis. Read the fraction of each region receiving at least that dose, then compare plans with the same threshold and region.</p></div></div></div></section><section class="band" id="part8"><div class="container"><div class="meter"><span>08 / Further reading</span><i></i></div><h2>Related work</h2><div class="follow"><a href="locklab-research.html"><div aria-hidden="true" class="plate"><svg aria-label="LockLab Research forecast and observed curves" class="lr-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="52%" cy="46%" id="lr-bg" r="74%">
+<stop offset="0%" stop-color="#271747"></stop>
+<stop offset="56%" stop-color="#120b24"></stop>
+<stop offset="100%" stop-color="#07040f"></stop>
+</radialgradient>
+<lineargradient id="lr-hist-fill" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"></stop>
+<stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"></stop>
+</lineargradient>
+<lineargradient id="lr-ci-fan" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#a78bfa" stop-opacity="0.38"></stop>
+<stop offset="100%" stop-color="#f472b6" stop-opacity="0.14"></stop>
+</lineargradient>
+<lineargradient id="lr-sweep" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#f472b6" stop-opacity="0"></stop>
+<stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.18"></stop>
+<stop offset="100%" stop-color="#f472b6" stop-opacity="0"></stop>
+</lineargradient>
+<pattern height="14" id="lr-dots" patternunits="userSpaceOnUse" width="14">
+<circle cx="7" cy="7" fill="#c4b5fd" fill-opacity="0.14" r="0.7"></circle>
+</pattern>
+<clippath id="lr-chart-clip">
+<rect height="174" rx="12" width="332" x="44" y="38"></rect>
+</clippath>
+<style>
+      .lr-dash { stroke-dasharray: 7 5; animation: lr-march 2.4s linear infinite; }
+      .lr-scan { animation: lr-move 5.8s ease-in-out infinite; }
+      .lr-pin { transform-box: fill-box; transform-origin: center; animation: lr-pulse 2.8s ease-in-out infinite; }
+      .lr-mk-1 { transform-box: fill-box; transform-origin: center; animation: lr-pop 3.2s ease-in-out infinite; }
+      .lr-mk-2 { transform-box: fill-box; transform-origin: center; animation: lr-pop 3.2s ease-in-out -0.8s infinite; }
+      .lr-mk-3 { transform-box: fill-box; transform-origin: center; animation: lr-pop 3.2s ease-in-out -1.6s infinite; }
+      @keyframes lr-march { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+      @keyframes lr-move { 0%, 100% { transform: translateX(0px); opacity: 0; } 20%, 80% { opacity: 1; } 50% { transform: translateX(132px); } }
+      @keyframes lr-pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.22); opacity: 0.72; } }
+      @keyframes lr-pop { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
+      html[data-motion="paused"] .lr-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .lr-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#lr-bg)" height="250" width="420"></rect>
+<rect fill="url(#lr-dots)" height="250" width="420"></rect>
+<rect fill="#130d26" height="174" rx="14" stroke="#a78bfa" stroke-opacity="0.38" stroke-width="1.5" width="332" x="44" y="38"></rect>
+<g clip-path="url(#lr-chart-clip)">
+<rect fill="#0ea5e9" fill-opacity="0.06" height="174" width="164" x="44" y="38"></rect>
+<rect fill="#f472b6" fill-opacity="0.06" height="174" width="168" x="208" y="38"></rect>
+<rect class="lr-scan" fill="url(#lr-sweep)" height="174" width="36" x="208" y="38"></rect>
+<g stroke="#c4b5fd" stroke-opacity="0.12" stroke-width="1">
+<line x1="44" x2="376" y1="74" y2="74"></line>
+<line x1="44" x2="376" y1="108" y2="108"></line>
+<line x1="44" x2="376" y1="142" y2="142"></line>
+<line x1="44" x2="376" y1="176" y2="176"></line>
+<line x1="100" x2="100" y1="38" y2="212"></line>
+<line x1="154" x2="154" y1="38" y2="212"></line>
+<line x1="246" x2="246" y1="38" y2="212"></line>
+<line x1="284" x2="284" y1="38" y2="212"></line>
+<line x1="322" x2="322" y1="38" y2="212"></line>
+</g>
+<path d="M58,172 C84,160 100,148 122,152 C144,156 158,132 180,126 C192,123 200,124 208,118 L208,186 L58,186 Z" fill="url(#lr-hist-fill)"></path>
+<path d="M58,172 C84,160 100,148 122,152 C144,156 158,132 180,126 C192,123 200,124 208,118" fill="none" stroke="#38bdf8" stroke-linecap="round" stroke-width="2.8"></path>
+<g fill="#0c1328" stroke="#38bdf8" stroke-width="1.8">
+<circle cx="88" cy="158" r="3"></circle>
+<circle cx="122" cy="152" r="3"></circle>
+<circle cx="154" cy="141" r="3"></circle>
+<circle cx="180" cy="126" r="3"></circle>
+</g>
+<path d="M208,118 C242,102 288,80 356,56 L356,144 C290,140 246,130 208,118 Z" fill="url(#lr-ci-fan)"></path>
+<line stroke="#fbbf24" stroke-linecap="round" stroke-width="2" x1="246" x2="246" y1="108" y2="117"></line>
+<line stroke="#fbbf24" stroke-linecap="round" stroke-width="2" x1="284" x2="284" y1="96" y2="111"></line>
+<line stroke="#4ade80" stroke-linecap="round" stroke-width="2" x1="322" x2="322" y1="88" y2="78"></line>
+<path class="lr-dash" d="M208,118 C232,110 256,102 284,96 C312,90 334,84 356,74" fill="none" stroke="#f472b6" stroke-linecap="round" stroke-width="2.8"></path>
+<path d="M208,118 C226,120 236,118 246,117 C262,115 272,113 284,111 C300,104 310,86 322,78" fill="none" stroke="#4ade80" stroke-linecap="round" stroke-width="2.8"></path>
+<g fill="#4ade80" stroke="#0c1328" stroke-width="1.6">
+<rect class="lr-mk-1" height="8" rx="1.5" transform="rotate(45 246 117)" width="8" x="242" y="113"></rect>
+<rect class="lr-mk-2" height="8" rx="1.5" transform="rotate(45 284 111)" width="8" x="280" y="107"></rect>
+<rect class="lr-mk-3" height="8" rx="1.5" transform="rotate(45 322 78)" width="8" x="318" y="74"></rect>
+</g>
+<circle cx="356" cy="74" fill="#130d26" r="5" stroke="#fbbf24" stroke-dasharray="2.5 2" stroke-width="2"></circle>
+<circle cx="356" cy="74" fill="#fbbf24" r="1.8"></circle>
+<g opacity="0.88">
+<rect fill="#38bdf8" fill-opacity="0.5" height="10" rx="1.5" width="8" x="76" y="196"></rect>
+<rect fill="#38bdf8" fill-opacity="0.62" height="14" rx="1.5" width="8" x="106" y="192"></rect>
+<rect fill="#38bdf8" fill-opacity="0.45" height="7" rx="1.5" width="8" x="136" y="199"></rect>
+<rect fill="#38bdf8" fill-opacity="0.7" height="17" rx="1.5" width="8" x="166" y="189"></rect>
+<rect fill="#fbbf24" fill-opacity="0.75" height="10" rx="1.5" width="8" x="242" y="196"></rect>
+<rect fill="#f472b6" fill-opacity="0.85" height="18" rx="1.5" width="8" x="280" y="188"></rect>
+<rect fill="#4ade80" fill-opacity="0.85" height="13" rx="1.5" width="8" x="318" y="193"></rect>
+<rect fill="#a78bfa" fill-opacity="0.5" height="6" rx="1.5" width="8" x="352" y="200"></rect>
+</g>
+<line stroke="#e9d5ff" stroke-dasharray="4 4" stroke-opacity="0.72" stroke-width="1.6" x1="208" x2="208" y1="38" y2="212"></line>
+</g>
+<g>
+<rect fill="#0d081c" height="18" rx="9" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1" width="66" x="58" y="50"></rect>
+<circle cx="70" cy="59" fill="#38bdf8" r="3"></circle>
+<rect fill="#64748b" height="3" rx="1.5" width="12" x="77" y="57.5"></rect>
+<circle cx="96" cy="59" fill="#f472b6" r="3"></circle>
+<circle cx="107" cy="59" fill="#4ade80" r="3"></circle>
+</g>
+<g class="lr-pin">
+<circle cx="208" cy="118" fill="#130d26" r="9.5" stroke="#e9d5ff" stroke-width="1.8"></circle>
+<circle cx="208" cy="118" fill="#fef08a" r="4"></circle>
+</g>
+<polygon fill="#fef08a" points="208,29 216,38 208,47 200,38" stroke="#130d26" stroke-width="1.8"></polygon>
+</svg></div><span>LockLab Research ↗</span></a><a href="voice-lab.html"><div aria-hidden="true" class="plate"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="46%" id="voice-lab-bg" r="74%">
+<stop offset="0%" stop-color="#252834"></stop>
+<stop offset="56%" stop-color="#11131a"></stop>
+<stop offset="100%" stop-color="#07080c"></stop>
+</radialgradient>
+<lineargradient id="voice-lab-metal" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#3a404f"></stop>
+<stop offset="28%" stop-color="#bcc6d6"></stop>
+<stop offset="52%" stop-color="#768194"></stop>
+<stop offset="82%" stop-color="#2c3240"></stop>
+<stop offset="100%" stop-color="#586173"></stop>
+</lineargradient>
+<lineargradient id="voice-lab-brass" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#f7dfa4"></stop>
+<stop offset="50%" stop-color="#c99a52"></stop>
+<stop offset="100%" stop-color="#785420"></stop>
+</lineargradient>
+<pattern height="8" id="voice-lab-mesh" patternunits="userSpaceOnUse" width="8">
+<rect fill="#1e222e" height="8" width="8"></rect>
+<path d="M0 4 L4 0 L8 4 L4 8 Z" fill="none" stroke="#c8ab73" stroke-opacity="0.52" stroke-width="0.9"></path>
+<circle cx="4" cy="4" fill="#0d1016" r="1"></circle>
+</pattern>
+<lineargradient id="voice-lab-glass" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"></stop>
+<stop offset="35%" stop-color="#ffffff" stop-opacity="0"></stop>
+<stop offset="100%" stop-color="#000000" stop-opacity="0.45"></stop>
+</lineargradient>
+<clippath id="voice-lab-grille-clip">
+<rect height="86" rx="30" width="60" x="180" y="50"></rect>
+</clippath>
+<filter height="150%" id="voice-lab-shadow" width="150%" x="-25%" y="-25%">
+<fedropshadow dx="0" dy="10" flood-color="#020306" flood-opacity="0.72" stddeviation="9"></fedropshadow>
+</filter>
+</defs>
+<rect fill="url(#voice-lab-bg)" height="250" width="420"></rect>
+<g fill="none" stroke="#d9b77a" stroke-opacity="0.16" stroke-width="0.8">
+<rect height="226" rx="2" width="396" x="12" y="12"></rect>
+<path d="M12 28 H28 M28 12 V28 M392 12 V28 M408 28 H392 M12 222 H28 M28 238 V222 M392 238 V222 M408 222 H392" stroke-opacity="0.32"></path>
+</g>
+<line stroke="#d9b77a" stroke-dasharray="3 5" stroke-opacity="0.08" stroke-width="0.8" x1="210" x2="210" y1="22" y2="228"></line>
+<g filter="url(#voice-lab-shadow)">
+<rect fill="#0d1017" height="154" rx="6" stroke="#475166" stroke-width="1.2" width="44" x="56" y="48"></rect>
+<rect fill="#0d1017" height="154" rx="6" stroke="#475166" stroke-width="1.2" width="44" x="320" y="48"></rect>
+<g>
+<rect fill="#2cc98d" height="8" rx="1.5" width="28" x="64" y="186"></rect>
+<rect fill="#2cc98d" height="8" rx="1.5" width="28" x="64" y="174"></rect>
+<rect fill="#35d99a" height="8" rx="1.5" width="28" x="64" y="162"></rect>
+<rect fill="#35d99a" height="8" rx="1.5" width="28" x="64" y="150"></rect>
+<rect fill="#46e3a6" height="8" rx="1.5" width="28" x="64" y="138"></rect>
+<rect fill="#46e3a6" height="8" rx="1.5" width="28" x="64" y="126"></rect>
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="64" y="114"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="64" y="102"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="64" y="90"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="64" y="78"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="64" y="66"></rect>
+<rect fill="#2cc98d" height="8" rx="1.5" width="28" x="328" y="186"></rect>
+<rect fill="#2cc98d" height="8" rx="1.5" width="28" x="328" y="174"></rect>
+<rect fill="#35d99a" height="8" rx="1.5" width="28" x="328" y="162"></rect>
+<rect fill="#35d99a" height="8" rx="1.5" width="28" x="328" y="150"></rect>
+<rect fill="#46e3a6" height="8" rx="1.5" width="28" x="328" y="138"></rect>
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="328" y="126"></rect>
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="328" y="114"></rect>
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="328" y="102"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="328" y="90"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="328" y="78"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="328" y="66"></rect>
+</g>
+<g class="kinetic">
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="64" y="102"></rect>
+<rect fill="#f58a51" height="8" rx="1.5" width="28" x="64" y="90"></rect>
+<rect fill="#f05c65" fill-opacity="0.88" height="8" rx="1.5" width="28" x="64" y="66"></rect>
+<rect fill="#f58a51" height="8" rx="1.5" width="28" x="328" y="90"></rect>
+<rect fill="#f05c65" height="8" rx="1.5" width="28" x="328" y="78"></rect>
+<g fill="none" stroke-linecap="round">
+<path d="M150 74 A58 58 0 0 0 150 132" stroke="#5ec7e8" stroke-dasharray="18 8" stroke-opacity="0.72" stroke-width="1.8"></path>
+<path d="M134 62 A76 76 0 0 0 134 144" stroke="#5ec7e8" stroke-dasharray="10 10" stroke-opacity="0.4" stroke-width="1.2"></path>
+<path d="M270 74 A58 58 0 0 1 270 132" stroke="#f2c45a" stroke-dasharray="16 9" stroke-opacity="0.72" stroke-width="1.8"></path>
+<path d="M286 62 A76 76 0 0 1 286 144" stroke="#f2c45a" stroke-dasharray="10 10" stroke-opacity="0.4" stroke-width="1.2"></path>
+</g>
+</g>
+<path d="M162 110 C162 152 178 172 210 172 C242 172 258 152 258 110" fill="none" stroke="url(#voice-lab-metal)" stroke-linecap="round" stroke-width="6.5"></path>
+<rect fill="url(#voice-lab-brass)" height="16" rx="3" width="12" x="155" y="102"></rect>
+<rect fill="url(#voice-lab-brass)" height="16" rx="3" width="12" x="253" y="102"></rect>
+<rect fill="url(#voice-lab-metal)" height="32" rx="3" width="14" x="203" y="172"></rect>
+<path d="M174 210 C174 202 190 198 210 198 C230 198 246 202 246 210 L246 216 L174 216 Z" fill="url(#voice-lab-metal)" stroke="#232833" stroke-width="1"></path>
+<line stroke="#e4ebf5" stroke-opacity="0.35" stroke-width="1" x1="176" x2="244" y1="208" y2="208"></line>
+<rect fill="#1b1f29" height="86" rx="30" stroke="url(#voice-lab-brass)" stroke-width="2" width="60" x="180" y="50"></rect>
+<g clip-path="url(#voice-lab-grille-clip)">
+<rect fill="url(#voice-lab-mesh)" height="86" width="60" x="180" y="50"></rect>
+<rect fill="url(#voice-lab-glass)" height="86" width="60" x="180" y="50"></rect>
+<rect fill="url(#voice-lab-brass)" height="5" width="60" x="180" y="108"></rect>
+<rect fill="url(#voice-lab-brass)" fill-opacity="0.72" height="60" width="6" x="207" y="48"></rect>
+</g>
+<rect fill="url(#voice-lab-metal)" height="56" rx="7" stroke="#242936" stroke-width="1" width="54" x="183" y="128"></rect>
+<rect fill="url(#voice-lab-brass)" height="7" rx="2" width="54" x="183" y="124"></rect>
+<rect fill="#1a1f29" height="24" rx="3" stroke="#647085" stroke-width="0.9" width="22" x="199" y="142"></rect>
+<circle cx="210" cy="150" fill="#3ee0a2" r="3"></circle>
+<rect fill="#9ea8ba" height="4" rx="1.5" width="10" x="205" y="157"></rect>
+</g>
+<g fill="#8c96a8" fill-opacity="0.75">
+<circle cx="78" cy="57" r="1.8"></circle>
+<circle cx="342" cy="57" r="1.8"></circle>
+<rect height="3" rx="1.5" width="28" x="64" y="210"></rect>
+<rect height="3" rx="1.5" width="28" x="328" y="210"></rect>
+</g>
+</svg></div><span>Voice QA Lab ↗</span></a></div></div></section></main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<div>
+<strong>Logan Tucker</strong>
+<p class="footer-note">Static portfolio · Wholly synthetic DVH case study — not clinical or patient data.</p>
+</div>
+<ul class="footer-links">
+<li><a href="../index.html">Overview</a></li>
+<li><a href="locklab.html">LockLab</a></li>
+<li><a href="thoth-ios.html">THOTH iOS</a></li>
+<li><a href="paqmap.html">PaqMap</a></li>
+<li><a href="bugbite.html">BugBite</a></li>
+<li><a href="locklab-discord.html">LockLab Discord bot</a></li>
+</ul>
+</div>
+</footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/dvh-demo.js"></script>
+<script src="../assets/viewer.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script><script defer="" src="../assets/edition.js"></script><script defer="" src="../assets/lab.js"></script></body>
 </html>

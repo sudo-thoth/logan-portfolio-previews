@@ -1,49 +1,512 @@
 <!DOCTYPE html>
-<html lang="en" data-motion="running">
+
+<html data-motion="running" lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>THOTH Local AI | Logan Tucker</title>
-  <meta name="description" content="A rotating workspace graph that connects source records, projects, memories and observed activity.">
-  <link rel="stylesheet" href="../assets/styles.css">
-<link rel="stylesheet" href="../assets/viewer.css"><link rel="stylesheet" href="../assets/showcase.css"></head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
-            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
-          </svg>
-        </span>
-        <span>Logan Tucker</span>
-      </a>
-      <nav aria-label="Primary">
-        <ul class="nav-links" id="primary-nav">
-          <li><a href="../index.html">Overview</a></li>
-          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
-          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
-          <li><a href="../index.html#workflow">AI Workflow</a></li>
-        </ul>
-      </nav>
-      <div class="header-actions">
-        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
-          <span class="motion-dot" aria-hidden="true"></span>
-          <span class="motion-label">Pause previews</span>
-        </button>
-        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-<main id="main-content"><section class="project-hero show-hero"><div class="container">
-<a href="../index.html#projects" class="eyebrow">All projects</a><p class="show-kicker">Local-first AI · Knowledge architecture</p><h1>THOTH Local AI</h1><p class="section-lede">A rotating workspace graph that connects source records, projects, memories and observed activity.</p></div></section><section class="section show-section"><div class="container"><p class="show-kicker">Interactive workspace</p><h2>Explore the workspace graph</h2>
-<div class="mac-shell"><div class="mac-toolbar"><span class="traffic-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>THOTH Local AI</span><span>Synthetic workspace</span></div><div class="mac-display" data-desk="brain"></div></div><p class="atlas-credit">Anatomy adapted from <a href="https://github.com/itayinbarr/brainproject/tree/2929e94f521a8ddceab26bc100a98dc06b0da060">Brain Project</a>, Z-Anatomy and BodyParts3D / DBCLS. The surface was resampled and recolored for this illustration. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p></div></section><section class="section"><div class="container"><h2>Brain view in THOTH</h2><figure class="native-brain-capture"><img width="425" height="330" src="../assets/actual-brain-view.webp" loading="lazy" alt="Captured cyan and violet brain visualization from the THOTH desktop application"><figcaption>Original THOTH Brain View, cropped to the visualization.</figcaption></figure></div></section><section class="section walkthrough"><div class="container"><p class="show-kicker">Architecture walkthrough</p><h2>How the pieces connect</h2><ol class="flow-steps"><li><b>Capture</b><p>A voice note, conversation or source excerpt enters the workspace with its origin and revision.</p></li><li><b>Organize</b><p>Stable source units can be grouped by project, assigned a memory type, and queued for review. Indexed excerpts and current file reads retain separate provenance.</p></li><li><b>Retrieve</b><p>A grounded lookup can bring the relevant material back into a working session. The browser demo shows how a result links back to a sample source.</p></li><li><b>Review</b><p>Model-proposed metadata can be reviewed against the originating revision. Low-confidence changes and owner locks control what can be applied.</p></li><li><b>Observe</b><p>The Brain view renders relationships and instrumented request or result events. The pulses on this site illustrate those events using fictional records.</p></li></ol></div></section></main><footer class="site-footer"><div class="container footer-inner"><strong>Logan Tucker</strong><a href="../index.html#projects">All projects</a></div></footer><script src="../assets/app.js"></script><script src="../assets/showcase.js"></script><script src="../assets/atlas-points.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script></body></html>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>THOTH Local AI · Logan Tucker</title>
+<meta content="A rotating workspace graph that connects source records, projects, memories and observed activity." name="description"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<link href="../assets/viewer.css" rel="stylesheet"/><link href="../assets/showcase.css" rel="stylesheet"/><link href="../assets/edition.css" rel="stylesheet"/></head>
+<body data-case="thoth-brain" style="--tint:#80deff">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Logan Tucker portfolio home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">
+<svg fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<circle cx="19" cy="6" fill="#c084fc" r="2.2"></circle>
+<circle cx="5" cy="17" fill="#34d399" r="2.2"></circle>
+</svg>
+</span>
+<span>Logan Tucker</span>
+</a>
+<nav aria-label="Primary">
+<ul class="nav-links" id="primary-nav">
+<li><a href="../index.html">Overview</a></li>
+<li><a aria-current="page" href="../index.html#projects">Projects</a></li>
+<li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+<li><a href="../index.html#workflow">AI Workflow</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button aria-label="Pause looping synthetic previews" aria-pressed="false" class="motion-toggle" data-motion-toggle="" type="button">
+<span aria-hidden="true" class="motion-dot"></span>
+<span class="motion-label">Pause previews</span>
+</button>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu" class="menu-toggle" data-menu-toggle="" type="button">
+<svg aria-hidden="true" fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main id="main-content"><section class="opener"><div class="container"><a class="back" href="../index.html#projects">← Selected work</a><div class="opening"><div><small>01 / Local-first AI · Knowledge architecture</small><h1>THOTH Local AI</h1><p>A rotating workspace graph that connects source records, projects, memories and observed activity.</p><div class="jump"><a href="#sandbox">Try the demo ↓</a></div></div><div aria-hidden="true" class="plate"><svg aria-label="THOTH Local AI neural point cloud illustration" class="tb-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="48%" id="tb-bg" r="72%">
+<stop offset="0%" stop-color="#172349"></stop>
+<stop offset="52%" stop-color="#0a1024"></stop>
+<stop offset="100%" stop-color="#050711"></stop>
+</radialgradient>
+<radialgradient cx="50%" cy="50%" id="tb-halo" r="50%">
+<stop offset="0%" stop-color="#38e8ff" stop-opacity="0.28"></stop>
+<stop offset="48%" stop-color="#7c3aed" stop-opacity="0.14"></stop>
+<stop offset="100%" stop-color="#050711" stop-opacity="0"></stop>
+</radialgradient>
+<lineargradient id="tb-lobe-l" x1="15%" x2="88%" y1="10%" y2="90%">
+<stop offset="0%" stop-color="#1f487e" stop-opacity="0.92"></stop>
+<stop offset="55%" stop-color="#1a2757" stop-opacity="0.88"></stop>
+<stop offset="100%" stop-color="#2b1e5c" stop-opacity="0.9"></stop>
+</lineargradient>
+<lineargradient id="tb-lobe-r" x1="10%" x2="95%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#312e81" stop-opacity="0.86"></stop>
+<stop offset="60%" stop-color="#1e1b4b" stop-opacity="0.92"></stop>
+<stop offset="100%" stop-color="#0f172a" stop-opacity="0.94"></stop>
+</lineargradient>
+<lineargradient id="tb-rim" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#67f3ff"></stop>
+<stop offset="45%" stop-color="#38bdf8"></stop>
+<stop offset="78%" stop-color="#a78bfa"></stop>
+<stop offset="100%" stop-color="#fbbf24"></stop>
+</lineargradient>
+<lineargradient id="tb-orb-a" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#38e8ff" stop-opacity="0.1"></stop>
+<stop offset="45%" stop-color="#38e8ff" stop-opacity="0.95"></stop>
+<stop offset="100%" stop-color="#a78bfa" stop-opacity="0.25"></stop>
+</lineargradient>
+<lineargradient id="tb-orb-b" x1="0%" x2="100%" y1="100%" y2="0%">
+<stop offset="0%" stop-color="#a78bfa" stop-opacity="0.15"></stop>
+<stop offset="55%" stop-color="#fbbf24" stop-opacity="0.9"></stop>
+<stop offset="100%" stop-color="#38e8ff" stop-opacity="0.2"></stop>
+</lineargradient>
+<radialgradient cx="40%" cy="40%" id="tb-node-cyan" r="60%">
+<stop offset="0%" stop-color="#ecfeff"></stop>
+<stop offset="45%" stop-color="#38e8ff"></stop>
+<stop offset="100%" stop-color="#38e8ff" stop-opacity="0"></stop>
+</radialgradient>
+<radialgradient cx="40%" cy="40%" id="tb-node-gold" r="60%">
+<stop offset="0%" stop-color="#fef9c3"></stop>
+<stop offset="50%" stop-color="#fbbf24"></stop>
+<stop offset="100%" stop-color="#fbbf24" stop-opacity="0"></stop>
+</radialgradient>
+<pattern height="16" id="tb-dots" patternunits="userSpaceOnUse" width="16">
+<circle cx="8" cy="8" fill="#67e8f9" fill-opacity="0.16" r="0.8"></circle>
+</pattern>
+<clippath id="tb-brain-clip">
+<path d="M150,152 C122,148 112,126 118,104 C121,82 140,66 164,62 C180,47 210,43 238,51 C264,56 286,74 294,98 C302,118 294,142 276,153 C266,159 254,160 242,158 C234,171 218,176 202,172 C196,184 185,193 176,193 C170,193 168,187 169,178 C154,180 140,173 136,161 C134,156 141,153 150,152 Z"></path>
+</clippath>
+<style>
+      .tb-drift { transform-box: fill-box; transform-origin: center; animation: tb-float 7s ease-in-out infinite; }
+      .tb-dash-a { stroke-dasharray: 120 260; animation: tb-orbit-a 8s linear infinite; }
+      .tb-dash-b { stroke-dasharray: 90 290; animation: tb-orbit-b 10.5s linear infinite; }
+      .tb-pulse-1 { transform-box: fill-box; transform-origin: center; animation: tb-pulse 3.6s ease-in-out infinite; }
+      .tb-pulse-2 { transform-box: fill-box; transform-origin: center; animation: tb-pulse 4.4s ease-in-out -1.5s infinite; }
+      .tb-pulse-3 { transform-box: fill-box; transform-origin: center; animation: tb-pulse 3.9s ease-in-out -2.6s infinite; }
+      .tb-flick-a { animation: tb-shimmer 2.8s ease-in-out infinite; }
+      .tb-flick-b { animation: tb-shimmer 3.4s ease-in-out -1.2s infinite; }
+      .tb-flick-c { animation: tb-shimmer 4.1s ease-in-out -2.1s infinite; }
+      @keyframes tb-float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes tb-orbit-a { from { stroke-dashoffset: 380; } to { stroke-dashoffset: 0; } }
+      @keyframes tb-orbit-b { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 380; } }
+      @keyframes tb-pulse { 0%, 100% { transform: scale(1); opacity: 0.72; } 50% { transform: scale(1.45); opacity: 0.22; } }
+      @keyframes tb-shimmer { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.35; } }
+      html[data-motion="paused"] .tb-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .tb-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#tb-bg)" height="250" width="420"></rect>
+<rect fill="url(#tb-dots)" height="250" width="420"></rect>
+<ellipse cx="210" cy="122" fill="url(#tb-halo)" rx="145" ry="96"></ellipse>
+<g fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="0.9">
+<circle cx="210" cy="122" r="84"></circle>
+<circle cx="210" cy="122" r="114" stroke-dasharray="3 7"></circle>
+<circle cx="210" cy="122" r="144" stroke-opacity="0.09"></circle>
+</g>
+<g fill="none" stroke="#67e8f9" stroke-opacity="0.28" stroke-width="1">
+<path d="M22,28 L22,18 L32,18 M398,28 L398,18 L388,18 M22,222 L22,232 L32,232 M398,222 L398,232 L388,232"></path>
+<path d="M18,125 L34,125 M386,125 L402,125"></path>
+</g>
+<g fill="none" transform="rotate(-17 210 124)">
+<path d="M58,124 A152,46 0 0,1 362,124" stroke="#38e8ff" stroke-opacity="0.26" stroke-width="1.2"></path>
+<path class="tb-dash-a" d="M58,124 A152,46 0 0,1 362,124" stroke="url(#tb-orb-a)" stroke-linecap="round" stroke-width="2.4"></path>
+</g>
+<g fill="none" transform="rotate(21 210 124)">
+<path d="M68,124 A142,38 0 0,1 352,124" stroke="#a78bfa" stroke-opacity="0.24" stroke-width="1.1"></path>
+</g>
+<g class="tb-drift">
+<path d="M196,170 C193,188 189,205 186,216 L204,218 C206,204 209,188 214,172 Z" fill="#172042" stroke="#67e8f9" stroke-opacity="0.35" stroke-width="1.2"></path>
+<path d="M195,181 C200,183 205,183 210,181 M192,193 C198,195 203,195 208,193 M190,205 C195,207 200,207 205,205" fill="none" stroke="#38e8ff" stroke-opacity="0.28" stroke-width="1"></path>
+<path d="M150,152 C136,154 134,172 149,179 C165,186 188,180 198,166 C192,155 168,150 150,152 Z" fill="url(#tb-lobe-r)" stroke="#a78bfa" stroke-opacity="0.65" stroke-width="1.4"></path>
+<path d="M144,162 C158,159 175,161 188,168 M146,170 C160,168 174,169 184,174 M153,176 C164,175 174,176 181,178" fill="none" stroke="#c4b5fd" stroke-linecap="round" stroke-opacity="0.45" stroke-width="1.1"></path>
+<path d="M150,152 C122,148 112,126 118,104 C121,82 140,66 164,62 C180,47 210,43 238,51 C264,56 286,74 294,98 C302,118 294,142 276,153 C264,160 248,160 232,156 C214,164 186,161 150,152 Z" fill="url(#tb-lobe-l)" stroke="url(#tb-rim)" stroke-width="2"></path>
+<g clip-path="url(#tb-brain-clip)" fill="none" stroke-linecap="round">
+<path d="M132,116 C148,102 172,102 186,118 C198,131 224,132 246,120 C264,111 280,115 292,128" stroke="#38e8ff" stroke-opacity="0.48" stroke-width="1.6"></path>
+<path d="M138,88 C156,74 184,78 198,94 C211,76 238,70 264,84 C276,90 284,99 288,109" stroke="#67f3ff" stroke-opacity="0.38" stroke-width="1.4"></path>
+<path d="M158,64 C166,76 166,89 159,102 M194,50 C206,66 206,88 194,108 M234,54 C244,72 240,94 226,112 M266,74 C272,88 270,104 260,118" stroke="#a78bfa" stroke-opacity="0.38" stroke-width="1.3"></path>
+<path d="M154,138 C172,144 198,144 218,138 C236,144 260,144 278,136" stroke="#c4b5fd" stroke-opacity="0.36" stroke-width="1.3"></path>
+<path d="M178,146 C188,134 212,134 224,146 M210,116 C220,104 244,104 256,116" stroke="#38e8ff" stroke-opacity="0.28" stroke-width="1.1"></path>
+<ellipse cx="195" cy="96" fill="#38e8ff" fill-opacity="0.09" rx="52" ry="30"></ellipse>
+<ellipse cx="250" cy="112" fill="#a78bfa" fill-opacity="0.1" rx="40" ry="26"></ellipse>
+</g>
+<g stroke="#67e8f9" stroke-opacity="0.32" stroke-width="0.9">
+<line x1="142" x2="168" y1="108" y2="82"></line>
+<line x1="168" x2="202" y1="82" y2="66"></line>
+<line x1="202" x2="240" y1="66" y2="74"></line>
+<line x1="240" x2="274" y1="74" y2="96"></line>
+<line x1="274" x2="268" y1="96" y2="132"></line>
+<line x1="142" x2="178" y1="108" y2="112"></line>
+<line x1="178" x2="168" y1="112" y2="82"></line>
+<line x1="178" x2="208" y1="112" y2="96"></line>
+<line x1="208" x2="202" y1="96" y2="66"></line>
+<line x1="208" x2="240" y1="96" y2="74"></line>
+<line x1="208" x2="244" y1="96" y2="114"></line>
+<line x1="244" x2="274" y1="114" y2="96"></line>
+<line x1="244" x2="268" y1="114" y2="132"></line>
+<line x1="244" x2="222" y1="114" y2="142"></line>
+<line x1="178" x2="188" y1="112" y2="140"></line>
+<line x1="188" x2="222" y1="140" y2="142"></line>
+<line x1="142" x2="138" y1="108" y2="134"></line>
+<line x1="138" x2="188" y1="134" y2="140"></line>
+<line x1="188" x2="168" y1="140" y2="164"></line>
+<line x1="208" x2="222" y1="96" y2="142"></line>
+<line x1="240" x2="244" y1="74" y2="114"></line>
+</g>
+<g>
+<circle class="tb-pulse-1" cx="208" cy="96" fill="none" r="11" stroke="#38e8ff" stroke-opacity="0.7" stroke-width="1.2"></circle>
+<circle class="tb-pulse-2" cx="244" cy="114" fill="none" r="9.5" stroke="#fbbf24" stroke-opacity="0.75" stroke-width="1.2"></circle>
+<circle class="tb-pulse-3" cx="178" cy="112" fill="none" r="8" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.1"></circle>
+<circle cx="208" cy="96" fill="url(#tb-node-cyan)" r="7"></circle>
+<circle cx="208" cy="96" fill="#ecfeff" r="3.4"></circle>
+<circle cx="244" cy="114" fill="url(#tb-node-gold)" r="6.5"></circle>
+<circle cx="244" cy="114" fill="#fef9c3" r="3"></circle>
+<circle cx="178" cy="112" fill="url(#tb-node-cyan)" r="5.5"></circle>
+<circle cx="178" cy="112" fill="#f5f3ff" r="2.6"></circle>
+<circle class="tb-flick-a" cx="142" cy="108" fill="#38e8ff" r="2.6"></circle>
+<circle class="tb-flick-b" cx="168" cy="82" fill="#67f3ff" r="3"></circle>
+<circle class="tb-flick-c" cx="202" cy="66" fill="#ecfeff" r="2.7"></circle>
+<circle class="tb-flick-a" cx="240" cy="74" fill="#a78bfa" r="3.1"></circle>
+<circle class="tb-flick-b" cx="274" cy="96" fill="#38e8ff" r="2.8"></circle>
+<circle class="tb-flick-c" cx="268" cy="132" fill="#fbbf24" r="2.5"></circle>
+<circle class="tb-flick-a" cx="222" cy="142" fill="#67f3ff" r="2.9"></circle>
+<circle class="tb-flick-b" cx="188" cy="140" fill="#c4b5fd" r="2.6"></circle>
+<circle class="tb-flick-c" cx="138" cy="134" fill="#38e8ff" r="2.2"></circle>
+<circle class="tb-flick-a" cx="168" cy="164" fill="#c4b5fd" r="2.5"></circle>
+<circle cx="155" cy="92" fill="#ecfeff" r="1.6"></circle>
+<circle cx="185" cy="74" fill="#38e8ff" r="1.5"></circle>
+<circle cx="221" cy="59" fill="#fbbf24" r="1.7"></circle>
+<circle cx="258" cy="84" fill="#c4b5fd" r="1.5"></circle>
+<circle cx="284" cy="116" fill="#38e8ff" r="1.7"></circle>
+<circle cx="256" cy="148" fill="#a78bfa" r="1.5"></circle>
+<circle cx="160" cy="126" fill="#ecfeff" r="1.6"></circle>
+<circle cx="198" cy="122" fill="#fbbf24" r="1.5"></circle>
+<circle cx="228" cy="90" fill="#67f3ff" r="1.7"></circle>
+<circle cx="260" cy="104" fill="#ecfeff" r="1.4"></circle>
+</g>
+</g>
+<g fill="none" transform="rotate(-17 210 124)">
+<path d="M58,124 A152,46 0 0,0 362,124" stroke="#38e8ff" stroke-opacity="0.45" stroke-width="1.3"></path>
+<path class="tb-dash-b" d="M58,124 A152,46 0 0,0 362,124" stroke="url(#tb-orb-a)" stroke-linecap="round" stroke-width="2.6"></path>
+<circle cx="122" cy="162" fill="#0a1024" r="4.5" stroke="#38e8ff" stroke-width="2"></circle>
+<circle cx="122" cy="162" fill="#ecfeff" r="1.8"></circle>
+</g>
+<g fill="none" transform="rotate(21 210 124)">
+<path class="tb-dash-a" d="M68,124 A142,38 0 0,0 352,124" stroke="url(#tb-orb-b)" stroke-linecap="round" stroke-width="2"></path>
+<circle cx="298" cy="154" fill="#0a1024" r="4" stroke="#fbbf24" stroke-width="1.8"></circle>
+<circle cx="298" cy="154" fill="#fef9c3" r="1.5"></circle>
+</g>
+</svg></div></div></div></section><section class="band" id="part2"><div class="container"><div class="meter"><span>02 / Design brief</span><i></i></div><h2>How a thought becomes searchable</h2><div class="dual"><p>Local knowledge tools quickly lose traceability when voice notes, conversations, and file excerpts blend into anonymous text. Model-generated metadata adds another risk when low-confidence edits overwrite owner-locked records. Merging indexed excerpts with current file reads hides which originating revision actually produced a retrieved result during a working session.</p><div class="insight"><small>Design choice</small><p>Each incoming unit keeps its origin and revision as it gets grouped by project, typed as memory, and queued for review. Separating indexed excerpts from current file reads preserves clear provenance, and owner locks gate model-proposed metadata before application.</p></div></div></div></section><section class="band" id="part3"><div class="container"><div class="meter"><span>03 / Interface study</span><i></i></div><h2>Three views of THOTH Local AI</h2><p>Browser recreation · Sample data</p><div class="stills"><figure><a aria-label="Enlarge sample 1" href="../assets/states/thoth-brain-0.png"><div class="caps">● ● ●</div><img alt="THOTH Local AI demo state 1" loading="lazy" src="../assets/states/thoth-brain-0.png"/></a><figcaption>01 / Sources</figcaption></figure><figure><a aria-label="Enlarge sample 2" href="../assets/states/thoth-brain-1.png"><div class="caps">● ● ●</div><img alt="THOTH Local AI demo state 2" loading="lazy" src="../assets/states/thoth-brain-1.png"/></a><figcaption>02 / Projects</figcaption></figure><figure><a aria-label="Enlarge sample 3" href="../assets/states/thoth-brain-2.png"><div class="caps">● ● ●</div><img alt="THOTH Local AI demo state 3" loading="lazy" src="../assets/states/thoth-brain-2.png"/></a><figcaption>03 / Memory</figcaption></figure></div></div></section><section class="band" id="sandbox"><div class="container"><div class="meter"><span>04 / Interactive demo</span><i></i></div><h2>Try it yourself</h2><p class="guide">A note about a release checklist might belong to two projects. Explore Sources and Projects separately, then open Memory to see which context can outlive the original recording.</p><div class="module"><h2>Explore the workspace graph</h2>
+<div class="mac-shell"><div class="mac-toolbar"><span aria-hidden="true" class="traffic-lights"><i></i><i></i><i></i></span><span>THOTH Local AI</span><span>Synthetic workspace</span></div><div class="mac-display" data-desk="brain"></div></div><p class="atlas-credit">Anatomy adapted from <a href="https://github.com/itayinbarr/brainproject/tree/2929e94f521a8ddceab26bc100a98dc06b0da060">Brain Project</a>, Z-Anatomy and BodyParts3D / DBCLS. The surface was resampled and recolored for this illustration. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p></div><div class="module"><h2>Brain view in THOTH</h2><figure class="native-brain-capture"><img alt="Captured cyan and violet brain visualization from the THOTH desktop application" height="330" loading="lazy" src="../assets/actual-brain-view.webp" width="425"><figcaption>Original THOTH Brain View, cropped to the visualization.</figcaption></img></figure></div></div></section><section class="band" id="part5"><div class="container"><div class="meter"><span>05 / Architecture</span><i></i></div><h2>Follow the flow</h2><div class="rail"><button aria-pressed="true" data-flow="0" data-value="A voice note"><small>01</small>A voice note</button><button aria-pressed="false" data-flow="1" data-value="Original transcript"><small>02</small>Original transcript</button><button aria-pressed="false" data-flow="2" data-value="Project association"><small>03</small>Project association</button><button aria-pressed="false" data-flow="3" data-value="Review before reuse"><small>04</small>Review before reuse</button></div><div aria-live="polite" class="detailbox"></div></div></section><section class="band" id="part6"><div class="container"><div class="meter"><span>06 / Implementation</span><i></i></div><h2>Inside THOTH Local AI</h2><div class="steps"><article><small>01</small><h3>Capture and Organize</h3><p>A voice note, conversation, or source excerpt enters with its origin and revision intact. Stable source units group by project, receive a memory type, and queue for review with distinct provenance for indexed excerpts and current reads.</p></article><article><small>02</small><h3>Retrieve Grounded Context</h3><p>Grounded lookups bring relevant stored material back into an active working session with traceable links. In the browser demo, each surfaced result points directly back to a sample source record so context stays inspectable.</p></article><article><small>03</small><h3>Review Proposed Metadata</h3><p>Model-proposed metadata gets checked side by side against the originating revision before entering the graph. Low-confidence changes and owner locks determine which proposed updates qualify to apply, keeping automated suggestions subordinate to explicit owner control.</p></article><article><small>04</small><h3>Observe Graph Activity</h3><p>The rotating Brain view renders relationships and instrumented request or result events with fictional pulse records. Its resampled, recolored surface adapts anatomy from Brain Project, Z-Anatomy, and BodyParts3D / DBCLS under CC BY-SA 4.0.</p></article></div></div></section><section class="band" id="part7"><div class="container"><div class="meter"><span>07 / Test scenario</span><i></i></div><h2>Unverified Metadata Overwriting Locked Units</h2><div class="dual"><p>A low-confidence model proposal derived from an older indexed excerpt could overwrite an owner-locked memory on a newer revision. Checking the proposal against the originating revision and enforcing owner lock rules blocks premature writes and keeps stale excerpts clearly distinguished.</p><div class="insight"><small>What to watch</small><p>A note about a release checklist might belong to two projects. Explore Sources and Projects separately, then open Memory to see which context can outlive the original recording.</p></div></div></div></section><section class="band" id="part8"><div class="container"><div class="meter"><span>08 / Further reading</span><i></i></div><h2>Related work</h2><div class="follow"><a href="testing-dashboard.html"><div aria-hidden="true" class="plate"><svg aria-label="Test Coverage Dashboard interlocking nodes illustration" class="td-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="50%" id="td-bg" r="74%">
+<stop offset="0%" stop-color="#113134"></stop>
+<stop offset="56%" stop-color="#091a1e"></stop>
+<stop offset="100%" stop-color="#040d0f"></stop>
+</radialgradient>
+<lineargradient id="td-card" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#163238"></stop>
+<stop offset="100%" stop-color="#0b191d"></stop>
+</lineargradient>
+<lineargradient id="td-hub" x1="10%" x2="90%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#1a3d43"></stop>
+<stop offset="100%" stop-color="#0c2024"></stop>
+</lineargradient>
+<lineargradient id="td-mint" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#6ee7b7"></stop>
+<stop offset="100%" stop-color="#10b981"></stop>
+</lineargradient>
+<lineargradient id="td-cyan" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#67e8f9"></stop>
+<stop offset="100%" stop-color="#0891b2"></stop>
+</lineargradient>
+<lineargradient id="td-sheen" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#6ee7b7" stop-opacity="0"></stop>
+<stop offset="50%" stop-color="#a7f3d0" stop-opacity="0.26"></stop>
+<stop offset="100%" stop-color="#6ee7b7" stop-opacity="0"></stop>
+</lineargradient>
+<pattern height="24" id="td-grid" patternunits="userSpaceOnUse" width="24">
+<path d="M24,0 L0,0 0,24" fill="none" stroke="#2dd4bf" stroke-opacity="0.09" stroke-width="0.7"></path>
+<path d="M0,0 L2,0 M0,0 L0,2" stroke="#6ee7b7" stroke-opacity="0.24" stroke-width="0.9"></path>
+</pattern>
+<clippath id="td-hub-clip">
+<polygon points="210,74 256,100 256,150 210,176 164,150 164,100"></polygon>
+</clippath>
+<style>
+      .td-ring-spin { transform-box: fill-box; transform-origin: center; animation: td-spin 26s linear infinite; }
+      .td-pulse-trace { stroke-dasharray: 28 76; animation: td-trace 3.8s linear infinite; }
+      .td-pulse-trace-b { stroke-dasharray: 22 82; animation: td-trace-rev 4.4s linear infinite; }
+      .td-badge-1 { transform-box: fill-box; transform-origin: center; animation: td-pop 3.2s ease-in-out infinite; }
+      .td-badge-2 { transform-box: fill-box; transform-origin: center; animation: td-pop 3.2s ease-in-out -0.8s infinite; }
+      .td-badge-3 { transform-box: fill-box; transform-origin: center; animation: td-pop 3.2s ease-in-out -1.6s infinite; }
+      .td-badge-4 { transform-box: fill-box; transform-origin: center; animation: td-pop 3.2s ease-in-out -2.4s infinite; }
+      .td-scan { animation: td-sweep 5.2s ease-in-out infinite; }
+      @keyframes td-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes td-trace { from { stroke-dashoffset: 104; } to { stroke-dashoffset: 0; } }
+      @keyframes td-trace-rev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 104; } }
+      @keyframes td-pop { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+      @keyframes td-sweep { 0% { transform: translateX(-90px); opacity: 0; } 25%, 75% { opacity: 1; } 100% { transform: translateX(90px); opacity: 0; } }
+      html[data-motion="paused"] .td-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .td-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#td-bg)" height="250" width="420"></rect>
+<rect fill="url(#td-grid)" height="250" width="420"></rect>
+<g transform="translate(210 125)">
+<circle fill="none" r="92" stroke="#2dd4bf" stroke-opacity="0.14" stroke-width="1"></circle>
+<circle class="td-ring-spin" fill="none" r="83" stroke="#34d399" stroke-dasharray="4 9" stroke-opacity="0.28" stroke-width="1.2"></circle>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M126,74 L152,74 L164,104" stroke="#1e4e55" stroke-width="3.2"></path>
+<path d="M126,176 L152,176 L164,146" stroke="#1e4e55" stroke-width="3.2"></path>
+<path d="M294,74 L268,74 L256,104" stroke="#1e4e55" stroke-width="3.2"></path>
+<path d="M294,176 L268,176 L256,146" stroke="#1e4e55" stroke-width="3.2"></path>
+<path d="M98,98 L98,152 M322,98 L322,152" stroke="#1e4e55" stroke-dasharray="3 4" stroke-width="2"></path>
+<path class="td-pulse-trace" d="M126,74 L152,74 L164,104" stroke="#34d399" stroke-width="2.2"></path>
+<path class="td-pulse-trace-b" d="M126,176 L152,176 L164,146" stroke="#22d3ee" stroke-width="2.2"></path>
+<path class="td-pulse-trace-b" d="M294,74 L268,74 L256,104" stroke="#22d3ee" stroke-width="2.2"></path>
+<path class="td-pulse-trace" d="M294,176 L268,176 L256,146" stroke="#34d399" stroke-width="2.2"></path>
+</g>
+<rect fill="#0c2024" height="8" rx="1.5" stroke="#34d399" stroke-width="1.6" transform="rotate(45 152 74)" width="8" x="148" y="70"></rect>
+<rect fill="#0c2024" height="8" rx="1.5" stroke="#22d3ee" stroke-width="1.6" transform="rotate(45 268 74)" width="8" x="264" y="70"></rect>
+<rect fill="#0c2024" height="8" rx="1.5" stroke="#22d3ee" stroke-width="1.6" transform="rotate(45 152 176)" width="8" x="148" y="172"></rect>
+<rect fill="#0c2024" height="8" rx="1.5" stroke="#fbbf24" stroke-width="1.6" transform="rotate(45 268 176)" width="8" x="264" y="172"></rect>
+<g>
+<rect fill="url(#td-card)" height="52" rx="10" stroke="#34d399" stroke-opacity="0.58" stroke-width="1.5" width="84" x="52" y="48"></rect>
+<rect fill="#22d3ee" height="5" rx="2.5" width="26" x="62" y="59"></rect>
+<rect fill="#476e75" height="4" rx="2" width="50" x="62" y="71"></rect>
+<rect fill="#34d399" fill-opacity="0.72" height="4" rx="2" width="38" x="62" y="81"></rect>
+<rect fill="#2dd4bf" fill-opacity="0.4" height="3" rx="1.5" width="24" x="62" y="89"></rect>
+<g class="td-badge-1">
+<circle cx="122" cy="60" fill="url(#td-mint)" r="10.5" stroke="#061417" stroke-width="2"></circle>
+<path d="M117.5,60.3 L120.7,63.5 L126.8,56.9" fill="none" stroke="#052e16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</g>
+</g>
+<g>
+<rect fill="url(#td-card)" height="52" rx="10" stroke="#22d3ee" stroke-opacity="0.56" stroke-width="1.5" width="84" x="52" y="150"></rect>
+<rect fill="#6ee7b7" height="5" rx="2.5" width="32" x="62" y="162"></rect>
+<rect fill="#0d2329" height="7" rx="3.5" width="60" x="62" y="175"></rect>
+<rect fill="url(#td-cyan)" height="7" rx="3.5" width="46" x="62" y="175"></rect>
+<rect fill="#476e75" height="3.5" rx="1.75" width="22" x="62" y="188"></rect>
+<rect fill="#fbbf24" fill-opacity="0.85" height="3.5" rx="1.75" width="14" x="89" y="188"></rect>
+<g class="td-badge-2">
+<circle cx="122" cy="162" fill="url(#td-cyan)" r="10.5" stroke="#061417" stroke-width="2"></circle>
+<path d="M117.5,162.3 L120.7,165.5 L126.8,158.9" fill="none" stroke="#042f2e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</g>
+</g>
+<g>
+<rect fill="url(#td-card)" height="52" rx="10" stroke="#22d3ee" stroke-opacity="0.58" stroke-width="1.5" width="84" x="284" y="48"></rect>
+<circle cx="298" cy="61" fill="#34d399" r="3"></circle>
+<rect fill="#6ee7b7" height="5" rx="2.5" width="28" x="306" y="58.5"></rect>
+<rect fill="#476e75" height="4" rx="2" width="62" x="294" y="72"></rect>
+<rect fill="#22d3ee" fill-opacity="0.72" height="4" rx="2" width="44" x="294" y="81"></rect>
+<rect fill="#34d399" height="4" rx="2" width="14" x="342" y="81"></rect>
+<rect fill="#33545a" height="3" rx="1.5" width="32" x="294" y="89"></rect>
+<g class="td-badge-3">
+<circle cx="354" cy="60" fill="url(#td-cyan)" r="10.5" stroke="#061417" stroke-width="2"></circle>
+<path d="M349.5,60.3 L352.7,63.5 L358.8,56.9" fill="none" stroke="#042f2e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</g>
+</g>
+<g>
+<rect fill="url(#td-card)" height="52" rx="10" stroke="#34d399" stroke-opacity="0.58" stroke-width="1.5" width="84" x="284" y="150"></rect>
+<rect fill="#34d399" height="10" rx="2.5" width="12" x="294" y="162"></rect>
+<rect fill="#22d3ee" height="10" rx="2.5" width="12" x="311" y="162"></rect>
+<rect fill="#34d399" height="10" rx="2.5" width="12" x="328" y="162"></rect>
+<rect fill="#22d3ee" height="10" rx="2.5" width="12" x="294" y="177"></rect>
+<rect fill="#34d399" height="10" rx="2.5" width="12" x="311" y="177"></rect>
+<rect fill="#fbbf24" height="10" rx="2.5" width="12" x="328" y="177"></rect>
+<rect fill="#1b3a40" height="10" rx="2.5" stroke="#34d399" stroke-opacity="0.45" stroke-width="1" width="12" x="345" y="177"></rect>
+<g class="td-badge-4">
+<circle cx="354" cy="162" fill="url(#td-mint)" r="10.5" stroke="#061417" stroke-width="2"></circle>
+<path d="M349.5,162.3 L352.7,165.5 L358.8,158.9" fill="none" stroke="#052e16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</g>
+</g>
+<g>
+<polygon fill="#041013" opacity="0.65" points="210,66 263,96 263,154 210,184 157,154 157,96"></polygon>
+<polygon fill="url(#td-hub)" points="210,70 259,98 259,152 210,180 161,152 161,98" stroke="#6ee7b7" stroke-linejoin="round" stroke-width="2.2"></polygon>
+<polygon fill="none" points="210,77 253,102 253,148 210,173 167,148 167,102" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1"></polygon>
+<g clip-path="url(#td-hub-clip)">
+<rect class="td-scan" fill="url(#td-sheen)" height="110" width="68" x="176" y="70"></rect>
+</g>
+<circle cx="210" cy="125" fill="#081a1e" r="32" stroke="#1d444a" stroke-width="6"></circle>
+<circle cx="210" cy="125" fill="none" r="32" stroke="#34d399" stroke-dasharray="126 76" stroke-linecap="round" stroke-width="6" transform="rotate(-90 210 125)"></circle>
+<circle cx="210" cy="125" fill="none" r="32" stroke="#22d3ee" stroke-dasharray="38 164" stroke-linecap="round" stroke-width="6" transform="rotate(142 210 125)"></circle>
+<circle cx="210" cy="125" fill="none" r="32" stroke="#fbbf24" stroke-dasharray="16 186" stroke-linecap="round" stroke-width="6" transform="rotate(218 210 125)"></circle>
+<circle cx="210" cy="125" fill="url(#td-mint)" r="20"></circle>
+<path d="M200.5,125.6 L207.2,132.4 L220.4,117.8" fill="none" stroke="#052e16" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.4"></path>
+</g>
+</svg></div><span>Test Coverage Dashboard ↗</span></a><a href="analytical-lab.html"><div aria-hidden="true" class="plate"><svg aria-label="Analytical Lab 3D volumetric cutaway render" class="al-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="48%" id="al-bg" r="74%">
+<stop offset="0%" stop-color="#172c58"></stop>
+<stop offset="56%" stop-color="#0b152c"></stop>
+<stop offset="100%" stop-color="#050914"></stop>
+</radialgradient>
+<radialgradient cx="34%" cy="30%" id="al-shell" r="70%">
+<stop offset="0%" stop-color="#60a5fa" stop-opacity="0.92"></stop>
+<stop offset="38%" stop-color="#1d4ed8" stop-opacity="0.86"></stop>
+<stop offset="78%" stop-color="#1e1b4b" stop-opacity="0.94"></stop>
+<stop offset="100%" stop-color="#0f172a"></stop>
+</radialgradient>
+<radialgradient cx="0%" cy="100%" id="al-cut-glow" r="100%">
+<stop offset="0%" stop-color="#fef08a"></stop>
+<stop offset="28%" stop-color="#f59e0b"></stop>
+<stop offset="54%" stop-color="#fb7185"></stop>
+<stop offset="76%" stop-color="#8b5cf6"></stop>
+<stop offset="100%" stop-color="#22d3ee"></stop>
+</radialgradient>
+<lineargradient id="al-dose-bar" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#fef08a"></stop>
+<stop offset="24%" stop-color="#f59e0b"></stop>
+<stop offset="48%" stop-color="#f43f5e"></stop>
+<stop offset="72%" stop-color="#8b5cf6"></stop>
+<stop offset="100%" stop-color="#22d3ee"></stop>
+</lineargradient>
+<lineargradient id="al-plane" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"></stop>
+<stop offset="100%" stop-color="#22d3ee" stop-opacity="0.04"></stop>
+</lineargradient>
+<pattern height="18" id="al-dots" patternunits="userSpaceOnUse" width="18">
+<circle cx="9" cy="9" fill="#60a5fa" fill-opacity="0.16" r="0.85"></circle>
+</pattern>
+<clippath id="al-cut-left">
+<path d="M210,124 L210,64 A60,60 0 0,0 158,154 Z"></path>
+</clippath>
+<clippath id="al-cut-right">
+<path d="M210,124 L210,64 A60,60 0 0,1 262,154 Z"></path>
+</clippath>
+<clippath id="al-sphere-clip">
+<circle cx="210" cy="124" r="60"></circle>
+</clippath>
+<style>
+      .al-scan-plane { animation: al-sweep 6.4s ease-in-out infinite; }
+      .al-core-pulse { transform-box: fill-box; transform-origin: center; animation: al-core 3.4s ease-in-out infinite; }
+      .al-vox-a { animation: al-bob 4.2s ease-in-out infinite; }
+      .al-vox-b { animation: al-bob 4.2s ease-in-out -1.4s infinite; }
+      .al-vox-c { animation: al-bob 4.2s ease-in-out -2.8s infinite; }
+      @keyframes al-sweep { 0%, 100% { transform: translateY(-22px); opacity: 0.72; } 50% { transform: translateY(20px); opacity: 0.35; } }
+      @keyframes al-core { 0%, 100% { transform: scale(1); opacity: 0.96; } 50% { transform: scale(1.12); opacity: 0.75; } }
+      @keyframes al-bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      html[data-motion="paused"] .al-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .al-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#al-bg)" height="250" width="420"></rect>
+<rect fill="url(#al-dots)" height="250" width="420"></rect>
+<g>
+<polygon fill="#0f2347" fill-opacity="0.38" points="210,36 296,79 210,122 124,79"></polygon>
+<polygon fill="#0a1936" fill-opacity="0.5" points="124,79 210,36 210,126 124,169"></polygon>
+<polygon fill="#132952" fill-opacity="0.42" points="210,36 296,79 296,169 210,126"></polygon>
+<polygon fill="#0b1d3d" fill-opacity="0.72" points="124,169 210,126 296,169 210,212"></polygon>
+<g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="0.9">
+<line x1="145.5" x2="231.5" y1="158.2" y2="201.2"></line>
+<line x1="167" x2="253" y1="147.5" y2="190.5"></line>
+<line x1="188.5" x2="274.5" y1="136.7" y2="179.7"></line>
+<line x1="145.5" x2="231.5" y1="179.7" y2="136.7"></line>
+<line x1="167" x2="253" y1="190.5" y2="147.5"></line>
+<line x1="188.5" x2="274.5" y1="201.2" y2="158.2"></line>
+</g>
+<g fill="none" stroke="#60a5fa" stroke-opacity="0.42" stroke-width="1.2">
+<polyline points="124,169 124,79 210,36 296,79 296,169"></polyline>
+<line stroke-dasharray="3 4" stroke-opacity="0.3" x1="210" x2="210" y1="36" y2="126"></line>
+<polygon points="124,169 210,126 296,169 210,212" stroke-opacity="0.5"></polygon>
+</g>
+</g>
+<g class="al-scan-plane">
+<polygon fill="url(#al-plane)" points="124,124 210,81 296,124 210,167" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1"></polygon>
+</g>
+<g>
+<circle cx="210" cy="124" fill="url(#al-shell)" r="60" stroke="#60a5fa" stroke-opacity="0.8" stroke-width="1.6"></circle>
+<g clip-path="url(#al-sphere-clip)" fill="none" stroke="#93c5fd" stroke-opacity="0.22" stroke-width="1">
+<ellipse cx="210" cy="100" rx="55" ry="18"></ellipse>
+<ellipse cx="210" cy="148" rx="55" ry="18"></ellipse>
+<ellipse cx="210" cy="124" rx="28" ry="60"></ellipse>
+</g>
+<g>
+<path d="M210,124 L210,64 A60,60 0 0,1 262,154 Z" fill="#0f172a"></path>
+<g clip-path="url(#al-cut-right)">
+<circle cx="210" cy="124" fill="#22d3ee" r="59"></circle>
+<circle cx="210" cy="124" fill="#3b82f6" r="49"></circle>
+<circle cx="210" cy="124" fill="#8b5cf6" r="39"></circle>
+<circle cx="210" cy="124" fill="#f43f5e" r="29"></circle>
+<circle cx="210" cy="124" fill="#f59e0b" r="19"></circle>
+<circle cx="210" cy="124" fill="#fef08a" r="10"></circle>
+</g>
+<path d="M210,124 L210,64 A60,60 0 0,0 158,154 Z" fill="#091326" opacity="0.22"></path>
+<g clip-path="url(#al-cut-left)">
+<circle cx="210" cy="124" fill="#0ea5e9" fill-opacity="0.92" r="59"></circle>
+<circle cx="210" cy="124" fill="#6366f1" fill-opacity="0.94" r="49"></circle>
+<circle cx="210" cy="124" fill="#c026d3" fill-opacity="0.94" r="39"></circle>
+<circle cx="210" cy="124" fill="#fb7185" r="29"></circle>
+<circle cx="210" cy="124" fill="#fbbf24" r="19"></circle>
+<circle cx="210" cy="124" fill="#fef9c3" r="10"></circle>
+</g>
+<path d="M210,124 L158,154 A60,60 0 0,0 262,154 Z" fill="#0b1830" opacity="0.3"></path>
+<path d="M210,124 L158,154 L210,180 L262,154 Z" fill="#172554" fill-opacity="0.88" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="1"></path>
+<path d="M210,124 L173,145 L210,164 L247,145 Z" fill="#8b5cf6" fill-opacity="0.85"></path>
+<path d="M210,124 L186,138 L210,151 L234,138 Z" fill="#f43f5e" fill-opacity="0.92"></path>
+<path d="M210,124 L198,131 L210,138 L222,131 Z" fill="#fbbf24"></path>
+<circle class="al-core-pulse" cx="210" cy="124" fill="none" r="13" stroke="#fef9c3" stroke-opacity="0.75" stroke-width="1.3"></circle>
+<path d="M210,64 L210,124 L158,154 M210,124 L262,154" fill="none" stroke="#e0f2fe" stroke-linejoin="round" stroke-width="1.6"></path>
+<path d="M210,64 A60,60 0 0,0 158,154 M210,64 A60,60 0 0,1 262,154" fill="none" stroke="#bae6fd" stroke-opacity="0.7" stroke-width="1.5"></path>
+</g>
+</g>
+<g stroke="#e0f2fe" stroke-opacity="0.75" stroke-width="0.9">
+<g class="al-vox-a">
+<polygon fill="#38bdf8" points="104,104 114,99 124,104 114,109"></polygon>
+<polygon fill="#0284c7" points="104,104 114,109 114,119 104,114"></polygon>
+<polygon fill="#0369a1" points="124,104 114,109 114,119 124,114"></polygon>
+</g>
+<g class="al-vox-b">
+<polygon fill="#fb7185" points="300,92 310,87 320,92 310,97"></polygon>
+<polygon fill="#e11d48" points="300,92 310,97 310,107 300,102"></polygon>
+<polygon fill="#be123c" points="320,92 310,97 310,107 320,102"></polygon>
+</g>
+<g class="al-vox-c">
+<polygon fill="#fef08a" points="292,188 300,184 308,188 300,192"></polygon>
+<polygon fill="#f59e0b" points="292,188 300,192 300,200 292,196"></polygon>
+<polygon fill="#b45309" points="308,188 300,192 300,200 308,196"></polygon>
+</g>
+</g>
+<g>
+<line stroke="#67e8f9" stroke-opacity="0.7" stroke-width="1.2" x1="124" x2="124" y1="169" y2="79"></line>
+<polyline fill="none" points="124,169 210,212 296,169" stroke="#67e8f9" stroke-opacity="0.65" stroke-width="1.2"></polyline>
+</g>
+<g>
+<rect fill="#0b152c" height="112" rx="6" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1" width="12" x="348" y="68"></rect>
+<rect fill="url(#al-dose-bar)" height="108" rx="4" width="8" x="350" y="70"></rect>
+<g stroke="#93c5fd" stroke-opacity="0.7" stroke-width="1.1">
+<line x1="364" x2="371" y1="74" y2="74"></line>
+<line x1="364" x2="369" y1="100" y2="100"></line>
+<line x1="364" x2="371" y1="124" y2="124"></line>
+<line x1="364" x2="369" y1="148" y2="148"></line>
+<line x1="364" x2="371" y1="174" y2="174"></line>
+</g>
+</g>
+<g>
+<rect fill="#0a1630" fill-opacity="0.9" height="44" rx="7" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="1" width="60" x="44" y="158"></rect>
+<polyline fill="none" points="52,166 52,194 96,194" stroke="#93c5fd" stroke-opacity="0.5" stroke-width="1"></polyline>
+<path d="M52,170 C64,170 68,174 75,184 C81,192 86,193 95,193" fill="none" stroke="#22d3ee" stroke-linecap="round" stroke-width="1.8"></path>
+<path d="M52,168 C68,168 74,172 80,180 C86,188 90,192 95,192" fill="none" stroke="#fb7185" stroke-dasharray="2 2.5" stroke-linecap="round" stroke-width="1.5"></path>
+</g>
+</svg></div><span>Analytical Lab ↗</span></a></div></div></section></main><footer class="site-footer"><div class="container footer-inner"><strong>Logan Tucker</strong><a href="../index.html#projects">All projects</a></div></footer><script src="../assets/app.js"></script><script src="../assets/showcase.js"></script><script src="../assets/atlas-points.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script><script defer="" src="../assets/edition.js"></script><script defer="" src="../assets/lab.js"></script></body></html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html data-motion="running" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>MedQuery AI · Logan Tucker</title>
+<meta content="Translate a question into a query plan and trace the resulting cohort back to individual synthetic records." name="description"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<link href="../assets/viewer.css" rel="stylesheet"/><link href="../assets/showcase.css" rel="stylesheet"/><link href="../assets/edition.css" rel="stylesheet"/></head>
+<body data-case="medquery" style="--tint:#89e9da">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Logan Tucker portfolio home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">
+<svg fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<circle cx="19" cy="6" fill="#c084fc" r="2.2"></circle>
+<circle cx="5" cy="17" fill="#34d399" r="2.2"></circle>
+</svg>
+</span>
+<span>Logan Tucker</span>
+</a>
+<nav aria-label="Primary">
+<ul class="nav-links" id="primary-nav">
+<li><a href="../index.html">Overview</a></li>
+<li><a aria-current="page" href="../index.html#projects">Projects</a></li>
+<li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+<li><a href="../index.html#workflow">AI Workflow</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button aria-label="Pause looping synthetic previews" aria-pressed="false" class="motion-toggle" data-motion-toggle="" type="button">
+<span aria-hidden="true" class="motion-dot"></span>
+<span class="motion-label">Pause previews</span>
+</button>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu" class="menu-toggle" data-menu-toggle="" type="button">
+<svg aria-hidden="true" fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main id="main-content"><section class="opener"><div class="container"><a class="back" href="../index.html#projects">← Selected work</a><div class="opening"><div><small>01 / JavaScript · Search</small><h1>MedQuery AI</h1><p>Translate a question into a query plan and trace the resulting cohort back to individual synthetic records.</p><div class="jump"><a href="#sandbox">Try the demo ↓</a><a class="outlink" href="https://github.com/sudo-thoth/MedQuery-AI">View source ↗</a></div></div><div aria-hidden="true" class="plate"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="48%" cy="48%" id="medquery-bg" r="74%">
+<stop offset="0%" stop-color="#173230"></stop>
+<stop offset="56%" stop-color="#0b1a1a"></stop>
+<stop offset="100%" stop-color="#050c0c"></stop>
+</radialgradient>
+<lineargradient id="medquery-sheet" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#f2f9f7"></stop>
+<stop offset="100%" stop-color="#d2e4e0"></stop>
+</lineargradient>
+<lineargradient id="medquery-rim" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#e4f2f4"></stop>
+<stop offset="48%" stop-color="#7c969c"></stop>
+<stop offset="100%" stop-color="#364a4f"></stop>
+</lineargradient>
+<lineargradient id="medquery-handle" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#5d3f2a"></stop>
+<stop offset="45%" stop-color="#a8764a"></stop>
+<stop offset="100%" stop-color="#3d2719"></stop>
+</lineargradient>
+<radialgradient cx="35%" cy="32%" id="medquery-glass" r="70%">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.32"></stop>
+<stop offset="55%" stop-color="#7ee8da" stop-opacity="0.1"></stop>
+<stop offset="100%" stop-color="#10524d" stop-opacity="0.28"></stop>
+</radialgradient>
+<lineargradient id="medquery-cross" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#ff7a75"></stop>
+<stop offset="55%" stop-color="#df4343"></stop>
+<stop offset="100%" stop-color="#9e2228"></stop>
+</lineargradient>
+<clippath id="medquery-lens-clip">
+<circle cx="240" cy="118" r="50"></circle>
+</clippath>
+<filter height="150%" id="medquery-shadow" width="150%" x="-25%" y="-25%">
+<fedropshadow dx="0" dy="10" flood-color="#020808" flood-opacity="0.62" stddeviation="9"></fedropshadow>
+</filter>
+<filter height="150%" id="medquery-lens-shadow" width="150%" x="-25%" y="-25%">
+<fedropshadow dx="4" dy="12" flood-color="#031211" flood-opacity="0.58" stddeviation="9"></fedropshadow>
+</filter>
+</defs>
+<rect fill="url(#medquery-bg)" height="250" width="420"></rect>
+<g fill="none" stroke="#4ec9b8" stroke-opacity="0.18" stroke-width="0.8">
+<rect height="226" rx="2" width="396" x="12" y="12"></rect>
+<path d="M12 28 H28 M28 12 V28 M392 12 V28 M408 28 H392 M12 222 H28 M28 238 V222 M392 238 V222 M408 222 H392" stroke-opacity="0.34"></path>
+</g>
+<g stroke="#58ccb9" stroke-opacity="0.09" stroke-width="0.7">
+<line x1="18" x2="402" y1="68" y2="68"></line>
+<line x1="18" x2="402" y1="125" y2="125"></line>
+<line x1="18" x2="402" y1="182" y2="182"></line>
+</g>
+<g filter="url(#medquery-shadow)">
+<rect fill="#214644" height="148" rx="7" stroke="#48a89d" stroke-opacity="0.4" stroke-width="1" transform="rotate(-3 186 128)" width="256" x="58" y="54"></rect>
+<rect fill="url(#medquery-sheet)" height="152" rx="7" stroke="#7ab3ad" stroke-width="1.1" width="264" x="68" y="46"></rect>
+<path d="M68 53 C68 49.1 71.1 46 75 46 L325 46 C328.9 46 332 49.1 332 53 L332 72 L68 72 Z" fill="#1b5c57"></path>
+<rect fill="#e8faf7" fill-opacity="0.9" height="6" rx="3" width="44" x="84" y="56"></rect>
+<rect fill="#8ad8ce" fill-opacity="0.65" height="4.5" rx="2.2" width="38" x="148" y="57"></rect>
+<rect fill="#8ad8ce" fill-opacity="0.65" height="4.5" rx="2.2" width="32" x="206" y="57"></rect>
+<rect fill="#e85a5a" fill-opacity="0.9" height="6" rx="3" width="34" x="282" y="56"></rect>
+<g>
+<rect fill="#d5ebe7" height="24" width="264" x="68" y="96"></rect>
+<rect fill="#caeae4" height="26" width="264" x="68" y="120"></rect>
+<rect fill="#e2f2ef" height="24" width="264" x="68" y="146"></rect>
+<rect fill="#edf6f4" height="24" width="264" x="68" y="170"></rect>
+</g>
+<g stroke="#9dc4be" stroke-width="0.7">
+<line x1="68" x2="332" y1="96" y2="96"></line>
+<line x1="68" x2="332" y1="120" y2="120"></line>
+<line x1="68" x2="332" y1="146" y2="146"></line>
+<line x1="68" x2="332" y1="170" y2="170"></line>
+<line stroke-opacity="0.5" x1="142" x2="142" y1="72" y2="198"></line>
+<line stroke-opacity="0.5" x1="258" x2="258" y1="72" y2="198"></line>
+</g>
+<g fill="#456e6b">
+<rect height="4.5" rx="2" width="44" x="82" y="82"></rect>
+<rect fill="#709794" height="4" rx="2" width="74" x="154" y="82"></rect>
+<rect fill="#35a697" height="6" rx="3" width="36" x="272" y="81"></rect>
+<rect height="4.5" rx="2" width="36" x="82" y="106"></rect>
+<rect fill="#709794" height="4" rx="2" width="84" x="154" y="106"></rect>
+<rect fill="#e0655d" height="6" rx="3" width="42" x="272" y="105"></rect>
+<rect fill="#184d49" height="4.5" rx="2" width="48" x="82" y="131"></rect>
+<rect fill="#2c706a" height="4" rx="2" width="68" x="154" y="131"></rect>
+<rect fill="#2c9c8e" height="6" rx="3" width="38" x="272" y="130"></rect>
+<rect height="4.5" rx="2" width="40" x="82" y="156"></rect>
+<rect fill="#709794" height="4" rx="2" width="78" x="154" y="156"></rect>
+<rect fill="#63b3a9" height="6" rx="3" width="30" x="272" y="155"></rect>
+<rect height="4.5" rx="2" width="46" x="82" y="180"></rect>
+<rect fill="#709794" height="4" rx="2" width="64" x="154" y="180"></rect>
+<rect fill="#35a697" height="6" rx="3" width="40" x="272" y="179"></rect>
+</g>
+<path d="M58 133 H72" stroke="#e85a5a" stroke-linecap="round" stroke-width="1.8"></path>
+<circle cx="54" cy="133" fill="#ff7f7a" r="3"></circle>
+</g>
+<g class="kinetic" filter="url(#medquery-lens-shadow)">
+<g transform="translate(277 155) rotate(45)">
+<rect fill="url(#medquery-rim)" height="16" rx="2" width="14" x="-7" y="0"></rect>
+<rect fill="url(#medquery-handle)" height="58" rx="7" stroke="#29190e" stroke-width="1" width="17" x="-8.5" y="13"></rect>
+<line stroke="#e6ba8a" stroke-linecap="round" stroke-opacity="0.38" stroke-width="1.5" x1="-2.5" x2="-2.5" y1="20" y2="62"></line>
+<rect fill="url(#medquery-rim)" height="6" rx="3" width="17" x="-8.5" y="64"></rect>
+</g>
+<circle cx="240" cy="118" fill="url(#medquery-rim)" r="56" stroke="#1b2c30" stroke-width="1.2"></circle>
+<circle cx="240" cy="118" fill="#0d2625" r="51"></circle>
+<g clip-path="url(#medquery-lens-clip)">
+<rect fill="#e9f7f4" height="112" width="112" x="184" y="62"></rect>
+<rect fill="#cdeee8" height="28" width="112" x="184" y="88"></rect>
+<rect fill="#b7e6dd" height="28" width="112" x="184" y="116"></rect>
+<g stroke="#7ebdb3" stroke-width="1">
+<line x1="184" x2="296" y1="88" y2="88"></line>
+<line x1="184" x2="296" y1="116" y2="116"></line>
+<line x1="184" x2="296" y1="144" y2="144"></line>
+<line stroke-opacity="0.45" x1="216" x2="216" y1="62" y2="174"></line>
+<line stroke-opacity="0.45" x1="264" x2="264" y1="62" y2="174"></line>
+</g>
+<g fill="#5b918b" fill-opacity="0.35">
+<rect height="5" rx="2.5" width="20" x="190" y="74"></rect>
+<rect height="5" rx="2.5" width="20" x="270" y="74"></rect>
+<rect height="5" rx="2.5" width="20" x="190" y="154"></rect>
+<rect height="5" rx="2.5" width="20" x="270" y="154"></rect>
+</g>
+<circle cx="240" cy="118" fill="#ffffff" r="28" stroke="#d9ece8" stroke-width="1.2"></circle>
+<path d="M232 98 H248 V110 H260 V126 H248 V138 H232 V126 H220 V110 H232 Z" fill="url(#medquery-cross)" stroke="#ffffff" stroke-linejoin="round" stroke-width="1.4"></path>
+<path d="M234 101 H246 V108 H234 Z" fill="#ffb8b5" fill-opacity="0.45"></path>
+<circle cx="240" cy="118" fill="url(#medquery-glass)" r="50"></circle>
+<path d="M200 100 A44 44 0 0 1 258 76" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-opacity="0.6" stroke-width="5"></path>
+<path d="M204 110 A38 38 0 0 1 214 92" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-opacity="0.35" stroke-width="2.5"></path>
+</g>
+<circle cx="240" cy="118" fill="none" r="50" stroke="#d6f5f0" stroke-opacity="0.55" stroke-width="1.1"></circle>
+<circle cx="240" cy="118" fill="none" r="56" stroke="#f0fafb" stroke-opacity="0.35" stroke-width="0.9"></circle>
+</g>
+</svg></div></div></div></section><section class="band" id="part2"><div class="container"><div class="meter"><span>02 / Design brief</span><i></i></div><h2>Which records answer the question?</h2><div class="dual"><p>Direct natural language execution against structured records obscures which filters, groupings, and sorts produced a reported count. In a medical data interface, one misinterpreted phrase can silently widen a cohort or drop matching notes. Reviewers need a readable plan step before running any query across synthetic patient records during exploration.</p><div class="insight"><small>Design choice</small><p>MedQuery AI is a JavaScript prototype that compiles plain requests into a previewable database plan prior to execution on synthetic records. Adding a review pause trades one-click speed for transparent verification across single-record summaries, sortable population counts, and reusable searches.</p></div></div></div></section><section class="band" id="part3"><div class="container"><div class="meter"><span>03 / Interface study</span><i></i></div><h2>Three views of MedQuery AI</h2><p>Browser recreation · Sample data</p><div class="stills"><figure><a aria-label="Enlarge sample 1" href="../assets/states/medquery-0.png"><div class="caps">● ● ●</div><img alt="MedQuery AI demo state 1" loading="lazy" src="../assets/states/medquery-0.png"/></a><figcaption>01 / Search plan</figcaption></figure><figure><a aria-label="Enlarge sample 2" href="../assets/states/medquery-1.png"><div class="caps">● ● ●</div><img alt="MedQuery AI demo state 2" loading="lazy" src="../assets/states/medquery-1.png"/></a><figcaption>02 / Matches</figcaption></figure><figure><a aria-label="Enlarge sample 3" href="../assets/states/medquery-2.png"><div class="caps">● ● ●</div><img alt="MedQuery AI demo state 3" loading="lazy" src="../assets/states/medquery-2.png"/></a><figcaption>03 / Source detail</figcaption></figure></div></div></section><section class="band" id="sandbox"><div class="container"><div class="meter"><span>04 / Interactive demo</span><i></i></div><h2>Try it yourself</h2><p class="guide">Start at age 45 and require more than one visit. Two sample records qualify. Open A02, then revise the threshold to see why the earlier list must clear.</p><div class="workbench"><div class="tooltop"><span>● ● ●</span> MedQuery AI <button id="clearSample">Reset</button></div><div id="instrument"></div></div></div></section><section class="band" id="part5"><div class="container"><div class="meter"><span>05 / Architecture</span><i></i></div><h2>Follow the flow</h2><div class="rail"><button aria-pressed="true" data-flow="0" data-value="Age ≥ 45"><small>01</small>Age ≥ 45</button><button aria-pressed="false" data-flow="1" data-value="Multiple visits"><small>02</small>Multiple visits</button><button aria-pressed="false" data-flow="2" data-value="Two results"><small>03</small>Two results</button><button aria-pressed="false" data-flow="3" data-value="Source A02"><small>04</small>Source A02</button></div><div aria-live="polite" class="detailbox"></div></div></section><section class="band" id="part6"><div class="container"><div class="meter"><span>06 / Implementation</span><i></i></div><h2>Inside MedQuery AI</h2><div class="steps"><article><small>01</small><h3>Plan Preview</h3><p>Plain text input translates into an inspectable database plan before querying synthetic records. For a request asking about one treatment group, the reviewer verifies the intended filters and scope prior to seeing computed numbers.</p></article><article><small>02</small><h3>Single Detail</h3><p>Opening an individual synthetic entry gathers overview details, treatment history, trend indicators, and notes in one view. Keeping these sections adjacent lets a reviewer cross-check a treatment adjustment against surrounding notes without switching screens.</p></article><article><small>03</small><h3>Population Views</h3><p>Cohort results present population counts with sorting controls, direct links to each underlying source record, and CSV export. Tying aggregate rows back to individual synthetic entries prevents summary figures from becoming detached from their origin.</p></article><article><small>04</small><h3>Reusable Searches</h3><p>Validated queries are saved as reusable searches so repeat reviews apply identical filter logic across synthetic records. Reusing a vetted plan saves retyping phrasing and reduces drift when sorting population counts or exporting CSV tables.</p></article></div></div></section><section class="band" id="part7"><div class="container"><div class="meter"><span>07 / Test scenario</span><i></i></div><h2>Overbroad Natural Language Filter Running Unchecked</h2><div class="dual"><p>Suppose a prompt about treatment trends drops a cohort filter during translation. A test compares the previewed database plan against expected synthetic record counts, verifies sorting order after execution, confirms source record links resolve, and matches exported CSV rows.</p><div class="insight"><small>What to watch</small><p>Set the age threshold, run the sample and select a result to see its source.</p></div></div></div></section><section class="band" id="part8"><div class="container"><div class="meter"><span>08 / Further reading</span><i></i></div><h2>Related work</h2><div class="follow"><a href="parking-ticket-prototype.html"><div aria-hidden="true" class="plate"><svg aria-label="Animated synthetic preview of the 5-stage parking-ticket flow across mobile nav, login, dashboard, ticket search, details, and payment" class="preview-svg" role="img" viewbox="0 0 420 210">
+<defs>
+<lineargradient id="pk-card-bg" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0%" stop-color="#10112a"></stop>
+<stop offset="100%" stop-color="#070c1b"></stop>
+</lineargradient>
+</defs>
+<rect fill="url(#pk-card-bg)" height="210" width="420"></rect>
+<rect fill="rgba(129,140,248,0.14)" height="26" rx="8" stroke="rgba(129,140,248,0.42)" width="368" x="26" y="40"></rect>
+<rect fill="#c7d2fe" height="8" rx="4" width="46" x="40" y="49"></rect>
+<rect fill="#818cf8" height="8" rx="4" width="24" x="302" y="49"></rect>
+<rect fill="rgba(148,163,184,0.38)" height="8" rx="4" width="24" x="332" y="49"></rect>
+<rect fill="rgba(52,211,153,0.45)" height="8" rx="4" width="20" x="362" y="49"></rect>
+<line class="anim-dash" stroke="#818cf8" stroke-dasharray="6 6" stroke-width="2.2" x1="60" x2="360" y1="118" y2="118"></line>
+<g font-family="ui-monospace, monospace" font-size="8.2" font-weight="700" text-anchor="middle">
+<rect fill="#0d1729" height="44" rx="10" stroke="#22d3ee" stroke-width="1.8" width="66" x="26" y="96"></rect>
+<text fill="#a5f3fc" x="59" y="121">LOGIN</text>
+<rect fill="#0d1729" height="44" rx="10" stroke="#a855f7" stroke-width="1.8" width="66" x="102" y="96"></rect>
+<text fill="#e9d5ff" x="135" y="121">DASH</text>
+<rect fill="#0d1729" height="44" rx="10" stroke="#fbbf24" stroke-width="1.8" width="66" x="178" y="96"></rect>
+<text fill="#fde68a" x="211" y="121">SEARCH</text>
+<rect fill="#0d1729" height="44" rx="10" stroke="#60a5fa" stroke-width="1.8" width="66" x="254" y="96"></rect>
+<text fill="#bfdbfe" x="287" y="121">DETAILS</text>
+<rect fill="#0d1729" height="44" rx="10" stroke="#34d399" stroke-width="1.8" width="64" x="330" y="96"></rect>
+<text fill="#a7f3d0" x="362" y="121">PAY</text>
+</g>
+<circle class="anim-pulse-ring" cx="211" cy="118" fill="none" r="16" stroke="#818cf8" stroke-width="1.5"></circle>
+<rect fill="rgba(52,211,153,0.12)" height="24" rx="9" stroke="rgba(52,211,153,0.38)" width="304" x="58" y="160"></rect>
+<text fill="#a7f3d0" font-family="ui-monospace, monospace" font-size="8.6" font-weight="700" text-anchor="middle" x="210" y="175">MOBILE NAV · ANCHOR FIXES · BOOTSTRAP UI</text>
+</svg></div><span>Parking-Ticket Prototype ↗</span></a><a href="sundara.html"><div aria-hidden="true" class="plate"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="46%" id="sundara-bg" r="74%">
+<stop offset="0%" stop-color="#3a2330"></stop>
+<stop offset="56%" stop-color="#1a121f"></stop>
+<stop offset="100%" stop-color="#0b0810"></stop>
+</radialgradient>
+<lineargradient id="sundara-sky" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#5c2d42"></stop>
+<stop offset="55%" stop-color="#c45c4c"></stop>
+<stop offset="100%" stop-color="#f2b866"></stop>
+</lineargradient>
+<radialgradient cx="50%" cy="72%" id="sundara-sun" r="60%">
+<stop offset="0%" stop-color="#fff4c4"></stop>
+<stop offset="52%" stop-color="#ffd06b"></stop>
+<stop offset="100%" stop-color="#e38636"></stop>
+</radialgradient>
+<lineargradient id="sundara-gold" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#ffe7b3"></stop>
+<stop offset="50%" stop-color="#d4963f"></stop>
+<stop offset="100%" stop-color="#87541c"></stop>
+</lineargradient>
+<lineargradient id="sundara-env-body" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#fbf4e6"></stop>
+<stop offset="100%" stop-color="#dfd0b6"></stop>
+</lineargradient>
+<lineargradient id="sundara-env-flap" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#f6ebd6"></stop>
+<stop offset="100%" stop-color="#d4be9a"></stop>
+</lineargradient>
+<clippath id="sundara-arch-clip">
+<path d="M122 152 L122 104 A88 88 0 0 1 298 104 L298 152 Z"></path>
+</clippath>
+<filter height="150%" id="sundara-shadow" width="150%" x="-25%" y="-25%">
+<fedropshadow dx="0" dy="10" flood-color="#09050b" flood-opacity="0.68" stddeviation="9"></fedropshadow>
+</filter>
+</defs>
+<rect fill="url(#sundara-bg)" height="250" width="420"></rect>
+<g fill="none" stroke="#e0ad60" stroke-opacity="0.22" stroke-width="0.9">
+<rect height="226" rx="2" width="396" x="12" y="12"></rect>
+<rect height="216" rx="1" stroke-opacity="0.1" width="386" x="17" y="17"></rect>
+<rect fill="#d9a14e" fill-opacity="0.55" height="6" stroke="none" width="6" x="10" y="10"></rect>
+<rect fill="#d9a14e" fill-opacity="0.55" height="6" stroke="none" width="6" x="404" y="10"></rect>
+<rect fill="#d9a14e" fill-opacity="0.55" height="6" stroke="none" width="6" x="10" y="234"></rect>
+<rect fill="#d9a14e" fill-opacity="0.55" height="6" stroke="none" width="6" x="404" y="234"></rect>
+</g>
+<g clip-path="url(#sundara-arch-clip)">
+<rect fill="url(#sundara-sky)" height="142" width="184" x="118" y="12"></rect>
+<g stroke="#fff1c4" stroke-opacity="0.34" stroke-width="1.3">
+<line x1="210" x2="112" y1="152" y2="94"></line>
+<line x1="210" x2="132" y1="152" y2="56"></line>
+<line x1="210" x2="168" y1="152" y2="26"></line>
+<line x1="210" x2="210" y1="152" y2="14"></line>
+<line x1="210" x2="252" y1="152" y2="26"></line>
+<line x1="210" x2="288" y1="152" y2="56"></line>
+<line x1="210" x2="308" y1="152" y2="94"></line>
+</g>
+<circle cx="210" cy="152" fill="#f7c46a" fill-opacity="0.35" r="66"></circle>
+<circle cx="210" cy="152" fill="url(#sundara-sun)" r="50"></circle>
+<circle cx="210" cy="152" fill="none" r="34" stroke="#fff7dc" stroke-opacity="0.65" stroke-width="1"></circle>
+</g>
+<path d="M122 152 L122 104 A88 88 0 0 1 298 104 L298 152" fill="none" stroke="url(#sundara-gold)" stroke-width="2.6"></path>
+<path d="M114 152 L114 104 A96 96 0 0 1 306 104 L306 152" fill="none" stroke="#d9a14e" stroke-opacity="0.38" stroke-width="1"></path>
+<g stroke="#d9a14e" stroke-opacity="0.35" stroke-width="1">
+<line x1="48" x2="372" y1="152" y2="152"></line>
+<line stroke-opacity="0.22" x1="66" x2="354" y1="164" y2="164"></line>
+<line stroke-opacity="0.16" x1="88" x2="332" y1="176" y2="176"></line>
+</g>
+<g filter="url(#sundara-shadow)">
+<rect fill="url(#sundara-env-body)" height="92" rx="5" stroke="url(#sundara-gold)" stroke-width="1.3" width="152" x="134" y="124"></rect>
+<polygon fill="#eadcc4" points="134,216 210,164 286,216"></polygon>
+<polygon fill="#e5d5ba" fill-opacity="0.55" points="134,124 210,170 134,216"></polygon>
+<polygon fill="#ccb795" fill-opacity="0.45" points="286,124 210,170 286,216"></polygon>
+<path d="M134 216 L210 164 L286 216" fill="none" stroke="#bda276" stroke-width="0.9"></path>
+<polygon fill="#6b4620" fill-opacity="0.16" points="134,124 286,124 210,178"></polygon>
+<polygon fill="url(#sundara-env-flap)" points="134,124 286,124 210,172" stroke="#c79e5e" stroke-width="1"></polygon>
+<rect fill="none" height="78" rx="2" stroke="#c99a4a" stroke-opacity="0.32" stroke-width="0.8" width="136" x="142" y="131"></rect>
+</g>
+<g class="kinetic">
+<circle cx="210" cy="170" fill="url(#sundara-gold)" r="18" stroke="#fff0cc" stroke-width="1.3"></circle>
+<circle cx="210" cy="170" fill="#a86320" fill-opacity="0.45" r="13.5" stroke="#fde8b8" stroke-width="0.8"></circle>
+<path d="M210 159 L212.2 166.8 L220 166.8 L213.8 171.2 L216 179 L210 174.2 L204 179 L206.2 171.2 L200 166.8 L207.8 166.8 Z" fill="#fff5d6"></path>
+<path d="M104 108 L106 114 L112 116 L106 118 L104 124 L102 118 L96 116 L102 114 Z" fill="#ffe29c"></path>
+<path d="M316 96 L317.8 101.2 L323 103 L317.8 104.8 L316 110 L314.2 104.8 L309 103 L314.2 101.2 Z" fill="#ffe29c"></path>
+<circle cx="210" cy="24" fill="#ffe9b3" r="2.6"></circle>
+</g>
+</svg></div><span>Sundara ↗</span></a></div></div></section></main><footer class="site-footer"><div class="container footer-inner"><strong>Logan Tucker</strong><a href="../index.html#projects">All projects</a></div></footer><script src="../assets/app.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script><script defer="" src="../assets/edition.js"></script><script defer="" src="../assets/lab.js"></script></body></html>

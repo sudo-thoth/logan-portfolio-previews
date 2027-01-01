@@ -48,8 +48,8 @@
       if(b.dataset.reference){
         const row=records.find(r=>r[0]===active), isTest=b.dataset.reference==='test';
         host.querySelector('[data-detail-hint]').textContent=isTest
-          ? row[5]+' is the declared test identifier. Its latest sample run is '+row[3]+'.'
-          : row[5]+' is the referenced function. '+row[6]+' of '+row[7]+' coverable lines were exercised in the sample function.';
+          ? row[6]+' is the declared test identifier. Its latest sample run is '+row[3]+'.'
+          : row[5]+' is the referenced function. '+row[7]+' of '+row[8]+' coverable lines were exercised in the sample function.';
       }
       if(b.dataset.job==='note'){
         const note=host.querySelector('#dashboard-note').value.trim();if(!note)return;

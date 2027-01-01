@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+
+<html data-motion="running" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Cutout Studio · Logan Tucker</title>
+<meta content="Isolate a subject in a screenshot or photo and inspect its edges against a transparent canvas." name="description"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<link href="../assets/viewer.css" rel="stylesheet"/><link href="../assets/showcase.css" rel="stylesheet"/><link href="../assets/edition.css" rel="stylesheet"/></head>
+<body data-case="cutout" style="--tint:#ff9bc2">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Logan Tucker portfolio home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">
+<svg fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<circle cx="19" cy="6" fill="#c084fc" r="2.2"></circle>
+<circle cx="5" cy="17" fill="#34d399" r="2.2"></circle>
+</svg>
+</span>
+<span>Logan Tucker</span>
+</a>
+<nav aria-label="Primary">
+<ul class="nav-links" id="primary-nav">
+<li><a href="../index.html">Overview</a></li>
+<li><a aria-current="page" href="../index.html#projects">Projects</a></li>
+<li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+<li><a href="../index.html#workflow">AI Workflow</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button aria-label="Pause looping synthetic previews" aria-pressed="false" class="motion-toggle" data-motion-toggle="" type="button">
+<span aria-hidden="true" class="motion-dot"></span>
+<span class="motion-label">Pause previews</span>
+</button>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu" class="menu-toggle" data-menu-toggle="" type="button">
+<svg aria-hidden="true" fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main id="main-content"><section class="opener"><div class="container"><a class="back" href="../index.html#projects">← Selected work</a><div class="opening"><div><small>01 / iOS &amp; iPadOS · Vision</small><h1>Cutout Studio</h1><p>Isolate a subject in a screenshot or photo and inspect its edges against a transparent canvas.</p><div class="jump"><a href="#sandbox">Try the demo ↓</a></div></div><div aria-hidden="true" class="plate"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="48%" id="cutout-bg" r="74%">
+<stop offset="0%" stop-color="#202838"></stop>
+<stop offset="56%" stop-color="#10151f"></stop>
+<stop offset="100%" stop-color="#07090e"></stop>
+</radialgradient>
+<pattern height="16" id="cutout-checker" patternunits="userSpaceOnUse" width="16">
+<rect fill="#1e2636" height="16" width="16"></rect>
+<rect fill="#2c374d" height="8" width="8"></rect>
+<rect fill="#2c374d" height="8" width="8" x="8" y="8"></rect>
+</pattern>
+<radialgradient cx="50%" cy="76%" id="cutout-petal-front" r="74%">
+<stop offset="0%" stop-color="#d92d61"></stop>
+<stop offset="52%" stop-color="#ff5e83"></stop>
+<stop offset="100%" stop-color="#ffb8c8"></stop>
+</radialgradient>
+<radialgradient cx="50%" cy="75%" id="cutout-petal-back" r="74%">
+<stop offset="0%" stop-color="#9e1e48"></stop>
+<stop offset="65%" stop-color="#db3d6c"></stop>
+<stop offset="100%" stop-color="#ff8aa6"></stop>
+</radialgradient>
+<radialgradient cx="38%" cy="35%" id="cutout-center" r="65%">
+<stop offset="0%" stop-color="#fff1ad"></stop>
+<stop offset="55%" stop-color="#ffc547"></stop>
+<stop offset="100%" stop-color="#d97b1e"></stop>
+</radialgradient>
+<lineargradient id="cutout-leaf" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#53e3ad"></stop>
+<stop offset="100%" stop-color="#147a5c"></stop>
+</lineargradient>
+<filter height="140%" id="cutout-frame-shadow" width="140%" x="-20%" y="-20%">
+<fedropshadow dx="0" dy="10" flood-color="#020408" flood-opacity="0.68" stddeviation="9"></fedropshadow>
+</filter>
+<filter height="160%" id="cutout-lift-shadow" width="160%" x="-30%" y="-30%">
+<fedropshadow dx="-8" dy="14" flood-color="#05080f" flood-opacity="0.66" stddeviation="7"></fedropshadow>
+</filter>
+</defs>
+<rect fill="url(#cutout-bg)" height="250" width="420"></rect>
+<g fill="none" stroke="#8ea7cf" stroke-opacity="0.16" stroke-width="0.8">
+<rect height="226" rx="2" width="396" x="12" y="12"></rect>
+</g>
+<g filter="url(#cutout-frame-shadow)">
+<rect fill="url(#cutout-checker)" height="182" rx="12" stroke="#536582" stroke-width="1.2" width="232" x="94" y="34"></rect>
+<rect fill="none" height="166" rx="8" stroke="#85a4d4" stroke-opacity="0.18" stroke-width="0.9" width="216" x="102" y="42"></rect>
+</g>
+<g fill="#090c14" fill-opacity="0.48" transform="translate(198 134) scale(0.96)">
+<circle cx="0" cy="-31" r="18"></circle>
+<circle cx="31" cy="0" r="18"></circle>
+<circle cx="0" cy="31" r="18"></circle>
+<circle cx="-31" cy="0" r="18"></circle>
+<circle cx="22" cy="-22" r="17"></circle>
+<circle cx="22" cy="22" r="17"></circle>
+<circle cx="-22" cy="22" r="17"></circle>
+<circle cx="-22" cy="-22" r="17"></circle>
+</g>
+<circle cx="198" cy="134" fill="none" r="52" stroke="#7be0ff" stroke-dasharray="4 4" stroke-opacity="0.5" stroke-width="1.2"></circle>
+<g class="kinetic" filter="url(#cutout-lift-shadow)">
+<g transform="translate(218 117)">
+<path d="M-24 14 C-56 12 -64 40 -42 54 C-20 44 -14 26 -24 14 Z" fill="url(#cutout-leaf)" stroke="#f6f9ff" stroke-linejoin="round" stroke-width="2.4"></path>
+<path d="M-24 18 L-44 46" stroke="#b9ffdf" stroke-linecap="round" stroke-opacity="0.6" stroke-width="1.2"></path>
+<path d="M22 14 C56 10 66 36 44 52 C22 44 14 26 22 14 Z" fill="url(#cutout-leaf)" stroke="#f6f9ff" stroke-linejoin="round" stroke-width="2.4"></path>
+<path d="M22 18 L44 44" stroke="#b9ffdf" stroke-linecap="round" stroke-opacity="0.6" stroke-width="1.2"></path>
+<g stroke="#ffffff" stroke-linejoin="round" stroke-width="2.4">
+<path d="M0 0 C-18 -20 -18 -48 0 -54 C18 -48 18 -20 0 0 Z" fill="url(#cutout-petal-back)" transform="rotate(45)"></path>
+<path d="M0 0 C-18 -20 -18 -48 0 -54 C18 -48 18 -20 0 0 Z" fill="url(#cutout-petal-back)" transform="rotate(135)"></path>
+<path d="M0 0 C-18 -20 -18 -48 0 -54 C18 -48 18 -20 0 0 Z" fill="url(#cutout-petal-back)" transform="rotate(225)"></path>
+<path d="M0 0 C-18 -20 -18 -48 0 -54 C18 -48 18 -20 0 0 Z" fill="url(#cutout-petal-back)" transform="rotate(315)"></path>
+</g>
+<g stroke="#fff9fc" stroke-linejoin="round" stroke-width="2.2">
+<path d="M0 0 C-20 -20 -18 -50 0 -56 C18 -50 20 -20 0 0 Z" fill="url(#cutout-petal-front)"></path>
+<path d="M0 0 C-20 -20 -18 -50 0 -56 C18 -50 20 -20 0 0 Z" fill="url(#cutout-petal-front)" transform="rotate(90)"></path>
+<path d="M0 0 C-20 -20 -18 -50 0 -56 C18 -50 20 -20 0 0 Z" fill="url(#cutout-petal-front)" transform="rotate(180)"></path>
+<path d="M0 0 C-20 -20 -18 -50 0 -56 C18 -50 20 -20 0 0 Z" fill="url(#cutout-petal-front)" transform="rotate(270)"></path>
+</g>
+<circle cx="0" cy="0" fill="url(#cutout-center)" r="15.5" stroke="#fff7dc" stroke-width="1.6"></circle>
+<g fill="#fff5cc">
+<circle cx="-5.5" cy="-4" r="1.7"></circle>
+<circle cx="4.5" cy="-5.5" r="1.5"></circle>
+<circle cx="6" cy="3" r="1.6"></circle>
+<circle cx="-1" cy="6" r="1.6"></circle>
+<circle cx="-7" cy="3.5" r="1.4"></circle>
+<circle cx="0" cy="0" r="1.9"></circle>
+</g>
+</g>
+</g>
+<g fill="none" stroke="#f5f8ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.2">
+<path d="M90 62 V38 C90 33 93 30 98 30 H122"></path>
+<path d="M298 30 H322 C327 30 330 33 330 38 V62"></path>
+<path d="M90 188 V212 C90 217 93 220 98 220 H122"></path>
+<path d="M298 220 H322 C327 220 330 217 330 212 V188"></path>
+</g>
+<g fill="#7be0ff">
+<rect height="4" rx="2" width="28" x="196" y="28"></rect>
+<rect height="4" rx="2" width="28" x="196" y="218"></rect>
+</g>
+</svg></div></div></div></section><section class="band" id="part2"><div class="container"><div class="meter"><span>02 / Design brief</span><i></i></div><h2>What does a clean edge look like?</h2><div class="dual"><p>Quick cutouts on photos and screenshots often fail along complex borders, leaving jagged edges, background halos, or flattened layers that block later adjustment. Heavy desktop editors overload casual screenshot edits with complex toolbars. Users on iOS and iPadOS need Preview-inspired simplicity focused on accurate subject selection, edge handling, and compositing.</p><div class="insight"><small>Design choice</small><p>Cutout Studio targets iOS and iPadOS with Vision powering subject selection, concentrating its editing controls on edges and compositing. On the web, the browser demo uses a predetermined vector subject mask so edge and compositing controls remain immediate.</p></div></div></div></section><section class="band" id="part3"><div class="container"><div class="meter"><span>03 / Interface study</span><i></i></div><h2>Three views of Cutout Studio</h2><p>Browser recreation · Sample data</p><div class="portrait-row native-stills"><figure><a href="../assets/states/cutout-0.png"><img alt="Cutout Studio · Original" src="../assets/states/cutout-0.png"/></a><figcaption>01 / Original</figcaption></figure><figure><a href="../assets/states/cutout-1.png"><img alt="Cutout Studio · Mask" src="../assets/states/cutout-1.png"/></a><figcaption>02 / Mask</figcaption></figure><figure><a href="../assets/states/cutout-2.png"><img alt="Cutout Studio · Edge inspection" src="../assets/states/cutout-2.png"/></a><figcaption>03 / Edge inspection</figcaption></figure></div></div></section><section class="band" id="sandbox"><div class="container"><div class="meter"><span>04 / Interactive demo</span><i></i></div><h2>Try it yourself</h2><p class="guide">Compare the solid background to the transparency grid. Zoom the leaf to examine the narrow stem, where a small masking error is most visible.</p><div class="nativecase"><div class="formats"><button aria-pressed="true">iPhone</button><button aria-pressed="false">iPad</button></div><div class="workbench"><div class="tooltop"><span>● ● ●</span> Cutout Studio <button id="clearSample">Reset</button></div><div id="instrument"></div></div></div></div></section><section class="band" id="part5"><div class="container"><div class="meter"><span>05 / Architecture</span><i></i></div><h2>Follow the flow</h2><div class="rail"><button aria-pressed="true" data-flow="0" data-value="Source layer"><small>01</small>Source layer</button><button aria-pressed="false" data-flow="1" data-value="Subject mask"><small>02</small>Subject mask</button><button aria-pressed="false" data-flow="2" data-value="Transparent area"><small>03</small>Transparent area</button><button aria-pressed="false" data-flow="3" data-value="Stem detail"><small>04</small>Stem detail</button></div><div aria-live="polite" class="detailbox"></div></div></section><section class="band" id="part6"><div class="container"><div class="meter"><span>06 / Implementation</span><i></i></div><h2>Inside Cutout Studio</h2><div class="steps"><article><small>01</small><h3>Subject Selection</h3><p>Vision generates the initial subject mask on iOS and iPadOS photos and screenshots, separating foreground objects from busy backgrounds. Starting from an automatic mask saves tedious manual tracing on everyday product shots and app captures.</p></article><article><small>02</small><h3>Edge inspection</h3><p>Look for the thin stem and spaces around the leaves. Changing the background makes missed areas much easier to spot, particularly where subject and background share a similar color.</p></article><article><small>03</small><h3>Layer Compositing</h3><p>A Preview-inspired interface keeps compositing direct, placing the refined subject against new backdrops with clear framing. Limiting tools to selection, edges, and compositing trades broad filter sprawl for fast screenshot assembly on touch screens.</p></article><article><small>04</small><h3>Browser Mask Demo</h3><p>The portfolio browser demo swaps device-native Vision processing for a predetermined vector subject mask. That explicit tradeoff demonstrates edge and compositing interactions faithfully in any browser without claiming live on-device computer vision runs on the web.</p></article></div></div></section><section class="band" id="part7"><div class="container"><div class="meter"><span>07 / Test scenario</span><i></i></div><h2>Background Halo Appearing After Dark Backdrop Swap</h2><div class="dual"><p>Suppose a bright-bordered screenshot subject moves onto a dark composite backdrop. A test switches backgrounds, inspects contour edges under zoom, confirms the browser demo clearly labels its predetermined vector subject mask, and verifies final cutout alignment stays intact.</p><div class="insight"><small>What to watch</small><p>Toggle the sample mask and inspect the stem at different scales.</p></div></div></div></section><section class="band" id="part8"><div class="container"><div class="meter"><span>08 / Further reading</span><i></i></div><h2>Related work</h2><div class="follow"><a href="brother-app.html"><div aria-hidden="true" class="plate"><svg aria-label="Brother App calendar planning icon" class="ba-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="48%" cy="46%" id="ba-bg" r="76%">
+<stop offset="0%" stop-color="#222b52"></stop>
+<stop offset="56%" stop-color="#11162c"></stop>
+<stop offset="100%" stop-color="#080a16"></stop>
+</radialgradient>
+<lineargradient id="ba-header" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#fb7185"></stop>
+<stop offset="100%" stop-color="#fb923c"></stop>
+</lineargradient>
+<lineargradient id="ba-paper" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#fffbf2"></stop>
+<stop offset="100%" stop-color="#e5dfd1"></stop>
+</lineargradient>
+<lineargradient id="ba-active" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#38bdf8"></stop>
+<stop offset="100%" stop-color="#6366f1"></stop>
+</lineargradient>
+<lineargradient id="ba-ring-metal" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#94a3b8"></stop>
+<stop offset="48%" stop-color="#f8fafc"></stop>
+<stop offset="100%" stop-color="#64748b"></stop>
+</lineargradient>
+<clippath id="ba-card-clip">
+<rect height="150" rx="20" width="176" x="114" y="54"></rect>
+</clippath>
+<style>
+      .ba-stack { transform-box: fill-box; transform-origin: center; animation: ba-float 5.6s ease-in-out infinite; }
+      .ba-badge { transform-box: fill-box; transform-origin: center; animation: ba-bob 4.4s ease-in-out -1.2s infinite; }
+      .ba-pill { transform-box: fill-box; transform-origin: center; animation: ba-bob 4.8s ease-in-out -2.4s infinite; }
+      .ba-pulse { transform-box: fill-box; transform-origin: center; animation: ba-ping 2.8s ease-in-out infinite; }
+      .ba-hand { transform-origin: 298px 170px; animation: ba-tick 12s linear infinite; }
+      @keyframes ba-float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes ba-bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes ba-ping { 0%, 100% { transform: scale(1); opacity: 0.72; } 50% { transform: scale(1.28); opacity: 0.12; } }
+      @keyframes ba-tick { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      html[data-motion="paused"] .ba-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .ba-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#ba-bg)" height="250" width="420"></rect>
+<g fill="#f8fafc" fill-opacity="0.14">
+<circle cx="64" cy="48" r="2.2"></circle>
+<circle cx="352" cy="54" r="3"></circle>
+<circle cx="368" cy="128" r="2"></circle>
+<circle cx="52" cy="182" r="2.5"></circle>
+<circle cx="96" cy="212" r="1.8"></circle>
+<circle cx="346" cy="204" r="2.2"></circle>
+</g>
+<g fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1.2">
+<circle cx="206" cy="128" r="102" stroke-dasharray="4 9"></circle>
+</g>
+<g class="ba-stack">
+<rect fill="#2d3b66" fill-opacity="0.88" height="150" rx="20" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="1" transform="rotate(6 210 133)" width="176" x="122" y="58"></rect>
+<rect fill="#1d2747" height="150" rx="20" stroke="#fb923c" stroke-opacity="0.28" stroke-width="1" transform="rotate(-7 198 135)" width="176" x="110" y="60"></rect>
+<g transform="rotate(-2.5 202 129)">
+<rect fill="#060811" height="150" opacity="0.55" rx="20" width="176" x="118" y="60"></rect>
+<rect fill="url(#ba-paper)" height="150" rx="20" width="176" x="114" y="54"></rect>
+<g clip-path="url(#ba-card-clip)">
+<rect fill="url(#ba-header)" height="44" width="176" x="114" y="54"></rect>
+<rect fill="#fef3c7" fill-opacity="0.22" height="8" width="176" x="114" y="54"></rect>
+<polygon fill="#d6d0c0" points="290,174 290,204 260,204"></polygon>
+<polygon fill="#f5f0e6" points="260,174 290,174 260,204"></polygon>
+</g>
+<rect fill="none" height="150" rx="20" stroke="#fffbf2" stroke-opacity="0.45" stroke-width="1.4" width="176" x="114" y="54"></rect>
+<g>
+<circle cx="156" cy="74" fill="#7c2d12" fill-opacity="0.55" r="6.5"></circle>
+<rect fill="url(#ba-ring-metal)" height="38" rx="6" stroke="#1e293b" stroke-opacity="0.35" stroke-width="1" width="12" x="150" y="38"></rect>
+<circle cx="248" cy="74" fill="#7c2d12" fill-opacity="0.55" r="6.5"></circle>
+<rect fill="url(#ba-ring-metal)" height="38" rx="6" stroke="#1e293b" stroke-opacity="0.35" stroke-width="1" width="12" x="242" y="38"></rect>
+</g>
+<g>
+<rect fill="#dfd9ca" height="20" rx="5.5" width="22" x="132" y="112"></rect>
+<rect fill="#dfd9ca" height="20" rx="5.5" width="22" x="161" y="112"></rect>
+<rect fill="#bae6fd" height="20" rx="5.5" width="22" x="190" y="112"></rect>
+<rect fill="#dfd9ca" height="20" rx="5.5" width="22" x="219" y="112"></rect>
+<rect fill="#bbf7d0" height="20" rx="5.5" width="22" x="248" y="112"></rect>
+<rect fill="#dfd9ca" height="20" rx="5.5" width="22" x="132" y="139"></rect>
+<rect fill="#fed7aa" height="20" rx="5.5" width="22" x="161" y="139"></rect>
+<rect class="ba-pulse" fill="none" height="26" rx="7.5" stroke="#38bdf8" stroke-width="2" width="28" x="187" y="136"></rect>
+<rect fill="url(#ba-active)" height="20" rx="5.5" width="22" x="190" y="139"></rect>
+<path d="M196.2,149.2 L199.6,152.5 L206,145.6" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<rect fill="#dfd9ca" height="20" rx="5.5" width="22" x="219" y="139"></rect>
+<rect fill="#dfd9ca" height="20" rx="5.5" width="22" x="248" y="139"></rect>
+<rect fill="#bbf7d0" height="20" rx="5.5" width="22" x="132" y="166"></rect>
+<rect fill="#dfd9ca" height="20" rx="5.5" width="22" x="161" y="166"></rect>
+<rect fill="#dfd9ca" height="20" rx="5.5" width="22" x="190" y="166"></rect>
+<rect fill="#fecdd3" height="20" rx="5.5" width="22" x="219" y="166"></rect>
+<rect fill="#e9e3d5" height="20" rx="5.5" width="22" x="248" y="166"></rect>
+</g>
+</g>
+</g>
+<g class="ba-pill">
+<g transform="rotate(-7 88 86)">
+<rect fill="#1b264a" height="32" rx="16" stroke="#38bdf8" stroke-opacity="0.72" stroke-width="1.4" width="76" x="52" y="68"></rect>
+<circle cx="69" cy="84" fill="#38bdf8" r="9.5"></circle>
+<path d="M64.8,84.2 L67.8,87.2 L73.2,81.4" fill="none" stroke="#082f49" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path>
+<rect fill="#e0f2fe" height="4" rx="2" width="31" x="85" y="79"></rect>
+<rect fill="#7dd3fc" fill-opacity="0.65" height="3.5" rx="1.75" width="20" x="85" y="87"></rect>
+</g>
+</g>
+<g class="ba-badge">
+<g transform="rotate(4 316 170)">
+<rect fill="#17203d" height="52" rx="14" stroke="#fb923c" stroke-opacity="0.72" stroke-width="1.5" width="96" x="272" y="144"></rect>
+<circle cx="298" cy="170" fill="#0d1326" r="15.5" stroke="#fb7185" stroke-width="2.2"></circle>
+<line class="ba-hand" stroke="#fef3c7" stroke-linecap="round" stroke-width="2" x1="298" x2="298" y1="170" y2="161"></line>
+<line stroke="#fb923c" stroke-linecap="round" stroke-width="2" x1="298" x2="306" y1="170" y2="173"></line>
+<circle cx="298" cy="170" fill="#fb7185" r="2.2"></circle>
+<rect fill="#fef3c7" height="4.5" rx="2.25" width="34" x="322" y="159"></rect>
+<rect fill="#38bdf8" fill-opacity="0.82" height="4" rx="2" width="26" x="322" y="169"></rect>
+<rect fill="#4ade80" fill-opacity="0.78" height="3.5" rx="1.75" width="18" x="322" y="178"></rect>
+</g>
+</g>
+</svg></div><span>Brother App ↗</span></a><a href="luma.html"><div aria-hidden="true" class="plate"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="48%" id="luma-bg" r="74%">
+<stop offset="0%" stop-color="#2b1b42"></stop>
+<stop offset="56%" stop-color="#140d20"></stop>
+<stop offset="100%" stop-color="#08050d"></stop>
+</radialgradient>
+<lineargradient id="luma-film" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#3c3150"></stop>
+<stop offset="50%" stop-color="#231c30"></stop>
+<stop offset="100%" stop-color="#171220"></stop>
+</lineargradient>
+<lineargradient id="luma-stroke" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#ff6b9d"></stop>
+<stop offset="55%" stop-color="#b87aff"></stop>
+<stop offset="100%" stop-color="#ff8fb6"></stop>
+</lineargradient>
+<lineargradient id="luma-barrel" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#dfc8ff"></stop>
+<stop offset="30%" stop-color="#9e64ff"></stop>
+<stop offset="72%" stop-color="#582ca8"></stop>
+<stop offset="100%" stop-color="#311663"></stop>
+</lineargradient>
+<lineargradient id="luma-frame-a" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#573d82"></stop>
+<stop offset="100%" stop-color="#271d3d"></stop>
+</lineargradient>
+<lineargradient id="luma-frame-b" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#7c4a7d"></stop>
+<stop offset="100%" stop-color="#30213f"></stop>
+</lineargradient>
+<filter height="140%" id="luma-shadow" width="140%" x="-20%" y="-20%">
+<fedropshadow dx="0" dy="10" flood-color="#040208" flood-opacity="0.72" stddeviation="9"></fedropshadow>
+</filter>
+</defs>
+<rect fill="url(#luma-bg)" height="250" width="420"></rect>
+<g fill="none" stroke="#a875ff" stroke-opacity="0.16" stroke-width="0.8">
+<rect height="226" rx="2" width="396" x="12" y="12"></rect>
+<path d="M12 28 H28 M28 12 V28 M392 12 V28 M408 28 H392 M12 222 H28 M28 238 V222 M392 238 V222 M408 222 H392" stroke-opacity="0.34"></path>
+</g>
+<g stroke="#c6a3ff" stroke-opacity="0.08" stroke-width="0.7">
+<line x1="20" x2="400" y1="62" y2="62"></line>
+<line x1="20" x2="400" y1="188" y2="188"></line>
+</g>
+<g filter="url(#luma-shadow)" transform="translate(206 134) rotate(-10)">
+<rect fill="url(#luma-film)" height="108" rx="7" stroke="#7c63a6" stroke-opacity="0.58" stroke-width="1.2" width="352" x="-176" y="-54"></rect>
+<line stroke="#120d1a" stroke-width="1.2" x1="-176" x2="176" y1="-34" y2="-34"></line>
+<line stroke="#120d1a" stroke-width="1.2" x1="-176" x2="176" y1="34" y2="34"></line>
+<g fill="#0c0812" stroke="#664f8a" stroke-opacity="0.4" stroke-width="0.6">
+<rect height="9" rx="2" width="12" x="-164" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="-140" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="-116" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="-92" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="-68" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="-44" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="-20" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="4" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="28" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="52" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="76" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="100" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="124" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="148" y="-48"></rect>
+<rect height="9" rx="2" width="12" x="-164" y="39"></rect>
+<rect height="9" rx="2" width="12" x="-140" y="39"></rect>
+<rect height="9" rx="2" width="12" x="-116" y="39"></rect>
+<rect height="9" rx="2" width="12" x="-92" y="39"></rect>
+<rect height="9" rx="2" width="12" x="-68" y="39"></rect>
+<rect height="9" rx="2" width="12" x="-44" y="39"></rect>
+<rect height="9" rx="2" width="12" x="-20" y="39"></rect>
+<rect height="9" rx="2" width="12" x="4" y="39"></rect>
+<rect height="9" rx="2" width="12" x="28" y="39"></rect>
+<rect height="9" rx="2" width="12" x="52" y="39"></rect>
+<rect height="9" rx="2" width="12" x="76" y="39"></rect>
+<rect height="9" rx="2" width="12" x="100" y="39"></rect>
+<rect height="9" rx="2" width="12" x="124" y="39"></rect>
+<rect height="9" rx="2" width="12" x="148" y="39"></rect>
+</g>
+<g>
+<rect fill="url(#luma-frame-a)" height="56" rx="4" stroke="#8c6fc2" stroke-opacity="0.45" stroke-width="0.9" width="74" x="-164" y="-28"></rect>
+<g fill="#d1b8ff" fill-opacity="0.7">
+<rect height="12" rx="1" width="4" x="-152" y="-2"></rect>
+<rect height="28" rx="1" width="4" x="-144" y="-10"></rect>
+<rect height="20" rx="1" width="4" x="-136" y="-6"></rect>
+<rect height="34" rx="1" width="4" x="-128" y="-14"></rect>
+<rect height="16" rx="1" width="4" x="-120" y="-4"></rect>
+<rect height="24" rx="1" width="4" x="-112" y="-8"></rect>
+<rect height="10" rx="1" width="4" x="-104" y="0"></rect>
+</g>
+<rect fill="url(#luma-frame-b)" height="56" rx="4" stroke="#ff8cb5" stroke-opacity="0.55" stroke-width="1" width="76" x="-80" y="-28"></rect>
+<circle cx="-42" cy="-2" fill="#291c3a" r="14" stroke="#e4d0ff" stroke-opacity="0.7" stroke-width="1"></circle>
+<polygon fill="#f7e8ff" points="-46,-9 -34,-2 -46,5"></polygon>
+<rect fill="url(#luma-frame-a)" height="56" rx="4" stroke="#b388ff" stroke-opacity="0.5" stroke-width="0.9" width="76" x="6" y="-28"></rect>
+<path d="M16 14 Q34 -16 52 2 T74 -12" fill="none" stroke="#a6e3ff" stroke-linecap="round" stroke-width="2"></path>
+<rect fill="#d9c6ff" fill-opacity="0.45" height="3.5" rx="1.7" width="56" x="16" y="18"></rect>
+<rect fill="#2a1e3e" height="56" rx="4" stroke="#8c6fc2" stroke-opacity="0.4" stroke-width="0.9" width="72" x="92" y="-28"></rect>
+<rect fill="#3f2d5e" height="28" rx="3" width="48" x="104" y="-14"></rect>
+<rect fill="#e9d8ff" fill-opacity="0.65" height="4" rx="2" width="32" x="112" y="-4"></rect>
+<rect fill="#c79eff" fill-opacity="0.45" height="3.5" rx="1.7" width="22" x="112" y="4"></rect>
+</g>
+<path d="M-164 -28 L164 -28 L164 -10 L-164 4 Z" fill="#ffffff" fill-opacity="0.06"></path>
+</g>
+<path d="M108 168 C134 114 196 100 202 132 C206 154 176 168 156 156 C138 144 150 116 184 114 C216 112 246 122 266 106" fill="none" stroke="url(#luma-stroke)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.4"></path>
+<path d="M108 168 C134 114 196 100 202 132 C206 154 176 168 156 156 C138 144 150 116 184 114 C216 112 246 122 266 106" fill="none" stroke="#ffd6e5" stroke-linecap="round" stroke-opacity="0.72" stroke-width="1.3"></path>
+<g class="kinetic">
+<circle cx="266" cy="106" fill="none" r="6" stroke="#ff99bd" stroke-opacity="0.75" stroke-width="1.3"></circle>
+<circle cx="266" cy="106" fill="none" r="12" stroke="#b87aff" stroke-opacity="0.45" stroke-width="1"></circle>
+<g filter="url(#luma-shadow)" transform="translate(266 106) rotate(-38)">
+<polygon fill="#2c1d45" points="0,0 18,-5 18,5" stroke="#cfaeff" stroke-width="0.8"></polygon>
+<polygon fill="#ff9cc0" points="0,0 7,-2 7,2"></polygon>
+<rect fill="#e8dff5" height="13" rx="1" width="7.5" x="18" y="-6.5"></rect>
+<rect fill="url(#luma-barrel)" height="17" rx="4" stroke="#29124d" stroke-width="0.9" width="84" x="25.5" y="-8.5"></rect>
+<line stroke="#f6eeff" stroke-linecap="round" stroke-opacity="0.65" stroke-width="2" x1="32" x2="100" y1="-4.5" y2="-4.5"></line>
+<rect fill="#ff8fb6" height="17" width="4" x="44" y="-8.5"></rect>
+<rect fill="#ecdfff" height="3.2" rx="1.4" width="18" x="64" y="-10"></rect>
+<path d="M109.5 -8.5 H114 C118 -8.5 120 -5 120 0 C120 5 118 8.5 114 8.5 H109.5 Z" fill="#e7d6ff"></path>
+</g>
+</g>
+</svg></div><span>Luma ↗</span></a></div></div></section></main><footer class="site-footer"><div class="container footer-inner"><strong>Logan Tucker</strong><a href="../index.html#projects">All projects</a></div></footer><script src="../assets/app.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script><script defer="" src="../assets/edition.js"></script><script defer="" src="../assets/lab.js"></script></body></html>

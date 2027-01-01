@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html data-motion="running" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Voice QA Lab · Logan Tucker</title>
+<meta content="Test scheduling conversations with simulated callers, timed interruptions and repeatable scenarios." name="description"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<link href="../assets/viewer.css" rel="stylesheet"/><link href="../assets/showcase.css" rel="stylesheet"/><link href="../assets/edition.css" rel="stylesheet"/></head>
+<body data-case="voice-lab" style="--tint:#85e3cd">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Logan Tucker portfolio home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">
+<svg fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<circle cx="19" cy="6" fill="#c084fc" r="2.2"></circle>
+<circle cx="5" cy="17" fill="#34d399" r="2.2"></circle>
+</svg>
+</span>
+<span>Logan Tucker</span>
+</a>
+<nav aria-label="Primary">
+<ul class="nav-links" id="primary-nav">
+<li><a href="../index.html">Overview</a></li>
+<li><a aria-current="page" href="../index.html#projects">Projects</a></li>
+<li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+<li><a href="../index.html#workflow">AI Workflow</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button aria-label="Pause looping synthetic previews" aria-pressed="false" class="motion-toggle" data-motion-toggle="" type="button">
+<span aria-hidden="true" class="motion-dot"></span>
+<span class="motion-label">Pause previews</span>
+</button>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu" class="menu-toggle" data-menu-toggle="" type="button">
+<svg aria-hidden="true" fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main id="main-content"><section class="opener"><div class="container"><a class="back" href="../index.html#projects">← Selected work</a><div class="opening"><div><small>01 / Python · Speech evaluation</small><h1>Voice QA Lab</h1><p>Test scheduling conversations with simulated callers, timed interruptions and repeatable scenarios.</p><div class="jump"><a href="#sandbox">Try the demo ↓</a></div></div><div aria-hidden="true" class="plate"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="46%" id="voice-lab-bg" r="74%">
+<stop offset="0%" stop-color="#252834"></stop>
+<stop offset="56%" stop-color="#11131a"></stop>
+<stop offset="100%" stop-color="#07080c"></stop>
+</radialgradient>
+<lineargradient id="voice-lab-metal" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#3a404f"></stop>
+<stop offset="28%" stop-color="#bcc6d6"></stop>
+<stop offset="52%" stop-color="#768194"></stop>
+<stop offset="82%" stop-color="#2c3240"></stop>
+<stop offset="100%" stop-color="#586173"></stop>
+</lineargradient>
+<lineargradient id="voice-lab-brass" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#f7dfa4"></stop>
+<stop offset="50%" stop-color="#c99a52"></stop>
+<stop offset="100%" stop-color="#785420"></stop>
+</lineargradient>
+<pattern height="8" id="voice-lab-mesh" patternunits="userSpaceOnUse" width="8">
+<rect fill="#1e222e" height="8" width="8"></rect>
+<path d="M0 4 L4 0 L8 4 L4 8 Z" fill="none" stroke="#c8ab73" stroke-opacity="0.52" stroke-width="0.9"></path>
+<circle cx="4" cy="4" fill="#0d1016" r="1"></circle>
+</pattern>
+<lineargradient id="voice-lab-glass" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"></stop>
+<stop offset="35%" stop-color="#ffffff" stop-opacity="0"></stop>
+<stop offset="100%" stop-color="#000000" stop-opacity="0.45"></stop>
+</lineargradient>
+<clippath id="voice-lab-grille-clip">
+<rect height="86" rx="30" width="60" x="180" y="50"></rect>
+</clippath>
+<filter height="150%" id="voice-lab-shadow" width="150%" x="-25%" y="-25%">
+<fedropshadow dx="0" dy="10" flood-color="#020306" flood-opacity="0.72" stddeviation="9"></fedropshadow>
+</filter>
+</defs>
+<rect fill="url(#voice-lab-bg)" height="250" width="420"></rect>
+<g fill="none" stroke="#d9b77a" stroke-opacity="0.16" stroke-width="0.8">
+<rect height="226" rx="2" width="396" x="12" y="12"></rect>
+<path d="M12 28 H28 M28 12 V28 M392 12 V28 M408 28 H392 M12 222 H28 M28 238 V222 M392 238 V222 M408 222 H392" stroke-opacity="0.32"></path>
+</g>
+<line stroke="#d9b77a" stroke-dasharray="3 5" stroke-opacity="0.08" stroke-width="0.8" x1="210" x2="210" y1="22" y2="228"></line>
+<g filter="url(#voice-lab-shadow)">
+<rect fill="#0d1017" height="154" rx="6" stroke="#475166" stroke-width="1.2" width="44" x="56" y="48"></rect>
+<rect fill="#0d1017" height="154" rx="6" stroke="#475166" stroke-width="1.2" width="44" x="320" y="48"></rect>
+<g>
+<rect fill="#2cc98d" height="8" rx="1.5" width="28" x="64" y="186"></rect>
+<rect fill="#2cc98d" height="8" rx="1.5" width="28" x="64" y="174"></rect>
+<rect fill="#35d99a" height="8" rx="1.5" width="28" x="64" y="162"></rect>
+<rect fill="#35d99a" height="8" rx="1.5" width="28" x="64" y="150"></rect>
+<rect fill="#46e3a6" height="8" rx="1.5" width="28" x="64" y="138"></rect>
+<rect fill="#46e3a6" height="8" rx="1.5" width="28" x="64" y="126"></rect>
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="64" y="114"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="64" y="102"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="64" y="90"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="64" y="78"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="64" y="66"></rect>
+<rect fill="#2cc98d" height="8" rx="1.5" width="28" x="328" y="186"></rect>
+<rect fill="#2cc98d" height="8" rx="1.5" width="28" x="328" y="174"></rect>
+<rect fill="#35d99a" height="8" rx="1.5" width="28" x="328" y="162"></rect>
+<rect fill="#35d99a" height="8" rx="1.5" width="28" x="328" y="150"></rect>
+<rect fill="#46e3a6" height="8" rx="1.5" width="28" x="328" y="138"></rect>
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="328" y="126"></rect>
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="328" y="114"></rect>
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="328" y="102"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="328" y="90"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="328" y="78"></rect>
+<rect fill="#212836" height="8" rx="1.5" width="28" x="328" y="66"></rect>
+</g>
+<g class="kinetic">
+<rect fill="#f2c45a" height="8" rx="1.5" width="28" x="64" y="102"></rect>
+<rect fill="#f58a51" height="8" rx="1.5" width="28" x="64" y="90"></rect>
+<rect fill="#f05c65" fill-opacity="0.88" height="8" rx="1.5" width="28" x="64" y="66"></rect>
+<rect fill="#f58a51" height="8" rx="1.5" width="28" x="328" y="90"></rect>
+<rect fill="#f05c65" height="8" rx="1.5" width="28" x="328" y="78"></rect>
+<g fill="none" stroke-linecap="round">
+<path d="M150 74 A58 58 0 0 0 150 132" stroke="#5ec7e8" stroke-dasharray="18 8" stroke-opacity="0.72" stroke-width="1.8"></path>
+<path d="M134 62 A76 76 0 0 0 134 144" stroke="#5ec7e8" stroke-dasharray="10 10" stroke-opacity="0.4" stroke-width="1.2"></path>
+<path d="M270 74 A58 58 0 0 1 270 132" stroke="#f2c45a" stroke-dasharray="16 9" stroke-opacity="0.72" stroke-width="1.8"></path>
+<path d="M286 62 A76 76 0 0 1 286 144" stroke="#f2c45a" stroke-dasharray="10 10" stroke-opacity="0.4" stroke-width="1.2"></path>
+</g>
+</g>
+<path d="M162 110 C162 152 178 172 210 172 C242 172 258 152 258 110" fill="none" stroke="url(#voice-lab-metal)" stroke-linecap="round" stroke-width="6.5"></path>
+<rect fill="url(#voice-lab-brass)" height="16" rx="3" width="12" x="155" y="102"></rect>
+<rect fill="url(#voice-lab-brass)" height="16" rx="3" width="12" x="253" y="102"></rect>
+<rect fill="url(#voice-lab-metal)" height="32" rx="3" width="14" x="203" y="172"></rect>
+<path d="M174 210 C174 202 190 198 210 198 C230 198 246 202 246 210 L246 216 L174 216 Z" fill="url(#voice-lab-metal)" stroke="#232833" stroke-width="1"></path>
+<line stroke="#e4ebf5" stroke-opacity="0.35" stroke-width="1" x1="176" x2="244" y1="208" y2="208"></line>
+<rect fill="#1b1f29" height="86" rx="30" stroke="url(#voice-lab-brass)" stroke-width="2" width="60" x="180" y="50"></rect>
+<g clip-path="url(#voice-lab-grille-clip)">
+<rect fill="url(#voice-lab-mesh)" height="86" width="60" x="180" y="50"></rect>
+<rect fill="url(#voice-lab-glass)" height="86" width="60" x="180" y="50"></rect>
+<rect fill="url(#voice-lab-brass)" height="5" width="60" x="180" y="108"></rect>
+<rect fill="url(#voice-lab-brass)" fill-opacity="0.72" height="60" width="6" x="207" y="48"></rect>
+</g>
+<rect fill="url(#voice-lab-metal)" height="56" rx="7" stroke="#242936" stroke-width="1" width="54" x="183" y="128"></rect>
+<rect fill="url(#voice-lab-brass)" height="7" rx="2" width="54" x="183" y="124"></rect>
+<rect fill="#1a1f29" height="24" rx="3" stroke="#647085" stroke-width="0.9" width="22" x="199" y="142"></rect>
+<circle cx="210" cy="150" fill="#3ee0a2" r="3"></circle>
+<rect fill="#9ea8ba" height="4" rx="1.5" width="10" x="205" y="157"></rect>
+</g>
+<g fill="#8c96a8" fill-opacity="0.75">
+<circle cx="78" cy="57" r="1.8"></circle>
+<circle cx="342" cy="57" r="1.8"></circle>
+<rect height="3" rx="1.5" width="28" x="64" y="210"></rect>
+<rect height="3" rx="1.5" width="28" x="328" y="210"></rect>
+</g>
+</svg></div></div></div></section><section class="band" id="part2"><div class="container"><div class="meter"><span>02 / Design brief</span><i></i></div><h2>Where does an interruption begin?</h2><div class="dual"><p>Testing scheduling voice workflows with ad hoc live calls makes regressions hard to reproduce and introduces avoidable risk around real patient conversations. Teams struggle to catch awkward pauses, clipped handoffs, or simultaneous speech across inconsistent tests. Repeatable evaluation requires scripted scenarios, simulated speakers, stereo timing measurements, and comparable batch reports.</p><div class="insight"><small>Design choice</small><p>This Python voice QA lab drives simulated patient and clinic roles from declarative YAML scheduling scenarios. Running offline synthetic sessions trades live network acoustics for repeatable call execution, transcription, stereo overlap metrics, cadence evaluation, and batch reporting without real data.</p></div></div></div></section><section class="band" id="part3"><div class="container"><div class="meter"><span>03 / Interface study</span><i></i></div><h2>Three views of Voice QA Lab</h2><p>Browser recreation · Sample data</p><div class="stills"><figure><a aria-label="Enlarge sample 1" href="../assets/states/voice-lab-0.png"><div class="caps">● ● ●</div><img alt="Voice QA Lab demo state 1" loading="lazy" src="../assets/states/voice-lab-0.png"/></a><figcaption>01 / Interruption</figcaption></figure><figure><a aria-label="Enlarge sample 2" href="../assets/states/voice-lab-1.png"><div class="caps">● ● ●</div><img alt="Voice QA Lab demo state 2" loading="lazy" src="../assets/states/voice-lab-1.png"/></a><figcaption>02 / Clean handoff</figcaption></figure><figure><a aria-label="Enlarge sample 3" href="../assets/states/voice-lab-2.png"><div class="caps">● ● ●</div><img alt="Voice QA Lab demo state 3" loading="lazy" src="../assets/states/voice-lab-2.png"/></a><figcaption>03 / Silence</figcaption></figure></div></div></section><section class="band" id="sandbox"><div class="container"><div class="meter"><span>04 / Interactive demo</span><i></i></div><h2>Try it yourself</h2><p class="guide">Move the offset from 35 to 75. Each increment is 10 milliseconds. At 75, the second turn begins exactly when the first ends. Beyond that point, silence grows.</p><div class="workbench"><div class="tooltop"><span>● ● ●</span> Voice QA Lab <button id="clearSample">Reset</button></div><div id="instrument"></div></div></div></section><section class="band" id="part5"><div class="container"><div class="meter"><span>05 / Architecture</span><i></i></div><h2>Follow the flow</h2><div class="rail"><button aria-pressed="true" data-flow="0" data-value="Speaker A at 0 ms"><small>01</small>Speaker A at 0 ms</button><button aria-pressed="false" data-flow="1" data-value="Speaker B at 350 ms"><small>02</small>Speaker B at 350 ms</button><button aria-pressed="false" data-flow="2" data-value="400 ms overlap"><small>03</small>400 ms overlap</button><button aria-pressed="false" data-flow="3" data-value="Handoff at 750 ms"><small>04</small>Handoff at 750 ms</button></div><div aria-live="polite" class="detailbox"></div></div></section><section class="band" id="part6"><div class="container"><div class="meter"><span>06 / Implementation</span><i></i></div><h2>Inside Voice QA Lab</h2><div class="steps"><article><small>01</small><h3>YAML Scenarios</h3><p>Scheduling test cases live in readable YAML definitions specifying simulated patient and clinic roles. Externalizing scenario scripts lets reviewers inspect expected turns and tweak edge cases such as rescheduling requests before launching a batch run.</p></article><article><small>02</small><h3>Call Runner</h3><p>The call runner executes each scripted interaction between simulated patient and clinic participants and captures session output for transcription. Keeping real calls and patient data completely out of the showcase guarantees safe, repeatable portfolio demonstrations.</p></article><article><small>03</small><h3>Overlap And Cadence</h3><p>Separate stereo channels allow exact detection of simultaneous speech overlap alongside turn-taking cadence measurements. Measuring audio timing alongside transcripts catches rushed interruptions that a text-only transcription review misses during a simulated clinic scheduling exchange.</p></article><article><small>04</small><h3>Evaluation And Reports</h3><p>Evaluation checks score each simulated session across scenario expectations, transcription quality, stereo overlap, and pacing cadence. Aggregated batch reports summarize results across many YAML cases so timing regressions stand out clearly between consecutive lab runs.</p></article></div></div></section><section class="band" id="part7"><div class="container"><div class="meter"><span>07 / Test scenario</span><i></i></div><h2>Stereo Overlap Hidden Inside Merged Transcript</h2><div class="dual"><p>Suppose the simulated clinic speaker interrupts the simulated patient mid-sentence during a YAML scheduling scenario. A test checks that stereo overlap metrics flag the collision, cadence evaluation records the pacing shift, and the batch report highlights the affected synthetic run.</p><div class="insight"><small>What to watch</small><p>Move the second speaker’s starting time to measure overlap or silence.</p></div></div></div></section><section class="band" id="part8"><div class="container"><div class="meter"><span>08 / Further reading</span><i></i></div><h2>Related work</h2><div class="follow"><a href="locklab-discord.html"><div aria-hidden="true" class="plate"><svg aria-label="LockLab Discord bot multi-channel message stack" class="ld-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="48%" id="ld-bg" r="76%">
+<stop offset="0%" stop-color="#202556"></stop>
+<stop offset="56%" stop-color="#0f122b"></stop>
+<stop offset="100%" stop-color="#070814"></stop>
+</radialgradient>
+<lineargradient id="ld-card" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#1d234d"></stop>
+<stop offset="100%" stop-color="#111533"></stop>
+</lineargradient>
+<lineargradient id="ld-bot" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#818cf8"></stop>
+<stop offset="100%" stop-color="#4f46e5"></stop>
+</lineargradient>
+<pattern height="16" id="ld-dots" patternunits="userSpaceOnUse" width="16">
+<circle cx="8" cy="8" fill="#818cf8" fill-opacity="0.16" r="0.75"></circle>
+</pattern>
+<style>
+      .ld-lane-1 { animation: ld-float 4.8s ease-in-out infinite; }
+      .ld-lane-2 { animation: ld-float 4.8s ease-in-out -1.1s infinite; }
+      .ld-lane-3 { animation: ld-float 4.8s ease-in-out -2.2s infinite; }
+      .ld-flow { stroke-dasharray: 12 22; animation: ld-dash 2.2s linear infinite; }
+      .ld-eye { animation: ld-blink 4.2s ease-in-out infinite; }
+      .ld-bar-pulse { animation: ld-shimmer 2.8s ease-in-out infinite; }
+      @keyframes ld-float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+      @keyframes ld-dash { from { stroke-dashoffset: 34; } to { stroke-dashoffset: 0; } }
+      @keyframes ld-blink { 0%, 46%, 54%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+      @keyframes ld-shimmer { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.45; } }
+      html[data-motion="paused"] .ld-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .ld-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#ld-bg)" height="250" width="420"></rect>
+<rect fill="url(#ld-dots)" height="250" width="420"></rect>
+<g fill="none" stroke="#818cf8" stroke-opacity="0.14" stroke-width="1">
+<circle cx="80" cy="144" r="64"></circle>
+<circle cx="80" cy="144" r="98" stroke-dasharray="3 8"></circle>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M84,132 L84,72 L116,72" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="2.2"></path>
+<path d="M84,132 L138,125" stroke="#818cf8" stroke-opacity="0.35" stroke-width="2.2"></path>
+<path d="M84,166 L84,178 L166,178" stroke="#34d399" stroke-opacity="0.35" stroke-width="2.2"></path>
+<path class="ld-flow" d="M84,132 L84,72 L116,72" stroke="#22d3ee" stroke-width="2.2"></path>
+<path class="ld-flow" d="M84,132 L138,125" stroke="#818cf8" stroke-width="2.2"></path>
+<path class="ld-flow" d="M84,166 L84,178 L166,178" stroke="#34d399" stroke-width="2.2"></path>
+</g>
+<g>
+<line stroke="#818cf8" stroke-linecap="round" stroke-width="3" x1="84" x2="84" y1="118" y2="128"></line>
+<circle cx="84" cy="115" fill="#22d3ee" r="4"></circle>
+<rect fill="url(#ld-bot)" height="44" rx="16" stroke="#c7d2fe" stroke-opacity="0.7" stroke-width="1.6" width="60" x="54" y="128"></rect>
+<polygon fill="#4f46e5" points="70,170 62,182 82,172"></polygon>
+<rect fill="#0f122b" height="22" rx="9" width="40" x="64" y="138"></rect>
+<circle class="ld-eye" cx="76" cy="149" fill="#22d3ee" r="4.2"></circle>
+<circle class="ld-eye" cx="92" cy="149" fill="#34d399" r="4.2"></circle>
+</g>
+<g class="ld-lane-1">
+<rect fill="url(#ld-card)" height="54" rx="11" stroke="#22d3ee" stroke-opacity="0.72" stroke-width="1.6" width="194" x="116" y="42"></rect>
+<rect fill="#22d3ee" height="54" rx="4" width="8" x="116" y="42"></rect>
+<g stroke="#22d3ee" stroke-linecap="round" stroke-width="2.2">
+<line x1="138" x2="136" y1="56" y2="70"></line>
+<line x1="146" x2="144" y1="56" y2="70"></line>
+<line x1="133" x2="149" y1="60" y2="60"></line>
+<line x1="132" x2="148" y1="66" y2="66"></line>
+</g>
+<rect class="ld-bar-pulse" fill="#67e8f9" height="6" rx="3" width="96" x="160" y="55"></rect>
+<rect fill="#475585" height="5" rx="2.5" width="68" x="160" y="67"></rect>
+<rect fill="#343d70" height="4.5" rx="2.25" width="112" x="160" y="77"></rect>
+<circle cx="292" cy="58" fill="#22d3ee" r="5"></circle>
+</g>
+<g stroke="#fbbf24" stroke-dasharray="4 4" stroke-opacity="0.55" stroke-width="1.2">
+<line x1="136" x2="352" y1="100" y2="100"></line>
+<line x1="158" x2="372" y1="148" y2="148"></line>
+</g>
+<g class="ld-lane-2">
+<rect fill="#070814" height="54" opacity="0.55" rx="11" transform="translate(0 5)" width="194" x="140" y="96"></rect>
+<rect fill="url(#ld-card)" height="54" rx="11" stroke="#818cf8" stroke-opacity="0.82" stroke-width="1.6" width="194" x="140" y="96"></rect>
+<rect fill="#818cf8" height="54" rx="4" width="8" x="140" y="96"></rect>
+<g transform="translate(164 123)">
+<path d="M-5,-2 L-5,-5 A5,5 0 0,1 5,-5 L5,-2" fill="none" stroke="#c7d2fe" stroke-linecap="round" stroke-width="2"></path>
+<rect fill="#818cf8" height="12" rx="3" width="15" x="-7.5" y="-2"></rect>
+<circle cx="0" cy="4" fill="#0f122b" r="2"></circle>
+</g>
+<rect fill="#c7d2fe" height="6" rx="3" width="84" x="184" y="109"></rect>
+<rect fill="#4f46e5" fill-opacity="0.65" height="5" rx="2.5" width="106" x="184" y="121"></rect>
+<rect fill="#fbbf24" fill-opacity="0.85" height="4.5" rx="2.25" width="58" x="184" y="131"></rect>
+<rect fill="#171b40" height="16" rx="5" stroke="#fbbf24" stroke-width="1.5" width="16" x="306" y="108"></rect>
+<circle cx="314" cy="116" fill="#fbbf24" r="3"></circle>
+</g>
+<g class="ld-lane-3">
+<rect fill="#050610" height="56" opacity="0.62" rx="11" transform="translate(0 6)" width="196" x="166" y="150"></rect>
+<rect fill="url(#ld-card)" height="56" rx="11" stroke="#34d399" stroke-opacity="0.88" stroke-width="1.8" width="196" x="166" y="150"></rect>
+<rect fill="#34d399" height="56" rx="4" width="8" x="166" y="150"></rect>
+<circle cx="192" cy="178" fill="#34d399" r="10.5"></circle>
+<path d="M187,178.4 L190.4,181.8 L197,174.6" fill="none" stroke="#052e16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<rect fill="#6ee7b7" height="6" rx="3" width="112" x="212" y="164"></rect>
+<rect fill="#475585" height="5" rx="2.5" width="88" x="212" y="176"></rect>
+<rect fill="#34d399" fill-opacity="0.78" height="4.5" rx="2.25" width="54" x="212" y="186"></rect>
+<polygon fill="#4ade80" points="342,168 350,176 342,184 334,176" stroke="#0f122b" stroke-width="1.4"></polygon>
+</g>
+</svg></div><span>LockLab Discord bot ↗</span></a><a href="wumpus.html"><div aria-hidden="true" class="plate"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="48%" id="wumpus-bg" r="74%">
+<stop offset="0%" stop-color="#29213c"></stop>
+<stop offset="56%" stop-color="#120f1c"></stop>
+<stop offset="100%" stop-color="#06050b"></stop>
+</radialgradient>
+<lineargradient id="wumpus-tile-top" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#48415e"></stop>
+<stop offset="100%" stop-color="#2d273d"></stop>
+</lineargradient>
+<lineargradient id="wumpus-tile-alt" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#3c3550"></stop>
+<stop offset="100%" stop-color="#231e30"></stop>
+</lineargradient>
+<lineargradient id="wumpus-start" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#f7c868"></stop>
+<stop offset="100%" stop-color="#b86d24"></stop>
+</lineargradient>
+<lineargradient id="wumpus-hazard" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#d9454e"></stop>
+<stop offset="100%" stop-color="#6b1a29"></stop>
+</lineargradient>
+<lineargradient id="wumpus-arrow-head" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#ffffff"></stop>
+<stop offset="55%" stop-color="#b9cbe3"></stop>
+<stop offset="100%" stop-color="#5d728f"></stop>
+</lineargradient>
+<filter height="140%" id="wumpus-shadow" width="140%" x="-20%" y="-20%">
+<fedropshadow dx="0" dy="12" flood-color="#020105" flood-opacity="0.78" stddeviation="10"></fedropshadow>
+</filter>
+</defs>
+<rect fill="url(#wumpus-bg)" height="250" width="420"></rect>
+<g fill="none" stroke="#e0a958" stroke-opacity="0.16" stroke-width="0.8">
+<rect height="226" rx="2" width="396" x="12" y="12"></rect>
+<path d="M12 28 H28 M28 12 V28 M392 12 V28 M408 28 H392 M12 222 H28 M28 238 V222 M392 238 V222 M408 222 H392" stroke-opacity="0.34"></path>
+</g>
+<g fill="#f0c476" fill-opacity="0.45">
+<polygon points="210,20 214,27 210,34 206,27"></polygon>
+<polygon points="210,216 214,223 210,230 206,223"></polygon>
+<polygon points="28,125 35,121 42,125 35,129"></polygon>
+<polygon points="378,125 385,121 392,125 385,129"></polygon>
+</g>
+<g filter="url(#wumpus-shadow)">
+<polygon fill="#1e1929" points="66,124 210,196 210,212 66,140" stroke="#473e5c" stroke-width="0.8"></polygon>
+<polygon fill="#120f1a" points="210,196 354,124 354,140 210,212" stroke="#362e47" stroke-width="0.8"></polygon>
+<g stroke="#645880" stroke-linejoin="round" stroke-width="0.9">
+<polygon fill="url(#wumpus-tile-top)" points="210,52 246,70 210,88 174,70"></polygon>
+<polygon fill="url(#wumpus-tile-alt)" points="246,70 282,88 246,106 210,88"></polygon>
+<polygon fill="url(#wumpus-hazard)" points="282,88 318,106 282,124 246,106"></polygon>
+<polygon fill="url(#wumpus-tile-top)" points="318,106 354,124 318,142 282,124"></polygon>
+<polygon fill="#0d0a14" points="174,70 210,88 174,106 138,88"></polygon>
+<polygon fill="url(#wumpus-tile-top)" points="210,88 246,106 210,124 174,106"></polygon>
+<polygon fill="url(#wumpus-tile-alt)" points="246,106 282,124 246,142 210,124"></polygon>
+<polygon fill="url(#wumpus-tile-top)" points="282,124 318,142 282,160 246,142"></polygon>
+<polygon fill="url(#wumpus-tile-top)" points="138,88 174,106 138,124 102,106"></polygon>
+<polygon fill="url(#wumpus-tile-alt)" points="174,106 210,124 174,142 138,124"></polygon>
+<polygon fill="url(#wumpus-tile-top)" points="210,124 246,142 210,160 174,142"></polygon>
+<polygon fill="url(#wumpus-tile-alt)" points="246,142 282,160 246,178 210,160"></polygon>
+<polygon fill="url(#wumpus-tile-alt)" points="102,106 138,124 102,142 66,124"></polygon>
+<polygon fill="url(#wumpus-tile-top)" points="138,124 174,142 138,160 102,142"></polygon>
+<polygon fill="url(#wumpus-start)" points="174,142 210,160 174,178 138,160"></polygon>
+<polygon fill="url(#wumpus-tile-top)" points="210,160 246,178 210,196 174,178"></polygon>
+</g>
+<polygon fill="#050308" points="174,77 196,88 174,99 152,88" stroke="#3c2f54" stroke-width="0.9"></polygon>
+<polygon fill="#020103" points="174,84 184,89 174,94 164,89"></polygon>
+<g transform="translate(138 106)">
+<polygon fill="#5e5578" points="0,-38 30,-23 0,-8 -30,-23" stroke="#857aa3" stroke-width="0.8"></polygon>
+<polygon fill="#3a334d" points="-30,-23 0,-8 0,14 -30,-1" stroke="#5c5275" stroke-width="0.7"></polygon>
+<polygon fill="#252033" points="0,-8 30,-23 30,-1 0,14" stroke="#4c4361" stroke-width="0.7"></polygon>
+</g>
+<g transform="translate(282 106)">
+<path d="M-20 4 V-14 C-20 -26 20 -26 20 -14 V4 L0 14 Z" fill="#220e16" stroke="#ff7a7a" stroke-width="1.2"></path>
+<polygon fill="#ffd978" points="-10,-10 -3,-12 -6,-5"></polygon>
+<polygon fill="#ffd978" points="10,-10 3,-12 6,-5"></polygon>
+<circle cx="-6" cy="-9" fill="#1b080e" r="1.4"></circle>
+<circle cx="6" cy="-9" fill="#1b080e" r="1.4"></circle>
+</g>
+<polygon fill="none" points="174,151 190,159 174,167 158,159" stroke="#fff3c9" stroke-width="1.4"></polygon>
+<line stroke="#ffd273" stroke-dasharray="5 4" stroke-opacity="0.75" stroke-width="1.6" x1="174" x2="274" y1="160" y2="110"></line>
+</g>
+<g class="kinetic" filter="url(#wumpus-shadow)">
+<g transform="translate(226 134) rotate(-26.565)">
+<line stroke="#ffd885" stroke-linecap="round" stroke-opacity="0.45" stroke-width="1.4" x1="-46" x2="-10" y1="4" y2="4"></line>
+<line stroke="#ffd885" stroke-linecap="round" stroke-opacity="0.35" stroke-width="1.2" x1="-38" x2="-6" y1="-4" y2="-4"></line>
+<polygon fill="#eb564b" points="-40,0 -26,-9 -16,-9 -28,0" stroke="#ffd7cf" stroke-width="0.6"></polygon>
+<polygon fill="#f7e7c8" points="-40,0 -26,9 -16,9 -28,0" stroke="#c9b18a" stroke-width="0.6"></polygon>
+<rect fill="#d99a4e" height="4.4" rx="1.6" stroke="#42280f" stroke-width="0.7" width="66" x="-38" y="-2.2"></rect>
+<rect fill="#e6ecf7" height="6.4" rx="1" width="4" x="24" y="-3.2"></rect>
+<polygon fill="url(#wumpus-arrow-head)" points="48,0 24,-10 30,0 24,10" stroke="#232d40" stroke-width="0.8"></polygon>
+</g>
+</g>
+</svg></div><span>Hunt the Wumpus ↗</span></a></div></div></section></main><footer class="site-footer"><div class="container footer-inner"><strong>Logan Tucker</strong><a href="../index.html#projects">All projects</a></div></footer><script src="../assets/app.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script><script defer="" src="../assets/edition.js"></script><script defer="" src="../assets/lab.js"></script></body></html>

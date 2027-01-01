@@ -1,211 +1,275 @@
 <!DOCTYPE html>
-<html lang="en" data-motion="running">
+
+<html data-motion="running" lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BugBite — Logan Tucker Portfolio</title>
-  <meta name="description" content="BugBite is an iOS project with internal beta and microphone QA work, with device QA still ongoing.">
-  <link rel="stylesheet" href="../assets/styles.css">
-<link rel="stylesheet" href="../assets/viewer.css"><link rel="stylesheet" href="../assets/showcase.css"></head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
-            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
-          </svg>
-        </span>
-        <span>Logan Tucker</span>
-      </a>
-      <nav aria-label="Primary">
-        <ul class="nav-links" id="primary-nav">
-          <li><a href="../index.html">Overview</a></li>
-          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
-          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
-          <li><a href="../index.html#workflow">AI Workflow</a></li>
-        </ul>
-      </nav>
-      <div class="header-actions">
-        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
-          <span class="motion-dot" aria-hidden="true"></span>
-          <span class="motion-label">Pause previews</span>
-        </button>
-        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <section class="section show-section"><div class="container"><p class="show-kicker">Interactive device preview</p>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>BugBite · Logan Tucker</title>
+<meta content="An iOS project with internal beta and microphone QA work, tracking input behavior and clip cues while keeping device QA open." name="description"/>
+<link href="../assets/styles.css" rel="stylesheet"/>
+<link href="../assets/viewer.css" rel="stylesheet"/><link href="../assets/showcase.css" rel="stylesheet"/><link href="../assets/edition.css" rel="stylesheet"/></head>
+<body data-case="bugbite" style="--tint:#ff9b97">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Logan Tucker portfolio home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">
+<svg fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+<circle cx="19" cy="6" fill="#c084fc" r="2.2"></circle>
+<circle cx="5" cy="17" fill="#34d399" r="2.2"></circle>
+</svg>
+</span>
+<span>Logan Tucker</span>
+</a>
+<nav aria-label="Primary">
+<ul class="nav-links" id="primary-nav">
+<li><a href="../index.html">Overview</a></li>
+<li><a aria-current="page" href="../index.html#projects">Projects</a></li>
+<li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+<li><a href="../index.html#workflow">AI Workflow</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button aria-label="Pause looping synthetic previews" aria-pressed="false" class="motion-toggle" data-motion-toggle="" type="button">
+<span aria-hidden="true" class="motion-dot"></span>
+<span class="motion-label">Pause previews</span>
+</button>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu" class="menu-toggle" data-menu-toggle="" type="button">
+<svg aria-hidden="true" fill="none" height="20" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main id="main-content"><section class="opener"><div class="container"><a class="back" href="../index.html#projects">← Selected work</a><div class="opening"><div><small>01 / iOS · Internal Beta</small><h1>BugBite</h1><p>An iOS project with internal beta and microphone QA work, tracking input behavior and clip cues while keeping device QA open.</p><div class="jump"><a href="#sandbox">Try the demo ↓</a></div></div><div aria-hidden="true" class="plate"><svg aria-label="Animated synthetic microphone waveform preview for BugBite internal beta and audio QA" class="preview-svg" role="img" viewbox="0 0 320 200">
+<defs>
+<lineargradient id="bb-bg" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0%" stop-color="#1c0913"></stop>
+<stop offset="100%" stop-color="#0b1020"></stop>
+</lineargradient>
+</defs>
+<rect fill="url(#bb-bg)" height="200" width="320"></rect>
+<rect fill="rgba(16,12,24,0.88)" height="122" rx="16" stroke="rgba(251,113,133,0.38)" width="272" x="24" y="46"></rect>
+<!-- Waveform bars -->
+<g fill="#fb7185">
+<rect class="anim-wave" height="36" rx="4" style="animation-delay:0s" width="8" x="48" y="88"></rect>
+<rect class="anim-wave" height="68" rx="4" style="animation-delay:0.12s" width="8" x="64" y="72"></rect>
+<rect class="anim-wave" fill="#f472b6" height="52" rx="4" style="animation-delay:0.24s" width="8" x="80" y="80"></rect>
+<rect class="anim-wave" height="84" rx="4" style="animation-delay:0.36s" width="8" x="96" y="64"></rect>
+<rect class="anim-wave" fill="#fda4af" height="56" rx="4" style="animation-delay:0.48s" width="8" x="112" y="78"></rect>
+<rect class="anim-wave" height="76" rx="4" style="animation-delay:0.6s" width="8" x="128" y="68"></rect>
+<rect class="anim-wave" fill="#f472b6" height="44" rx="4" style="animation-delay:0.15s" width="8" x="144" y="84"></rect>
+<rect class="anim-wave" height="92" rx="4" style="animation-delay:0.27s" width="8" x="160" y="60"></rect>
+<rect class="anim-wave" fill="#fda4af" height="60" rx="4" style="animation-delay:0.39s" width="8" x="176" y="76"></rect>
+<rect class="anim-wave" height="72" rx="4" style="animation-delay:0.51s" width="8" x="192" y="70"></rect>
+<rect class="anim-wave" fill="#f472b6" height="40" rx="4" style="animation-delay:0.63s" width="8" x="208" y="86"></rect>
+<rect class="anim-wave" height="64" rx="4" style="animation-delay:0.2s" width="8" x="224" y="74"></rect>
+<rect class="anim-wave" fill="#fda4af" height="48" rx="4" style="animation-delay:0.45s" width="8" x="240" y="82"></rect>
+<rect class="anim-wave" height="32" rx="4" style="animation-delay:0.1s" width="8" x="256" y="90"></rect>
+</g>
+<text fill="#fecdd3" font-family="ui-monospace, monospace" font-size="9" font-weight="700" text-anchor="middle" x="160" y="156">MIC QA · INTERNAL BETA (DEVICE QA OPEN)</text>
+</svg></div></div></div></section><section class="band" id="part2"><div class="container"><div class="meter"><span>02 / Design brief</span><i></i></div><h2>What makes a voice report useful?</h2><div class="dual"><p>iOS dictation flows face brittle edge cases around pauses, repeated callbacks, and live chunk arrival inside an editable report. Audio indicators can pass simulator checks, and physical hardware microphones still clip or stall in the field. Marking device QA complete early hides real verification work still remaining during internal beta.</p><div class="insight"><small>Design choice</small><p>A synthetic Microphone QA State Inspector tracks Ready, Capturing, Clip Check, and Device QA Open separately using a simulated meter and gain readout at 22 percent. Small targeted diffs protect audio capture flows, and status reports state open hardware work plainly.</p></div></div></div></section><section class="band" id="part3"><div class="container"><div class="meter"><span>03 / Interface study</span><i></i></div><h2>Three views of BugBite</h2><p>Browser recreation · Sample data</p><div class="portrait-row"></div></div></section><section class="band" id="sandbox"><div class="container"><div class="meter"><span>04 / Interactive demo</span><i></i></div><h2>Try it yourself</h2><p class="guide">Walk the microphone inspector through capture and clip review. The sample models the recording states. Verifying sound quality still takes a real device and listening test.</p><div class="module">
 <h2>BugBite in use</h2><p class="section-lede">Explore a browser recreation with sample data.</p>
-<div class="device-lab" data-mobile="bug"><div class="device-switch" aria-label="Device format"><button data-device="phone" aria-pressed="true">iPhone</button></div>
-<div class="device-bench"><div class="device-shell" data-format="phone"><div class="device-status" aria-hidden="true"><span>9:41</span><span>▰▰ ◉</span></div>
-<div class="device-content" aria-live="polite"></div><nav class="device-tabs" aria-label="BugBite sample screens"><button type="button" data-screen="Report review" aria-pressed="true">Report review</button><button type="button" data-screen="Dictation" aria-pressed="false">Dictation</button><button type="button" data-screen="Projects" aria-pressed="false">Projects</button></nav><span class="home-bar" aria-hidden="true"></span></div>
-<aside class="device-notes"><strong>Start with Report review</strong><p>Use the tabs inside the device to explore the sample screens. Changes are kept in this preview session.</p><button data-device-reset>Reset preview</button></aside></div></div></div></section><section class="project-hero">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="../index.html">Portfolio</a>
-          <span aria-hidden="true">/</span>
-          <a href="../index.html#projects">Projects</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">BugBite</span>
-        </nav>
-
-        <div class="project-hero-grid">
-          <div>
-            <span class="badge badge-rose">iOS · Internal Beta &amp; Mic QA</span>
-            <h1>BugBite</h1>
-            <p class="hero-lead" style="margin-bottom:1.1rem;">
-              BugBite is an iOS project with internal beta and microphone QA work. Hardware microphone verification remains active—device QA is not called complete.
-            </p>
-            <div class="fact-strip">
-              <span class="tag">Internal beta</span>
-              <span class="tag">Microphone QA work</span>
-              <span class="tag">Device QA ongoing</span>
-            </div>
+<div class="device-lab" data-mobile="bug"><div aria-label="Device format" class="device-switch"><button aria-pressed="true" data-device="phone">iPhone</button></div>
+<div class="device-bench"><div class="device-shell" data-format="phone"><div aria-hidden="true" class="device-status"><span>9:41</span><span>▰▰ ◉</span></div>
+<div aria-live="polite" class="device-content"></div><nav aria-label="BugBite sample screens" class="device-tabs"><button aria-pressed="true" data-screen="Report review" type="button">Report review</button><button aria-pressed="false" data-screen="Dictation" type="button">Dictation</button><button aria-pressed="false" data-screen="Projects" type="button">Projects</button></nav><span aria-hidden="true" class="home-bar"></span></div>
+<aside class="device-notes"><strong>Start with Report review</strong><p>Use the tabs inside the device to explore the sample screens. Changes are kept in this preview session.</p><button data-device-reset="">Reset preview</button></aside></div></div></div><div class="module">
+<div class="lab-shell" data-bugbite-demo="">
+<div class="lab-toolbar">
+<div>
+<h2 id="bb-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Microphone QA State Inspector (Synthetic)</h2>
+<p class="roi-sub" style="margin:0;">Inspect example QA states used to reason about audio input readiness, clipping cues, and open device verification.</p>
+</div>
+<div style="display:flex;gap:0.55rem;align-items:center;flex-wrap:wrap;">
+<button class="btn-reset" data-bb-reset="" type="button">Reset QA state</button>
+<span aria-live="polite" class="badge badge-cyan" data-bb-label="">Ready (Synthetic State)</span>
+</div>
+</div>
+<div aria-label="Select synthetic microphone QA state" class="stepper-row" role="group">
+<button aria-pressed="true" class="step-btn" data-bb-state="idle" type="button"><span>STATE 01</span><strong>Ready</strong></button>
+<button aria-pressed="false" class="step-btn" data-bb-state="capture" type="button"><span>STATE 02</span><strong>Capturing</strong></button>
+<button aria-pressed="false" class="step-btn" data-bb-state="clip" type="button"><span>STATE 03</span><strong>Clip Check</strong></button>
+<button aria-pressed="false" class="step-btn" data-bb-state="device" type="button"><span>STATE 04</span><strong>Device QA Open</strong></button>
+</div>
+<div class="sim-stage">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.55rem;">
+<span aria-live="polite" class="mono" data-bb-meter="" style="font-size:0.84rem;color:var(--text-primary);"></span>
+<span class="badge badge-synthetic">Simulated meter</span>
+</div>
+<div style="height:14px;border-radius:999px;background:rgba(148,163,184,0.16);overflow:hidden;margin-bottom:0.9rem;">
+<div data-bb-fill="" style="height:100%;width:16%;border-radius:inherit;background:linear-gradient(90deg,#34d399,#fbbf24,#fb7185);transition:width 0.3s ease;"></div>
+</div>
+<p aria-live="polite" data-bb-note="" style="margin:0;color:var(--text-secondary);"></p>
+<div class="slider-row">
+<label for="bb-gain-slider">Simulated gain</label>
+<input data-bb-gain="" id="bb-gain-slider" max="100" min="0" step="1" type="range" value="22"/>
+<span class="readout-chip" data-bb-gain-val="">22%</span>
+</div>
+<div class="editor-grid" style="margin-top:0.95rem;">
+<div>
+<label class="audit-check-item"><input data-bb-check="perm" type="checkbox"/><span>Permission guard verified (sim)</span></label>
+<label class="audit-check-item" style="margin-top:0.45rem;"><input data-bb-check="meter" type="checkbox"/><span>Meter indicator responsive (sim)</span></label>
+<label class="audit-check-item" style="margin-top:0.45rem;"><input data-bb-check="clip" type="checkbox"/><span>Clip warning checked locally</span></label>
+<label class="audit-check-item" style="margin-top:0.45rem;"><input data-bb-check="device" type="checkbox"/><span>Physical device QA (remains open)</span></label>
+</div>
+<div>
+<label class="field-label" for="bb-user-note">Local QA Observation Note</label>
+<textarea class="field-textarea" data-bb-user-note="" id="bb-user-note"></textarea>
+</div>
+</div>
+</div>
+<div class="disclaimer-bar">
+<strong>QA status boundary:</strong> Internal beta and microphone QA work are explicitly ongoing. Device QA remains open, and no public release readiness is claimed.
           </div>
-
-          <div class="preview-stage preview-stage-lg">
-            <span class="preview-label">Synthetic preview</span>
-            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic waveform representing BugBite microphone QA cues">
-              <rect width="480" height="258" fill="#180811"/>
-              <rect x="34" y="42" width="412" height="176" rx="18" fill="rgba(16,12,24,0.9)" stroke="rgba(251,113,133,0.42)"/>
-              <g fill="#fb7185">
-                <rect x="66" y="108" width="12" height="44" rx="6" class="anim-wave" style="animation-delay:0s"/>
-                <rect x="90" y="84" width="12" height="92" rx="6" class="anim-wave" style="animation-delay:0.12s"/>
-                <rect x="114" y="96" width="12" height="68" rx="6" fill="#f472b6" class="anim-wave" style="animation-delay:0.24s"/>
-                <rect x="138" y="72" width="12" height="116" rx="6" class="anim-wave" style="animation-delay:0.36s"/>
-                <rect x="162" y="90" width="12" height="80" rx="6" fill="#fda4af" class="anim-wave" style="animation-delay:0.48s"/>
-                <rect x="186" y="78" width="12" height="104" rx="6" class="anim-wave" style="animation-delay:0.6s"/>
-                <rect x="210" y="100" width="12" height="60" rx="6" fill="#f472b6" class="anim-wave" style="animation-delay:0.15s"/>
-                <rect x="234" y="68" width="12" height="124" rx="6" class="anim-wave" style="animation-delay:0.27s"/>
-                <rect x="258" y="88" width="12" height="84" rx="6" fill="#fda4af" class="anim-wave" style="animation-delay:0.39s"/>
-                <rect x="282" y="82" width="12" height="96" rx="6" class="anim-wave" style="animation-delay:0.51s"/>
-                <rect x="306" y="104" width="12" height="52" rx="6" fill="#f472b6" class="anim-wave" style="animation-delay:0.63s"/>
-                <rect x="330" y="86" width="12" height="88" rx="6" class="anim-wave" style="animation-delay:0.2s"/>
-                <rect x="354" y="98" width="12" height="64" rx="6" fill="#fda4af" class="anim-wave" style="animation-delay:0.45s"/>
-                <rect x="378" y="110" width="12" height="40" rx="6" class="anim-wave" style="animation-delay:0.1s"/>
-              </g>
-              <text x="240" y="204" fill="#fecdd3" font-size="10.5" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">SIMULATED AUDIO LEVEL · DEVICE QA NOT COMPLETE</text>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" style="padding-top:1rem;" aria-labelledby="bb-demo-heading">
-      <div class="container">
-        <div class="lab-shell" data-bugbite-demo>
-          <div class="lab-toolbar">
-            <div>
-              <h2 id="bb-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Microphone QA State Inspector (Synthetic)</h2>
-              <p class="roi-sub" style="margin:0;">Inspect example QA states used to reason about audio input readiness, clipping cues, and open device verification.</p>
-            </div>
-            <div style="display:flex;gap:0.55rem;align-items:center;flex-wrap:wrap;">
-              <button type="button" class="btn-reset" data-bb-reset>Reset QA state</button>
-              <span class="badge badge-cyan" data-bb-label aria-live="polite">Ready (Synthetic State)</span>
-            </div>
-          </div>
-
-          <div class="stepper-row" role="group" aria-label="Select synthetic microphone QA state">
-            <button type="button" class="step-btn" data-bb-state="idle" aria-pressed="true"><span>STATE 01</span><strong>Ready</strong></button>
-            <button type="button" class="step-btn" data-bb-state="capture" aria-pressed="false"><span>STATE 02</span><strong>Capturing</strong></button>
-            <button type="button" class="step-btn" data-bb-state="clip" aria-pressed="false"><span>STATE 03</span><strong>Clip Check</strong></button>
-            <button type="button" class="step-btn" data-bb-state="device" aria-pressed="false"><span>STATE 04</span><strong>Device QA Open</strong></button>
-          </div>
-
-          <div class="sim-stage">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.55rem;">
-              <span class="mono" style="font-size:0.84rem;color:var(--text-primary);" data-bb-meter aria-live="polite"></span>
-              <span class="badge badge-synthetic">Simulated meter</span>
-            </div>
-            <div style="height:14px;border-radius:999px;background:rgba(148,163,184,0.16);overflow:hidden;margin-bottom:0.9rem;">
-              <div data-bb-fill style="height:100%;width:16%;border-radius:inherit;background:linear-gradient(90deg,#34d399,#fbbf24,#fb7185);transition:width 0.3s ease;"></div>
-            </div>
-            <p style="margin:0;color:var(--text-secondary);" data-bb-note aria-live="polite"></p>
-            <div class="slider-row">
-              <label for="bb-gain-slider">Simulated gain</label>
-              <input id="bb-gain-slider" type="range" min="0" max="100" step="1" value="22" data-bb-gain>
-              <span class="readout-chip" data-bb-gain-val>22%</span>
-            </div>
-            <div class="editor-grid" style="margin-top:0.95rem;">
-              <div>
-                <label class="audit-check-item"><input type="checkbox" data-bb-check="perm"><span>Permission guard verified (sim)</span></label>
-                <label class="audit-check-item" style="margin-top:0.45rem;"><input type="checkbox" data-bb-check="meter"><span>Meter indicator responsive (sim)</span></label>
-                <label class="audit-check-item" style="margin-top:0.45rem;"><input type="checkbox" data-bb-check="clip"><span>Clip warning checked locally</span></label>
-                <label class="audit-check-item" style="margin-top:0.45rem;"><input type="checkbox" data-bb-check="device"><span>Physical device QA (remains open)</span></label>
-              </div>
-              <div>
-                <label class="field-label" for="bb-user-note">Local QA Observation Note</label>
-                <textarea id="bb-user-note" class="field-textarea" data-bb-user-note></textarea>
-              </div>
-            </div>
-          </div>
-
-          <div class="disclaimer-bar">
-            <strong>QA status boundary:</strong> Internal beta and microphone QA work are explicitly ongoing. Device QA remains open, and no public release readiness is claimed.
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" style="padding-top:1rem;">
-      <div class="container">
-        <div class="info-grid">
-          <div class="panel-card">
-            <h3>Public Scope</h3>
-            <ul>
-              <li>iOS project involving internal beta work.</li>
-              <li>Focused microphone QA investigation around input states and cues.</li>
-              <li>Device QA remains explicitly open rather than prematurely closed.</li>
-            </ul>
-          </div>
-          <div class="panel-card">
-            <h3>AI-Assisted Engineering Fit</h3>
-            <ul>
-              <li>Small, targeted diffs reduce risk when iterating on audio capture flows.</li>
-              <li>Verifying release behavior means testing physical inputs, not just UI mockups.</li>
-              <li>Status reports stay grounded in what has genuinely been checked.</li>
-            </ul>
-          </div>
-        </div>
-
-        <nav class="project-nav-footer" aria-label="Project navigation">
-          <a class="btn btn-secondary btn-sm" href="paqmap.html">← PaqMap</a>
-          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
-          <a class="btn btn-primary btn-sm" href="locklab-discord.html">LockLab Discord bot →</a>
-        </nav>
-      </div>
-    </section>
-  <section class="section walkthrough"><div class="container"><p class="show-kicker">Architecture walkthrough</p><h2>How the pieces connect</h2><ol class="flow-steps"><li><b>Capture</b><p>Dictation needs to survive pauses and repeated callbacks without losing or duplicating text.</p></li><li><b>Edit</b><p>Report content remains editable while transcription arrives in chunks.</p></li><li><b>Review</b><p>The work is exercised through regression checks and internal beta acceptance.</p></li></ol></div></section></main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Logan Tucker</strong>
-        <p class="footer-note">Static portfolio · All previews and QA state indicators are original and wholly synthetic.</p>
-      </div>
-      <ul class="footer-links">
-        <li><a href="../index.html">Overview</a></li>
-        <li><a href="locklab.html">LockLab</a></li>
-        <li><a href="thoth-ios.html">THOTH iOS</a></li>
-        <li><a href="paqmap.html">PaqMap</a></li>
-        <li><a href="locklab-discord.html">LockLab Discord bot</a></li>
-        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
-      </ul>
-    </div>
-  </footer>
-
-  <script src="../assets/app.js"></script>
-  <script src="../assets/project-demos.js"></script>
-<script src="../assets/viewer.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script></body>
+</div>
+</div></div></section><section class="band" id="part5"><div class="container"><div class="meter"><span>05 / Architecture</span><i></i></div><h2>Follow the flow</h2><div class="rail"><button aria-pressed="true" data-flow="0" data-value="Ready"><small>01</small>Ready</button><button aria-pressed="false" data-flow="1" data-value="Capture"><small>02</small>Capture</button><button aria-pressed="false" data-flow="2" data-value="Check the clip"><small>03</small>Check the clip</button><button aria-pressed="false" data-flow="3" data-value="Device review"><small>04</small>Device review</button></div><div aria-live="polite" class="detailbox"></div></div></section><section class="band" id="part6"><div class="container"><div class="meter"><span>06 / Implementation</span><i></i></div><h2>Inside BugBite</h2><div class="steps"><article><small>01</small><h3>Check Capture Readiness</h3><p>STATE 01 Ready and STATE 02 Capturing model simulated permission guards and a responsive audio meter starting at 22 percent gain. Dictation handling is built to absorb pauses and repeated callbacks so spoken text stays complete and single-copy.</p></article><article><small>02</small><h3>Verify Clipping Cues</h3><p>STATE 03 Clip Check exercises local clipping warning behavior using synthetic audio levels before any beta handoff. Small, targeted diffs keep audio capture adjustments easy to inspect and reduce regression risk across the dictation pipeline during active iteration.</p></article><article><small>03</small><h3>Edit Live Reports</h3><p>Inside the phone preview across Report review, Dictation, and Projects, report fields stay editable as transcription arrives in chunks. Keeping direct edits responsive during active chunk streaming lets testers correct phrasing immediately as captured text continues populating.</p></article><article><small>04</small><h3>Track Device QA</h3><p>STATE 04 Device QA Open records that physical microphone hardware verification stays active inside internal beta acceptance. Pairing regression checks with explicit open-status tracking keeps team reporting grounded in physical inputs that have actually been tested on devices.</p></article></div></div></section><section class="band" id="part7"><div class="container"><div class="meter"><span>07 / Test scenario</span><i></i></div><h2>Duplicated Dictation and Unverified Hardware Clipping</h2><div class="dual"><p>Repeated audio callbacks across a pause could duplicate dictation lines or freeze edits during chunk updates, and simulator meters can mask physical clipping. Regression checks cover callback stability, and physical device QA remains open pending live microphone testing in internal beta.</p><div class="insight"><small>What to watch</small><p>Walk the microphone inspector through capture and clip review. The sample models the recording states. Verifying sound quality still takes a real device and listening test.</p></div></div></div></section><section class="band" id="part8"><div class="container"><div class="meter"><span>08 / Further reading</span><i></i></div><h2>Related work</h2><div class="follow"><a href="locklab.html"><div aria-hidden="true" class="plate"><svg aria-label="LockLab sports line comparison with padlock" class="ll-root" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="48%" id="ll-bg" r="76%">
+<stop offset="0%" stop-color="#17284a"></stop>
+<stop offset="56%" stop-color="#0a1224"></stop>
+<stop offset="100%" stop-color="#040710"></stop>
+</radialgradient>
+<lineargradient id="ll-left-card" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#122742"></stop>
+<stop offset="100%" stop-color="#0b1629"></stop>
+</lineargradient>
+<lineargradient id="ll-right-card" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#102e2c"></stop>
+<stop offset="100%" stop-color="#081a1c"></stop>
+</lineargradient>
+<lineargradient id="ll-shackle" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#64748b"></stop>
+<stop offset="28%" stop-color="#f8fafc"></stop>
+<stop offset="60%" stop-color="#94a3b8"></stop>
+<stop offset="100%" stop-color="#475569"></stop>
+</lineargradient>
+<lineargradient id="ll-body" x1="15%" x2="90%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#334155"></stop>
+<stop offset="48%" stop-color="#1e293b"></stop>
+<stop offset="100%" stop-color="#0f172a"></stop>
+</lineargradient>
+<lineargradient id="ll-gold" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#fef08a"></stop>
+<stop offset="52%" stop-color="#facc15"></stop>
+<stop offset="100%" stop-color="#ca8a04"></stop>
+</lineargradient>
+<lineargradient id="ll-sheen" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0"></stop>
+<stop offset="50%" stop-color="#fef9c3" stop-opacity="0.28"></stop>
+<stop offset="100%" stop-color="#ffffff" stop-opacity="0"></stop>
+</lineargradient>
+<clippath id="ll-body-clip">
+<rect height="86" rx="16" width="92" x="164" y="108"></rect>
+</clippath>
+<style>
+      .ll-sheen-anim { animation: ll-glide 4.8s ease-in-out infinite; }
+      .ll-key-pulse { transform-box: fill-box; transform-origin: center; animation: ll-pulse 3.2s ease-in-out infinite; }
+      .ll-bar-a { transform-box: fill-box; transform-origin: left; animation: ll-scale 3.6s ease-in-out infinite; }
+      .ll-bar-b { transform-box: fill-box; transform-origin: left; animation: ll-scale 3.6s ease-in-out -1.8s infinite; }
+      .ll-dot-shift { animation: ll-shift 4s ease-in-out infinite; }
+      @keyframes ll-glide { 0% { transform: translateX(-110px) skewX(-20deg); opacity: 0; } 20%, 75% { opacity: 1; } 100% { transform: translateX(130px) skewX(-20deg); opacity: 0; } }
+      @keyframes ll-pulse { 0%, 100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(1.16); opacity: 0.42; } }
+      @keyframes ll-scale { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(0.84); } }
+      @keyframes ll-shift { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(7px); } }
+      html[data-motion="paused"] .ll-root * { animation-play-state: paused !important; }
+      @media (prefers-reduced-motion: reduce) { .ll-root * { animation: none !important; } }
+    </style>
+</defs>
+<rect fill="url(#ll-bg)" height="250" width="420"></rect>
+<line stroke="#facc15" stroke-dasharray="4 6" stroke-opacity="0.18" stroke-width="1.2" x1="210" x2="210" y1="22" y2="228"></line>
+<g stroke="#facc15" stroke-dasharray="3 4" stroke-opacity="0.45" stroke-width="1.2">
+<line x1="158" x2="262" y1="92" y2="92"></line>
+<line x1="158" x2="262" y1="120" y2="120"></line>
+<line x1="158" x2="262" y1="148" y2="148"></line>
+</g>
+<g transform="rotate(-3 114 125)">
+<rect fill="url(#ll-left-card)" height="142" rx="14" stroke="#38bdf8" stroke-opacity="0.62" stroke-width="1.5" width="142" x="40" y="54"></rect>
+<rect fill="#38bdf8" height="8" rx="4" width="142" x="40" y="54"></rect>
+<rect fill="#0d1e36" height="10" rx="5" width="94" x="56" y="76"></rect>
+<rect class="ll-bar-a" fill="#38bdf8" height="10" rx="5" width="66" x="56" y="76"></rect>
+<circle class="ll-dot-shift" cx="122" cy="81" fill="#e0f2fe" r="4"></circle>
+<rect fill="#0d1e36" height="10" rx="5" width="94" x="56" y="102"></rect>
+<rect class="ll-bar-b" fill="#60a5fa" height="10" rx="5" width="82" x="56" y="102"></rect>
+<rect fill="#0d1e36" height="10" rx="5" width="94" x="56" y="128"></rect>
+<rect class="ll-bar-a" fill="#22d3ee" height="10" rx="5" width="52" x="56" y="128"></rect>
+<polyline fill="none" points="56,178 78,166 96,172 120,154 142,158" stroke="#38bdf8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></polyline>
+<circle cx="120" cy="154" fill="#e0f2fe" r="3.4"></circle>
+</g>
+<g transform="rotate(3 306 125)">
+<rect fill="url(#ll-right-card)" height="142" rx="14" stroke="#4ade80" stroke-opacity="0.72" stroke-width="1.5" width="142" x="238" y="54"></rect>
+<rect fill="#4ade80" height="8" rx="4" width="142" x="238" y="54"></rect>
+<rect fill="#0a2422" height="10" rx="5" width="94" x="270" y="76"></rect>
+<rect class="ll-bar-b" fill="#4ade80" height="10" rx="5" width="84" x="270" y="76"></rect>
+<rect fill="#facc15" height="10" rx="5" width="20" x="334" y="76"></rect>
+<rect fill="#0a2422" height="10" rx="5" width="94" x="270" y="102"></rect>
+<rect class="ll-bar-a" fill="#2dd4bf" height="10" rx="5" width="68" x="270" y="102"></rect>
+<circle class="ll-dot-shift" cx="338" cy="107" fill="#fef9c3" r="4"></circle>
+<rect fill="#0a2422" height="10" rx="5" width="94" x="270" y="128"></rect>
+<rect class="ll-bar-b" fill="#4ade80" height="10" rx="5" width="76" x="270" y="128"></rect>
+<polyline fill="none" points="270,176 292,162 314,166 336,148 358,144" stroke="#4ade80" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></polyline>
+<polygon fill="#facc15" points="358,139 363,144 358,149 353,144"></polygon>
+</g>
+<g>
+<path d="M181,114 L181,82 A29,29 0 0,1 239,82 L239,114" fill="none" stroke="#040710" stroke-linecap="round" stroke-width="20"></path>
+<path d="M181,114 L181,82 A29,29 0 0,1 239,82 L239,114" fill="none" stroke="url(#ll-shackle)" stroke-linecap="round" stroke-width="14"></path>
+<path d="M181,96 L181,82 A29,29 0 0,1 206,53.5" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-opacity="0.72" stroke-width="2.8"></path>
+<rect fill="#03060d" height="88" opacity="0.68" rx="18" width="100" x="160" y="112"></rect>
+<rect fill="url(#ll-body)" height="86" rx="16" stroke="url(#ll-gold)" stroke-width="2.8" width="92" x="164" y="108"></rect>
+<rect fill="#0c1526" height="72" rx="11" stroke="#4ade80" stroke-opacity="0.32" stroke-width="1.2" width="78" x="171" y="115"></rect>
+<g clip-path="url(#ll-body-clip)">
+<polygon fill="#ffffff" fill-opacity="0.04" points="210,108 256,108 256,194 210,194"></polygon>
+<rect class="ll-sheen-anim" fill="url(#ll-sheen)" height="98" width="38" x="172" y="102"></rect>
+</g>
+<g fill="#64748b">
+<circle cx="179" cy="123" r="2.1"></circle>
+<circle cx="241" cy="123" r="2.1"></circle>
+<circle cx="179" cy="179" r="2.1"></circle>
+<circle cx="241" cy="179" r="2.1"></circle>
+</g>
+<circle class="ll-key-pulse" cx="210" cy="145" fill="none" r="20" stroke="#4ade80" stroke-opacity="0.68" stroke-width="2"></circle>
+<circle cx="210" cy="145" fill="#112238" r="15" stroke="url(#ll-gold)" stroke-width="2"></circle>
+<path d="M210,137 A6.5,6.5 0 1,1 205.6,148.3 L203,164 L217,164 L214.4,148.3 A6.5,6.5 0 0,1 210,137 Z" fill="#4ade80"></path>
+<circle cx="210" cy="143.5" fill="#08161a" r="2.8"></circle>
+</g>
+</svg></div><span>LockLab ↗</span></a><a href="paqmap.html"><div aria-hidden="true" class="plate"><svg aria-label="Animated synthetic concept map preview for PaqMap phone navigation and CarPlay work" class="preview-svg" role="img" viewbox="0 0 320 200">
+<defs>
+<lineargradient id="pm-bg" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0%" stop-color="#171206"></stop>
+<stop offset="100%" stop-color="#0b1020"></stop>
+</lineargradient>
+</defs>
+<rect fill="url(#pm-bg)" height="200" width="320"></rect>
+<!-- Concept grid roads -->
+<path d="M 0 140 L 320 90 M 0 80 L 320 40 M 90 0 L 130 200 M 210 0 L 245 200" stroke="rgba(148,163,184,0.16)" stroke-width="2"></path>
+<path d="M 42 152 Q 86 122 118 96 T 206 58 T 274 36" fill="none" stroke="rgba(251,191,36,0.22)" stroke-linecap="round" stroke-width="9"></path>
+<path class="anim-route" d="M 42 152 Q 86 122 118 96 T 206 58 T 274 36" fill="none" stroke="#fbbf24" stroke-linecap="round" stroke-width="3.6"></path>
+<circle cx="274" cy="36" fill="#34d399" r="7" stroke="#060912" stroke-width="2"></circle>
+<circle class="anim-puck" fill="#fef08a" r="7" stroke="#fbbf24" stroke-width="3"></circle>
+<!-- CarPlay HUD pill -->
+<rect fill="rgba(10,14,26,0.9)" height="34" rx="10" stroke="rgba(251,191,36,0.45)" width="168" x="20" y="148"></rect>
+<path d="M36 170v-8h10m0 0-4-4m4 4-4 4" fill="none" stroke="#fbbf24" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<text fill="#fef3c7" font-family="ui-monospace, monospace" font-size="9" font-weight="700" x="56" y="163">CARPLAY CONCEPT</text>
+<text fill="#93a6c9" font-family="ui-monospace, monospace" font-size="8" x="56" y="175">Synthetic route curve</text>
+</svg></div><span>PaqMap ↗</span></a></div></div></section></main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<div>
+<strong>Logan Tucker</strong>
+<p class="footer-note">Static portfolio · All previews and QA state indicators are original and wholly synthetic.</p>
+</div>
+<ul class="footer-links">
+<li><a href="../index.html">Overview</a></li>
+<li><a href="locklab.html">LockLab</a></li>
+<li><a href="thoth-ios.html">THOTH iOS</a></li>
+<li><a href="paqmap.html">PaqMap</a></li>
+<li><a href="locklab-discord.html">LockLab Discord bot</a></li>
+<li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+</ul>
+</div>
+</footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/project-demos.js"></script>
+<script src="../assets/viewer.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script><script defer="" src="../assets/edition.js"></script><script defer="" src="../assets/lab.js"></script></body>
 </html>
