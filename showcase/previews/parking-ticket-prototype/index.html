@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 'unsafe-inline'; style-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 'unsafe-inline'; img-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 data: blob:; font-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login</title>
+<link href="theme.css" rel="stylesheet"/>
+<script src="bootstrap.js"></script>
+</head>
+<body>
+<div class="container my-5">
+<h1 class="text-center mb-4">Login</h1>
+<form onsubmit="return false">
+<div class="row justify-content-center">
+<div class="col-12 col-md-8 col-lg-6 text-center">
+<p class="text-muted mb-4">Log in to view and pay your parking tickets.</p>
+<label class="form-label mt-3" for="email-input">Email Address</label>
+<input autocomplete="off" class="form-control" id="email-input" placeholder="name@example.com" readonly="" type="email" value="sample@example.test"/>
+<label class="form-label mt-3" for="password-input">Password</label>
+<input autocomplete="off" class="form-control" id="password-input" placeholder="Password" readonly="" type="password" value="0000"/>
+<div class="d-grid gap-2 d-sm-flex justify-content-sm-center mt-4">
+<a class="btn btn-primary" href="dashboard.html">Login</a>
+<a class="btn btn-outline-secondary" href="login-error.html">Simulate Login Failure</a>
+</div>
+</div>
+</div>
+</form>
+</div>
+</body>
+</html>

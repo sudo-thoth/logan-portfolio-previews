@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 'unsafe-inline'; style-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 'unsafe-inline'; img-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 data: blob:; font-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SUNDARA COMING SOON</title>
+
+<link href="style.css" rel="stylesheet"/>
+
+</head>
+<body>
+
+<div class="nav-bar">
+<h2 class="logo">SUNDARA</h2>
+</div>
+<div class="page-container">
+<section class="main-content">
+<div class="center-rectangle">
+<div class="inner-rectangle">
+<h2 class="logo"><span class="text-with-line">SUNDARA</span></h2>
+<!-- <nav class="navigation">
+                        <a href="#">Home</a>
+                        <a href="#">About</a>
+                        <a href="#">Contact</a>
+                    </nav> -->
+<h1 id="comingsoon">COMING SOON</h1>
+<p>Status: Under Construction</p>
+</div>
+</div>
+</section>
+</div> <!-- Close the .page-container div -->
+<section class="newsletter-section">
+<div class="newsletter-box">
+<p>Sign up for news and special offers.</p>
+<!-- Add a <div> for the "Thank you" message -->
+<div class="thank-you-message" style="display: none;">
+<p>Thank you for subscribing!</p>
+</div>
+<form id="newsletter-form" method="post">
+<input id="email-input" name="email" placeholder="Enter your email" readonly="" required="" type="email" value="reader@example.test"/>
+<button id="subscribe-button" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+<footer class="footer-section">
+<div class="media-icons">
+<a><i class="fa-brands fa-facebook"></i></a>
+<a><i class="fa-brands fa-instagram"></i></a>
+</div>
+</footer>
+<script>document.querySelector('form').onsubmit=e=>{e.preventDefault();e.target.hidden=true;e.target.style.display='none';document.querySelector('.thank-you-message').style.display='block'}</script></body>
+</html>

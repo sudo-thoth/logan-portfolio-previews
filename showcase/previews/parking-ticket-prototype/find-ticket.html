@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 'unsafe-inline'; style-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 'unsafe-inline'; img-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 data: blob:; font-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Find Ticket</title>
+<link href="theme.css" rel="stylesheet"/>
+<script src="bootstrap.js"></script>
+</head>
+<body>
+<div class="container my-5">
+<h1 class="text-center mb-4">Find Ticket</h1>
+<div class="row justify-content-center">
+<div class="col-12 col-lg-6">
+<p class="text-muted text-center mb-3">Enter a parking ticket ID or license plate to search.</p>
+<label class="form-label" for="ticket-search">Ticket ID or License Plate</label>
+<input autocomplete="off" class="form-control mb-3" id="ticket-search" placeholder="PT-20481 or VCU-4271" readonly="" type="text" value="Sample"/>
+<a class="btn btn-primary w-100" href="ticket-details.html">Search</a>
+</div>
+</div>
+</div>
+</body>
+</html>

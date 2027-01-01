@@ -1,0 +1,212 @@
+
+/* LULO CLEAN OUTLINE BOLD Font */
+@font-face {
+    font-family: 'Lulo Clean Outline';
+    src: url(fonts/LuloCleanOutline-Bold.woff2) format('woff2');
+    font-weight: 700;
+    font-style: normal;
+
+}
+
+/* PROXIMA NOVA MEDIUM Font */
+@font-face {
+    font-family: 'Proxima Nova Medium';
+    src: url(fonts/ProximaNova-Regular.woff2) format('woff2');
+    font-weight: 500;
+    font-style: normal;
+
+}
+
+/* PROXIMA NOVA REGULAR Font */
+@font-face {
+    font-family: 'Proxima Nova Regular';
+    src: url(fonts/ProximaNova-Regular.woff2) format('woff2');
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+/* PROXIMA NOVA EXTRA BOLD Font */
+@font-face {
+    font-family: 'Proxima Nova Extra Bold';
+    src: url(fonts/ProximaNova-Extrabld.woff2) format('woff2');
+    font-weight: 800;
+    font-style: normal;
+
+}
+.logo {
+    font-family: 'Lulo Clean Outline';
+    font-size: 32px;
+    color: #CC7E9D;
+    margin: 0;
+}
+.media-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #CC7E9D;
+}
+.fa-brands {
+    font-size: 24px;
+    margin: 0 10px;
+    color: #CC7E9D;
+}
+#comingsoon {
+    font-family: 'Proxima Nova Medium';
+    font-size: 24px;
+    color: #00416B;
+    margin: 20px 0 0;
+}
+.text-with-line {
+    position: relative;
+}
+
+.text-with-line::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #333; /* Adjust the color as needed */
+    position: absolute;
+    bottom: -10px; /* Adjust the distance from the text */
+    left: 0;
+}
+
+body {
+    margin: 0;
+    margin: 0;
+    background-image: url("images/YellowFlowers.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    
+}
+
+.nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:  #00416B  ;
+    color: white;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100; /* Ensure the nav-bar is on top of other content */
+}
+.nav-bar a {
+    text-decoration: none;
+}
+
+
+.page-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.center-rectangle {
+    width: 300px;
+    height: 300px;
+    background-color: pink;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inner-rectangle {
+    width: 80%;
+    height: 80%;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+
+p {
+    font-size: 14px;
+    color: gray;
+}
+
+.main-content {
+    margin-bottom: 50px; /* Add space between main content and newsletter */
+}
+
+.newsletter-section {
+    display: flex; /* Display flex allows the newsletter content to be centered */
+    flex-direction: column; /* Ensure the newsletter content is stacked vertically */
+    align-items: center;
+    /* background-color: #FFD700;  Yellow background color */
+    padding: 20px; /* Padding allows the background color to extend beyond the content */
+    border-radius: 10px; /* Border-radius rounds the edges of the element */
+    text-align: center;
+    margin-top: -200px; /* Add space between main content and newsletter */
+    position: relative; /* Add this line to make positioning easier */
+    margin-bottom: 50px; /* Add space between newsletter and footer */
+}
+
+.newsletter-box {
+    background-color: #00406bf1; /* NAVY background color */
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 70%; /* Adjust this value to control the width of the box */
+    margin: 0 auto; /* Center the box horizontally */
+    position: relative; /* Add this line to position the box */
+    top: -75px; /* Adjust this value to align with the yellow background line */
+}
+
+
+
+
+.newsletter-box p {
+    margin: 0 0 10px; /* margin: top right bottom left */
+    font-size: 18px;
+    color: white;
+}
+
+.newsletter-box form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsletter-box input[type="email"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.newsletter-box button {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #CC7E9D; /* Blue background color */
+    color: white;
+    cursor: pointer;
+}
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color:  #00416B  ;
+    color: white;
+    padding: 10px 0;
+    position: sticky;
+    bottom: 0;
+}
+

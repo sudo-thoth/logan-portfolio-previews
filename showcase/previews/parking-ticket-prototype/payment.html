@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 'unsafe-inline'; style-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 'unsafe-inline'; img-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 data: blob:; font-src 'self' https://sudo-thoth.github.io http://127.0.0.1:8381 data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pay Ticket</title>
+<link href="theme.css" rel="stylesheet"/>
+<script src="bootstrap.js"></script>
+</head>
+<body>
+<div class="container my-5">
+<h1 class="text-center mb-4">Pay Ticket</h1>
+<div class="row justify-content-center">
+<div class="col-12 col-lg-6">
+<div class="card">
+<div class="card-body">
+<h5 class="card-title">Enter Payment Details</h5>
+<p class="card-text">Pay parking ticket <strong>PT-20481</strong> for <strong>$45.00</strong>.</p>
+<form onsubmit="return false">
+<div class="mb-3">
+<label class="form-label">Name on Card</label>
+<input autocomplete="off" class="form-control" placeholder="John Doe" readonly="" type="text" value="Sample"/>
+</div>
+<div class="mb-3">
+<label class="form-label">Card Number</label>
+<input autocomplete="off" class="form-control" placeholder="1234 5678 9012 3456" readonly="" type="text" value="Sample"/>
+</div>
+<div class="row g-3">
+<div class="col-12 col-md-4">
+<label class="form-label">Expiration Date</label>
+<input autocomplete="off" class="form-control" placeholder="MM/YY" readonly="" type="text" value="Sample"/>
+</div>
+<div class="col-12 col-md-4">
+<label class="form-label">CVV</label>
+<input autocomplete="off" class="form-control" placeholder="123" readonly="" type="text" value="Sample"/>
+</div>
+<div class="col-12 col-md-4">
+<label class="form-label">Billing ZIP Code</label>
+<input autocomplete="off" class="form-control" placeholder="23220" readonly="" type="text" value="Sample"/>
+</div>
+</div>
+<div class="row g-2 mt-4">
+<div class="col-12 col-md-6">
+<a class="btn btn-success w-100" href="payment-success.html">Submit Payment</a>
+</div>
+<div class="col-12 col-md-6">
+<a class="btn btn-outline-danger w-100" href="payment-error.html">Simulate Payment Failure</a>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
