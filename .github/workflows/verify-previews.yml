@@ -13,7 +13,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for route in ./ codex/ codex/locklab.html antigravity/ antigravity/projects/locklab.html claude/ claude/projects/locklab.html; do
+          for route in ./ showcase/ showcase/projects/thoth-brain.html showcase/projects/testing-dashboard.html showcase/projects/analytical-lab.html showcase/projects/brother-app.html codex/ codex/locklab.html antigravity/ antigravity/projects/locklab.html claude/ claude/projects/locklab.html; do
             printf 'Checking %s\n' "$route"
             curl --fail --silent --show-error --location --max-time 25 \
               --user-agent 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Safari/604.1' \

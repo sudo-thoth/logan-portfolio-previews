@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fantasy Football Hub | Logan Tucker</title>
+  <meta name="description" content="An interactive league workspace for teams, matchups, polls and commissioner workflows.">
+  <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/viewer.css"><link rel="stylesheet" href="../assets/showcase.css"></head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+<main id="main-content"><section class="project-hero show-hero"><div class="container">
+<a href="../index.html#projects" class="eyebrow">All projects</a><p class="show-kicker">Full-stack · League operations</p><h1>Fantasy Football Hub</h1><p class="section-lede">An interactive league workspace for teams, matchups, polls and commissioner workflows.</p></div></section><section class="section show-section"><div class="container"><p class="show-kicker">Interactive device preview</p>
+<h2>Fantasy Football Hub in use</h2><p class="section-lede">Explore a browser recreation with sample data.</p>
+<div class="device-lab" data-mobile="fantasy"><div class="device-switch" aria-label="Device format"><button data-device="phone" aria-pressed="true">iPhone</button></div>
+<div class="device-bench"><div class="device-shell" data-format="phone"><div class="device-status" aria-hidden="true"><span>9:41</span><span>▰▰ ◉</span></div>
+<div class="device-content" aria-live="polite"></div><nav class="device-tabs" aria-label="Fantasy Football Hub sample screens"><button type="button" data-screen="Matchup" aria-pressed="true">Matchup</button><button type="button" data-screen="My team" aria-pressed="false">My team</button><button type="button" data-screen="Polls" aria-pressed="false">Polls</button><button type="button" data-screen="Standings" aria-pressed="false">Standings</button></nav><span class="home-bar" aria-hidden="true"></span></div>
+<aside class="device-notes"><strong>Start with Matchup</strong><p>Use the tabs inside the device to explore the sample screens. Changes are kept in this preview session.</p><button data-device-reset>Reset preview</button></aside></div></div></div></section><section class="section show-section"><div class="container"><p class="show-kicker">Interactive workspace</p><h2>League workspace</h2>
+<div class="mac-shell"><div class="mac-toolbar"><span class="traffic-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>League workspace</span><span>Synthetic workspace</span></div><div class="mac-display" data-desk="fantasy"></div></div></div></section><section class="section walkthrough"><div class="container"><p class="show-kicker">Architecture walkthrough</p><h2>How the pieces connect</h2><ol class="flow-steps"><li><b>League state</b><p>Teams, seasons, polls, options and votes live in relational tables behind role-based data policies.</p></li><li><b>Member actions</b><p>Team ownership is claimed transactionally, and a database function applies one vote per member per poll.</p></li><li><b>Commissioner tools</b><p>Announcements and member communications are separate from voting and standings.</p></li><li><b>Live views</b><p>Realtime events update relevant views. The browser demo uses fictional members and saves only in the current page.</p></li></ol></div></section></main><footer class="site-footer"><div class="container footer-inner"><strong>Logan Tucker</strong><a href="../index.html#projects">All projects</a></div></footer><script src="../assets/app.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script></body></html>

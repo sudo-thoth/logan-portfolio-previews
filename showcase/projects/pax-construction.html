@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="running">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PAX Construction — Logan Tucker Portfolio</title>
+  <meta name="description" content="PAX Construction contractor website concept built around Bootstrap HTML, CSS, and JavaScript patterns with original local architectural imagery and an interactive service chooser.">
+  <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/viewer.css"><link rel="stylesheet" href="../assets/showcase.css"></head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Logan Tucker portfolio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 17L10 7L14 13L19 6" stroke="#67e8f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="19" cy="6" r="2.2" fill="#c084fc"/>
+            <circle cx="5" cy="17" r="2.2" fill="#34d399"/>
+          </svg>
+        </span>
+        <span>Logan Tucker</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="../index.html">Overview</a></li>
+          <li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#interactive-lab">DVH Demo</a></li>
+          <li><a href="../index.html#workflow">AI Workflow</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause looping synthetic previews">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span class="motion-label">Pause previews</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#f4f7ff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">PAX Construction</span>
+        </nav>
+
+        <div class="project-hero-grid">
+          <div>
+            <span class="badge badge-amber">Website Concept · Bootstrap</span>
+            <h1>PAX Construction</h1>
+            <p class="hero-lead" style="margin-bottom:1.1rem;">
+              A Bootstrap HTML, CSS, and JavaScript contractor website concept highlighting exterior, framing, and interior remodel services with original local architectural illustrations and a practical project chooser.
+            </p>
+            <div class="fact-strip">
+              <span class="tag">Websites</span>
+              <span class="tag">Bootstrap HTML/CSS/JS</span>
+              <span class="tag">Original local imagery</span>
+              <span class="tag">Service chooser</span>
+            </div>
+          </div>
+
+          <div class="preview-stage preview-stage-lg">
+            <span class="preview-label">Synthetic preview</span>
+            <svg class="preview-svg" viewBox="0 0 480 258" role="img" aria-label="Animated synthetic architectural elevation preview for PAX Construction">
+              <defs>
+                <clipPath id="pax-hero-clip"><rect x="0" y="0" width="480" height="258"/></clipPath>
+              </defs>
+              <g clip-path="url(#pax-hero-clip)">
+                <rect width="480" height="258" fill="#130d06"/>
+                <g stroke="rgba(251,146,60,0.12)" stroke-width="1">
+                  <path d="M0 52h480M0 104h480M0 156h480M0 208h480M80 0v258M160 0v258M240 0v258M320 0v258M400 0v258"/>
+                </g>
+                <!-- Rising structural bays -->
+                <rect x="64" y="132" width="84" height="82" rx="4" fill="rgba(251,146,60,0.22)" stroke="#fb923c" stroke-width="2" class="anim-rise"/>
+                <rect x="164" y="96" width="120" height="118" rx="4" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2" class="anim-rise" style="animation-delay:0.5s"/>
+                <rect x="300" y="114" width="116" height="100" rx="4" fill="rgba(34,211,238,0.16)" stroke="#22d3ee" stroke-width="2" class="anim-rise" style="animation-delay:1s"/>
+                <line x1="40" y1="214" x2="440" y2="214" stroke="#f8fafc" stroke-width="2.2"/>
+                <text x="240" y="238" fill="#fed7aa" font-size="10.5" font-family="ui-monospace, monospace" font-weight="700" text-anchor="middle">CONTRACTOR CONCEPT · LOCAL ARCHITECTURAL ASSETS</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;" aria-labelledby="pax-demo-heading">
+      <div class="container">
+        <div class="mac-toolbar inline-toolbar"><span class="traffic-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Interactive workspace</span></div><div class="lab-shell" data-pax-demo>
+          <div class="lab-toolbar">
+            <div>
+              <h2 id="pax-demo-heading" style="margin:0 0 0.25rem;font-size:1.35rem;">Interactive Project &amp; Service Chooser</h2>
+              <p class="roi-sub" style="margin:0;">Switch service tracks to swap the original local illustration, planning checklist, and notes.</p>
+            </div>
+            <div style="display:flex;gap:0.55rem;align-items:center;flex-wrap:wrap;">
+              <button type="button" class="btn-reset" data-pax-reset>Reset chooser</button>
+              <span class="badge badge-synthetic">Offline Concept</span>
+            </div>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Choose contractor service track" style="margin-bottom:1.25rem;">
+            <button type="button" data-pax-service="exterior" aria-pressed="true">Exterior &amp; Roofing</button>
+            <button type="button" data-pax-service="framing" aria-pressed="false">Deck &amp; Framing</button>
+            <button type="button" data-pax-service="renovation" aria-pressed="false">Interior Remodel</button>
+          </div>
+
+          <div class="dvh-layout">
+            <figure class="gallery-card" style="border-color:rgba(251,146,60,0.4);">
+              <img src="../assets/pax-exterior.svg" alt="Original architectural illustration of an exterior siding and roofing concept" data-pax-img>
+              <figcaption data-pax-summary aria-live="polite"></figcaption>
+            </figure>
+
+            <div class="panel-card">
+              <h3 style="margin-top:0;" data-pax-title aria-live="polite"></h3>
+              <ul class="check-list" data-pax-list></ul>
+              <div style="margin-top:1rem;">
+                <label class="field-label" for="pax-note-input">Local Project Scope Note</label>
+                <textarea id="pax-note-input" class="field-textarea" placeholder="Add a sample planning note (stored locally only)..." data-pax-note></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem;" aria-labelledby="pax-gallery-heading">
+      <div class="container">
+        <h2 class="section-title" id="pax-gallery-heading" style="font-size:1.6rem;margin-bottom:1rem;">Original Local Concept Imagery</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="../assets/pax-exterior.svg" alt="Original architectural illustration of a modern contractor exterior remodel">
+            <figcaption>Exterior &amp; roofing concept (original local SVG).</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="../assets/pax-framing.svg" alt="Original blueprint illustration of timber framing and roof trusses">
+            <figcaption>Deck &amp; modular framing layout (original local SVG).</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="../assets/pax-renovation.svg" alt="Original interior illustration of a kitchen remodel concept">
+            <figcaption>Interior remodel finish study (original local SVG).</figcaption>
+          </figure>
+        </div>
+
+        <nav class="project-nav-footer" aria-label="Project navigation">
+          <a class="btn btn-secondary btn-sm" href="seedful.html">← Seedful</a>
+          <a class="btn btn-secondary btn-sm" href="../index.html#projects">All Projects</a>
+          <a class="btn btn-primary btn-sm" href="locklab.html">LockLab →</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Logan Tucker</strong>
+        <p class="footer-note">Static offline portfolio · Contractor concept uses zero external assets or Bootstrap CDN calls.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html">Overview</a></li>
+        <li><a href="patriot-gutter-solutions.html">Patriot Gutter Solutions</a></li>
+        <li><a href="seedful.html">Seedful</a></li>
+        <li><a href="locklab.html">LockLab</a></li>
+        <li><a href="dvh-dashboard.html">DVH Explorer</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/project-demos.js"></script>
+<script src="../assets/viewer.js"></script><script src="../assets/showcase.js"></script><script src="../assets/brain-showcase.js"></script><script src="../assets/desk-showcase.js"></script></body>
+</html>
